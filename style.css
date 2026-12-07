@@ -3467,8 +3467,8 @@ body.dk[data-page="potensi.html"] #potensi a.pcard:focus-visible { outline-color
    ========================================================================== */
 body.dk.pw-page {
   --pw-cream: #292522; --pw-paper: #3A3530; --pw-sand: #332F2A; --pw-sand-d: rgba(233, 221, 200, .3);
-  --pw-ink: #F4EDE0; --pw-soft: rgba(244, 237, 224, .8);
-  --pw-terra: #DDA784; --pw-gold: #B99A68; --pw-gold-ink: #D6BC8A; --pw-gold-tone: #E9DDC8;
+  --pw-ink: #F3EDE3; --pw-soft: #C9BFB0;
+  --pw-terra: #DDA784; --pw-gold: #C5A66D; --pw-gold-ink: #CDB07A; --pw-gold-tone: #E9DDC8;
   --pw-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --pw-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   background:
@@ -3491,7 +3491,7 @@ body.dk .pw-chip[aria-pressed="true"] { background: linear-gradient(135deg, #E9D
 body.dk .pw-chip:focus-visible { outline-color: var(--d-gold-l); }
 
 body.dk .pw-grid { gap: 1.25rem; }
-body.dk .pw-card { border: 1px solid rgba(185, 154, 104, .35); border-radius: 22px; background: #2A2119; box-shadow: 0 30px 50px -34px rgba(0, 0, 0, .95); transition: transform .5s var(--d-ease), box-shadow .5s var(--d-ease), border-color .5s; }
+body.dk .pw-card { border: 1px solid rgba(185, 154, 104, .35); border-radius: 22px; background: #332F2A; box-shadow: 0 30px 50px -34px rgba(0, 0, 0, .95); transition: transform .5s var(--d-ease), box-shadow .5s var(--d-ease), border-color .5s; }
 body.dk .pw-card:hover { transform: translateY(-6px); border-color: var(--d-gold); box-shadow: 0 44px 70px -34px rgba(0, 0, 0, .98), 0 0 0 1px rgba(185, 154, 104, .3); }
 body.dk .pw-card::before { content: ""; position: absolute; inset: .75rem; z-index: 1; border: 1px solid rgba(233, 221, 200, 0); border-radius: 15px; pointer-events: none; transition: border-color .5s, inset .6s var(--d-ease); }
 body.dk .pw-card:hover::before { border-color: rgba(233, 221, 200, .45); inset: .55rem; }
@@ -3517,8 +3517,8 @@ body.dk .pw-end::before { content: ""; display: block; width: 8px; height: 8px; 
    PARIWISATA — HALAMAN DETAIL (body.dk.pw-page)
    Menyamakan halaman destinasi dengan tema Dark Editorial
    ========================================================================== */
-body.dk.pw-page { --pw-shade: 24, 18, 13; }
-body.dk .pw-hero { background: #2A2119; border-bottom: 1px solid rgba(185, 154, 104, .45); }
+body.dk.pw-page { --pw-shade: 28, 25, 22; }
+body.dk .pw-hero { background: #332F2A; border-bottom: 1px solid rgba(185, 154, 104, .45); }
 body.dk .pw-hero::after { background: linear-gradient(to top, rgba(var(--pw-shade), .96) 0%, rgba(var(--pw-shade), .55) 42%, rgba(var(--pw-shade), .3) 100%); }
 body.dk .pw-hero h1 { font-family: var(--serif); font-weight: 500; letter-spacing: -.02em; line-height: 1; text-shadow: 0 2px 24px rgba(20, 17, 13, .6); }
 body.dk .pw-crumb { font-family: var(--sans); }
@@ -3530,22 +3530,22 @@ body.dk .pw-intro h2, body.dk .pw-feats-sec h2, body.dk .pw-info h2, body.dk .pw
 body.dk .pw-feats-sec h2, body.dk .pw-info h2, body.dk .pw-more-sec h2 { display: flex; align-items: center; gap: .9rem; }
 body.dk .pw-feats-sec h2::before, body.dk .pw-info h2::before, body.dk .pw-more-sec h2::before { content: ""; width: 8px; height: 8px; flex: none; background: var(--d-gold); transform: rotate(45deg); }
 body.dk .pw-intro p { color: var(--d-ivory-70); font-family: var(--sans); }
-body.dk .pw-feat { background: #2A2119; border: 1px solid rgba(185, 154, 104, .35); border-top: 3px solid var(--d-gold); border-radius: 18px; transition: transform .35s var(--d-ease), border-color .35s var(--d-ease); }
+body.dk .pw-feat { background: #332F2A; border: 1px solid rgba(185, 154, 104, .35); border-top: 3px solid var(--d-gold); border-radius: 18px; transition: transform .35s var(--d-ease), border-color .35s var(--d-ease); }
 body.dk .pw-feat:hover { transform: translateY(-4px); border-color: var(--d-gold); }
 body.dk .pw-feat h3 { color: var(--d-champ); font-family: var(--serif); font-weight: 600; font-size: 1.35rem; }
 body.dk .pw-feat p { color: var(--d-ivory-70); font-family: var(--sans); }
-body.dk .pw-prep { background: #2A2119; border-top: 1px solid rgba(185, 154, 104, .35); border-bottom: 1px solid rgba(185, 154, 104, .35); }
+body.dk .pw-prep { background: #332F2A; border-top: 1px solid rgba(185, 154, 104, .35); border-bottom: 1px solid rgba(185, 154, 104, .35); }
 body.dk .pw-prep h2 { color: var(--d-ivory); font-family: var(--serif); font-weight: 500; }
 body.dk .pw-prep-list h3 { color: var(--d-champ); font-family: var(--serif); font-weight: 600; font-size: 1.25rem; }
 body.dk .pw-prep-list p { color: var(--d-ivory-70); font-family: var(--sans); }
-body.dk .pw-num { background: linear-gradient(135deg, #E9DDC8, #B99A68); color: #252525; font-family: var(--sans); }
+body.dk .pw-num { background: #C5A66D; color: #292522; font-family: var(--sans); }
 body.dk .pw-facts, body.dk .pw-facts > div { border-color: var(--d-line); }
 body.dk .pw-facts dt { color: var(--d-ivory-70); font-family: var(--sans); }
 body.dk .pw-facts dd { color: var(--d-ivory); font-family: var(--sans); }
 body.dk .pw-fasil h3 { font-family: var(--serif); font-weight: 600; color: var(--d-champ); font-size: 1.25rem; }
 body.dk .pw-fasil li { background: rgba(244, 237, 224, .06); border-color: rgba(233, 221, 200, .3); color: var(--d-ivory); font-family: var(--sans); }
 body.dk .pw-note { color: rgba(244, 237, 224, .66); font-family: var(--sans); }
-body.dk .pw-safe { background: #2A2119; border: 1px solid rgba(185, 154, 104, .35); border-radius: 22px; }
+body.dk .pw-safe { background: #332F2A; border: 1px solid rgba(185, 154, 104, .35); border-radius: 22px; }
 body.dk .pw-safe h3 { font-family: var(--serif); font-weight: 600; font-size: 1.4rem; color: var(--d-champ); }
 body.dk .pw-safe li { color: var(--d-ivory-70); font-family: var(--sans); }
 body.dk .pw-safe li::before { background: var(--d-gold); border-radius: 0; transform: rotate(45deg); }
@@ -3631,7 +3631,7 @@ body.dk[data-page="potensi.html"] .detail-body .sources { border-top-color: rgba
 body.dk[data-page="potensi.html"] .detail-body .sources a { color: var(--d-gold-l); }
 body.dk[data-page="potensi.html"] .detail-body .sources a:hover { color: var(--d-champ); }
 body.dk[data-page="potensi.html"] .detail-body li::before { background: var(--d-gold); }
-body.dk[data-page="potensi.html"] .detail-nav a { background: #2A2119; border: 1px solid rgba(185, 154, 104, .35); border-radius: 18px; color: var(--d-ivory); font-family: var(--sans); font-weight: 600; }
+body.dk[data-page="potensi.html"] .detail-nav a { background: #332F2A; border: 1px solid rgba(185, 154, 104, .35); border-radius: 18px; color: var(--d-ivory); font-family: var(--sans); font-weight: 600; }
 body.dk[data-page="potensi.html"] .detail-nav a:hover { border-color: var(--d-gold); color: var(--d-champ); }
 /* pariwisata: 2 kartu besar di baris atas, sisanya 3 per baris */
 @media (min-width: 961px) {
@@ -3780,3 +3780,66 @@ body.dk #busana .bx-pair p { color: #C9BFB0; }
 @media (max-width: 520px) {
   body.dk #bahasa, body.dk #kuliner, body.dk #rumah, body.dk #busana { padding: 1.25rem 1.1rem; border-radius: 20px; }
 }
+
+/* ==========================================================================
+   LIGHT–DARK BALANCE: POTENSI DAERAH & PARIWISATA (selaras dengan Tentang & Budaya)
+   Band terang memenuhi lebar layar lewat box-shadow + clip-path; padding & margin negatif
+   saling meniadakan sehingga posisi konten tidak bergeser.
+   ========================================================================== */
+
+/* ---------- POTENSI DAERAH: hero gelap, kategori bergantian gelap / terang ---------- */
+body.dk .sec#potensi {
+  background: radial-gradient(60% 40% at 90% 0%, rgba(197, 166, 109, .08), transparent 70%), linear-gradient(180deg, #2E2A26 0, #292522 520px);
+}
+body.dk[data-page="potensi.html"] .highlights { background: #332F2A; border-color: rgba(243, 237, 227, .12); box-shadow: 0 30px 50px -40px rgba(0, 0, 0, .8); }
+body.dk[data-page="potensi.html"] #potensi .pcard { background: #332F2A; border-color: rgba(243, 237, 227, .12); }
+body.dk[data-page="potensi.html"] .cat-head span { border-color: rgba(197, 166, 109, .6); }
+/* kategori genap = terang */
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) {
+  position: relative; padding: 1.5rem 0; margin: -1.5rem 0;
+  background: #F3EDE3; box-shadow: 0 0 0 100vmax #F3EDE3; clip-path: inset(0 -100vmax);
+}
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even):nth-child(4n) { background: #EEE7DA; box-shadow: 0 0 0 100vmax #EEE7DA; }
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head { border-bottom-color: rgba(48, 41, 35, .16); }
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head h2 { color: #302923; }
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head h2::before { color: #7F6128; }
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head p { color: #5B5147; }
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head span { background: rgba(48, 41, 35, .06); border-color: rgba(48, 41, 35, .3); color: #302923; }
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .pcard { border-color: rgba(48, 41, 35, .5); box-shadow: 0 26px 40px -30px rgba(41, 37, 34, .6); }
+
+/* ---------- PARIWISATA (daftar): kepala & filter gelap, grid kartu terang ---------- */
+body.dk.pw-page {
+  background: radial-gradient(60% 520px at 88% 0%, rgba(197, 166, 109, .08), transparent 70%) no-repeat, linear-gradient(180deg, #2E2A26 0, #292522 640px, #292522 100%);
+}
+body.dk .pw-chip[aria-pressed="true"] { background: #C5A66D; color: #292522; box-shadow: none; }
+body.dk .pw-chip { border-color: rgba(243, 237, 227, .3); -webkit-backdrop-filter: none; backdrop-filter: none; }
+body.dk .pw-grid {
+  position: relative; padding: 1.5rem 0; margin: -1.5rem 0;
+  background: #EEE7DA; box-shadow: 0 0 0 100vmax #EEE7DA; clip-path: inset(0 -100vmax);
+}
+body.dk .pw-card { background: #332F2A; border-color: rgba(48, 41, 35, .5); box-shadow: 0 26px 40px -30px rgba(41, 37, 34, .6); }
+body.dk .pw-card:hover { border-color: #C5A66D; box-shadow: 0 36px 54px -30px rgba(41, 37, 34, .7), 0 0 0 1px rgba(197, 166, 109, .4); }
+body.dk .pw-price { background: #C5A66D; color: #292522; }
+
+/* ---------- PARIWISATA (detail): hero gelap → intro terang → fitur gelap → persiapan terang → info gelap → lainnya terang ---------- */
+body.dk .pw-hero { background: #292522; border-bottom-color: rgba(243, 237, 227, .1); }
+body.dk .pw-feat { background: #332F2A; border-color: rgba(243, 237, 227, .1); border-top-color: #C5A66D; }
+body.dk .pw-safe { background: #332F2A; border-color: rgba(243, 237, 227, .1); }
+body.dk .pw-fasil li { border-color: rgba(243, 237, 227, .3); }
+
+body.dk .pw-intro, body.dk .pw-more-sec {
+  position: relative; padding-top: 1.5rem; padding-bottom: 1.5rem; margin-top: -1.5rem; margin-bottom: -1.5rem;
+  background: #F3EDE3; box-shadow: 0 0 0 100vmax #F3EDE3; clip-path: inset(0 -100vmax);
+}
+body.dk .pw-intro h2, body.dk .pw-more-sec h2 { color: #302923; }
+body.dk .pw-intro p { color: #5B5147; }
+body.dk .pw-more-sec h2::before { background: #C5A66D; }
+body.dk .pw-all { color: #302923; border-bottom-color: #C5A66D; }
+body.dk .pw-all span { color: #7F6128; }
+body.dk .pw-all:hover { color: #7F6128; }
+
+body.dk .pw-prep { background: #EEE7DA; border-top: 0; border-bottom: 0; }
+body.dk .pw-prep h2 { color: #302923; }
+body.dk .pw-prep-list h3 { color: #302923; }
+body.dk .pw-prep-list p { color: #5B5147; }
+body.dk .pw-num { background: #C5A66D; color: #292522; }
