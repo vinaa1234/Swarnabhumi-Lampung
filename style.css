@@ -4119,3 +4119,36 @@ body.dk[data-page="potensi.html"] .page-head::before,
 body.dk .pw-head::before { border-bottom: 0; box-shadow: none; }
 body.dk[data-page="potensi.html"] .page-head::after { display: none; }
 body.dk[data-page="tentang.html"] .ab-intro { border-bottom: 0; box-shadow: none; }
+
+/* ==========================================================================
+   BATAS HERO -> KONTEN v2: tepi rata dan tegas.
+   Tidak ada gelombang, glow, bayangan, atau garis pada batas section.
+   Warna charcoal dan beige tidak diubah.
+   ========================================================================== */
+
+/* BERANDA: hapus gelombang gelap & pita berlian di tepi atas "Jelajahi" */
+body.home .siger-waves { display: none; }
+body.home .explore::before,
+body.home .explore::after { content: none; display: none; }
+body.home .siger-hero,
+body.home .explore { border: 0; box-shadow: none; }
+
+/* TENTANG: glow emas di sudut hero tidak lagi menyentuh tepi bawah section */
+body.dk[data-page="tentang.html"] .ab-hero::after { bottom: 12%; }
+body.dk[data-page="tentang.html"] .ab-intro,
+body.dk[data-page="tentang.html"] .ab-id { border: 0; box-shadow: none; }
+
+/* BUDAYA */
+body.dk[data-page="budaya.html"] .bx-hero,
+body.dk[data-page="budaya.html"] .bx-hero::before,
+body.dk[data-page="budaya.html"] .bx-hero::after { border: 0; box-shadow: none; }
+
+/* POTENSI DAERAH */
+body.dk[data-page="potensi.html"] .page-head,
+body.dk[data-page="potensi.html"] .page-head::before { border: 0; box-shadow: none; }
+body.dk[data-page="potensi.html"] .page-head::after { content: none; display: none; }
+
+/* PARIWISATA (daftar & detail) */
+body.dk .pw-head,
+body.dk .pw-head::before,
+body.dk .pw-hero { border: 0; box-shadow: none; }
