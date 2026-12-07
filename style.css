@@ -4111,40 +4111,11 @@ body.dk {
 }
 
 /* ==========================================================================
-   FADE: hero charcoal memudar pelan ke warna latar konten (tanpa garis pemisah)
-   Berlaku di Tentang, Budaya, Potensi, Pariwisata. Pudaran pendek, tanpa menambah ruang.
-   Atur tinggi pudarannya lewat --fade.
+   BATAS HERO -> KONTEN: tepi rata dan bersih (tanpa gradasi, bayangan, blur, atau garis).
+   Warna charcoal dan beige tidak diubah.
    ========================================================================== */
-body.dk { --fade: clamp(1.5rem, 2.5vw, 2.25rem); }
-
-/* Tentang */
-body.dk[data-page="tentang.html"] .ab-intro {
-  background:
-    radial-gradient(50% 70% at 88% 18%, rgba(201, 176, 132, .08), transparent 62%),
-    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
-}
-
-/* Budaya */
-body.dk .bx-hero::before {
-  background:
-    radial-gradient(55% 90% at 88% 8%, rgba(201, 176, 132, .10), transparent 65%),
-    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
-  border-bottom: 0;
-}
-
-/* Potensi */
-body.dk[data-page="potensi.html"] .page-head::before {
-  background:
-    radial-gradient(55% 90% at 88% 8%, rgba(201, 176, 132, .10), transparent 65%),
-    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
-  border-bottom: 0;
-}
+body.dk .bx-hero::before,
+body.dk[data-page="potensi.html"] .page-head::before,
+body.dk .pw-head::before { border-bottom: 0; box-shadow: none; }
 body.dk[data-page="potensi.html"] .page-head::after { display: none; }
-
-/* Pariwisata */
-body.dk .pw-head::before {
-  background:
-    radial-gradient(55% 90% at 88% 0%, rgba(201, 176, 132, .10), transparent 65%),
-    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
-  border-bottom: 0;
-}
+body.dk[data-page="tentang.html"] .ab-intro { border-bottom: 0; box-shadow: none; }
