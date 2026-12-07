@@ -3393,13 +3393,12 @@ body.dk .bx-dance > li { margin-top: 0; }
 body.dk .bx-dance .bx-ph::before { content: none; }
 
 
-/* 6. rumah adat: kolom tak sama lebar */
+/* 6. rumah adat: tiga kolom sama lebar, foto & tinggi kartu seragam */
 body.dk .bx-houses .bx-ph { aspect-ratio: 4 / 3; }
 @media (min-width: 801px) {
-  body.dk .bx-houses { grid-template-columns: 1.5fr 1fr 1fr; align-items: start; }
-  body.dk .bx-houses > li { grid-column: auto; }
-  body.dk .bx-houses > li:first-child .bx-ph { aspect-ratio: 4 / 5; }
-  body.dk .bx-houses > li:nth-child(2) { margin-top: 2.5rem; }
+  body.dk .bx-houses { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  body.dk .bx-houses > li { grid-column: auto; margin-top: 0; }
+  body.dk .bx-houses > li:first-child .bx-ph { aspect-ratio: 4 / 3; }
 }
 
 /* HP: daftar isi melayang */
