@@ -3679,3 +3679,30 @@ body.dk[data-page="potensi.html"] .detail-nav a:hover { border-color: var(--d-go
 @media (max-width: 860px) {
   body.home .siger-text .hero-actions .btn { flex: 0 0 auto; }
 }
+/* === FIX tombol drawer wilayah (Tutup / Sebelumnya / Berikutnya) ===
+   Drawer selalu gelap, jadi teks tombol dipaksa terang, tidak bergantung variabel tema. */
+.region-drawer .region-close,
+.region-drawer .region-step,
+.region-drawer .region-nav-bar button,
+.region-drawer .region-drawer-top button {
+  color: #F4EDE0 !important;
+  -webkit-text-fill-color: #F4EDE0 !important;
+  opacity: 1 !important;
+  background: rgba(244, 237, 224, .08) !important;
+  border: 1px solid rgba(233, 221, 200, .6) !important;
+  text-shadow: none !important;
+}
+.region-drawer .region-close:hover,
+.region-drawer .region-step:hover,
+.region-drawer .region-nav-bar button:hover {
+  background: rgba(185, 154, 104, .28) !important;
+  border-color: #D6BC8A !important;
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+.region-drawer .region-step:disabled,
+.region-drawer .region-step[disabled] {
+  opacity: .45 !important;
+  cursor: not-allowed;
+}
+.region-drawer .region-counter { color: #F4EDE0 !important; }
