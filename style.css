@@ -3667,3 +3667,8 @@ body.dk[data-page="potensi.html"] .detail-nav a:hover { border-color: var(--d-go
   body.dk .pw-grid[data-filter="all"] .pw-card:nth-child(-n + 2) h2,
   body.dk .pw-grid[data-filter="bahari"] .pw-card:nth-child(-n + 2 of [data-cat="bahari"]) h2 { font-size: clamp(2.2rem, 3.4vw, 3rem); }
 }
+
+/* Beranda: tombol hero tidak melebar di HP/tablet */
+@media (max-width: 860px) {
+  body.home .siger-text .hero-actions .btn { flex: 0 0 auto; }
+}
