@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swarnabhumi Lampung — Pariwisata</title>
+<meta name="description" content="Destinasi wisata laut, pantai, gunung, dan alam di Provinsi Lampung.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="icon" href="asset/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=33">
+</head>
+
+<body data-page="pariwisata.html" class="pw-page dk">
+
+<div class="progress" id="scrollProgress"></div>
+
+<header class="nav" id="navbar">
+  <div class="wrap nav-in">
+    <a href="index.html" class="brand" aria-label="Swarnabhumi Lampung">
+      <img src="asset/logo.png" alt="" class="brand-logo" height="44">
+      <span class="brand-text">Swarnabhumi <em>Lampung</em></span>
+    </a>
+    <button class="burger" id="navToggle" aria-label="Menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="menu" id="navMenu">
+      <a class="nav-link" href="index.html">Beranda</a>
+      <a class="nav-link" href="tentang.html">Tentang Lampung</a>
+      <a class="nav-link" href="budaya.html">Budaya</a>
+      <a class="nav-link" href="potensi.html">Potensi Daerah</a>
+      <a class="nav-link active" href="pariwisata.html">Pariwisata</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap pw-head" id="pariwisata">
+  <p class="pw-kicker">Jelajahi Lampung</p>
+  <h1>Mau ke <span class="pw-sea">laut</span> atau naik <span class="pw-mtn">gunung</span>?</h1>
+  <p class="pw-lede">Dari pantai berombak sampai kabut perbukitan, ini 11 destinasi populer di Lampung untuk mulai direncanakan.</p>
+
+  <div class="pw-filter" role="group" aria-label="Filter destinasi">
+    <button type="button" class="pw-chip" data-filter="all" aria-pressed="true">Semua populer <b>11</b></button>
+    <button type="button" class="pw-chip" data-filter="bahari" aria-pressed="false">Laut &amp; Pantai <b>5</b></button>
+    <button type="button" class="pw-chip" data-filter="alam" aria-pressed="false">Gunung &amp; Alam <b>6</b></button>
+  </div>
+  <p id="pwStatus" class="sr-only" role="status" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"></p>
+</section>
+
+<section class="wrap" aria-label="Daftar destinasi">
+  <div class="pw-grid" id="pwGrid" data-filter="all">
+
+    <a class="pw-card" href="pariwisata/pulau-pahawang.html" data-cat="bahari">
+      <img src="asset/pariwisata/pahawang.jpg" alt="Cottage di atas air di perairan Pulau Pahawang" width="800" height="600">
+      <span class="pw-tag">Pantai</span>
+      <span class="pw-price">Mulai Rp30.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Pesawaran</p>
+        <h2>Pulau Pahawang</h2>
+        <p class="pw-desc">Pulau di Teluk Lampung yang dikenal lewat snorkeling, terumbu karang, dan penginapan tepi laut.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/gunung-pesagi.html" data-cat="alam">
+      <img src="asset/pariwisata/gunung%20pesagi.jpeg" alt="Gunung Pesagi diselimuti kabut di atas lembah dan sawah" width="800" height="600">
+      <span class="pw-tag">Pegunungan</span>
+      <span class="pw-price">Gratis</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Lampung Barat</p>
+        <h2>Gunung Pesagi</h2>
+        <p class="pw-desc">Gunung tertinggi di Lampung dengan dua jalur pendakian dan puncak berhutan lebat.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/curug-gangsa.html" data-cat="alam">
+      <img src="asset/pariwisata/curug%20gangsa.jpg" alt="Air terjun Curug Gangsa bertingkat dengan gazebo jerami" width="800" height="600">
+      <span class="pw-tag">Air Terjun</span>
+      <span class="pw-price">Rp10.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Way Kanan</p>
+        <h2>Curug Gangsa</h2>
+        <p class="pw-desc">Air terjun bertingkat di Way Kanan yang tampak paling megah saat debit air sedang tinggi.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/pesisir-krui.html" data-cat="bahari">
+      <img src="asset/pariwisata/krui.jpg" alt="Pantai berpalem dan perahu nelayan di pesisir Krui" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Pantai</span>
+      <span class="pw-price">Gratis</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Pesisir Barat</p>
+        <h2>Pesisir Krui</h2>
+        <p class="pw-desc">Garis pantai Samudra Hindia dengan ombak besar yang menjadi tuan rumah ajang selancar internasional.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/way-kambas.html" data-cat="alam">
+      <img src="asset/pariwisata/way%20kambas.jpeg" alt="Kawanan gajah sumatra di Taman Nasional Way Kambas" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Taman Nasional</span>
+      <span class="pw-price">Rp20.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Lampung Timur</p>
+        <h2>Taman Nasional Way Kambas</h2>
+        <p class="pw-desc">Kawasan konservasi yang menjadi rumah bagi gajah sumatra dan berbagai satwa liar lainnya.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/bukit-embun.html" data-cat="alam">
+      <img src="asset/pariwisata/bukit%20embun.jpg" alt="Lautan awan saat matahari terbit di Bukit Embun" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Perbukitan</span>
+      <span class="pw-price">Rp10.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Lampung Barat</p>
+        <h2>Bukit Embun</h2>
+        <p class="pw-desc">Bukit di sekitar Liwa untuk menikmati sunrise, lautan awan, dan suasana alam.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/pantai-gigi-hiu.html" data-cat="bahari">
+      <img src="asset/pariwisata/gigi%20hiu.jpg" alt="Batu karang runcing Pantai Gigi Hiu saat senja" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Pantai</span>
+      <span class="pw-price">Rp10.000–25.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Tanggamus</p>
+        <h2>Pantai Gigi Hiu</h2>
+        <p class="pw-desc">Deretan batu karang runcing di tepi laut dengan ombak besar, terkenal indah saat senja.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/curug-putri-malu.html" data-cat="alam">
+      <img src="asset/pariwisata/curug%20putri%20malu.jpg" alt="Air terjun Curug Putri Malu di tebing batu" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Air Terjun</span>
+      <span class="pw-price">Rp15.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Way Kanan</p>
+        <h2>Curug Putri Malu</h2>
+        <p class="pw-desc">Air terjun tunggal setinggi sekitar 80 meter di dalam hutan, dicapai dengan trekking.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/pantai-rio-by-the-beach.html" data-cat="bahari">
+      <img src="asset/pariwisata/rio%20by%20the%20beach.jpg" alt="Payung putih dan pantai berpasir putih di Rio by The Beach" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Pantai</span>
+      <span class="pw-price">Mulai Rp180.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Lampung Selatan</p>
+        <h2>Rio by The Beach</h2>
+        <p class="pw-desc">Pantai berpasir putih dengan payung, gazebo, dan bean bag yang ramai dikunjungi saat sore hari.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/teluk-kiluan.html" data-cat="bahari">
+      <img src="asset/pariwisata/teluk%20kiluan.jpg" alt="Keindahan Teluk Kiluan, Kabupaten Tanggamus" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Wisata Bahari</span>
+      <span class="pw-price">Mulai Rp5.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Tanggamus</p>
+        <h2>Teluk Kiluan</h2>
+        <p class="pw-desc">Destinasi bahari dengan keindahan laut dan kesempatan menyaksikan lumba-lumba di habitat aslinya.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+    <a class="pw-card" href="pariwisata/gunung-pesawaran.html" data-cat="alam">
+      <img src="asset/pariwisata/gunung%20pesawaran.jpg" alt="Gunung Pesawaran" loading="lazy" width="800" height="600">
+      <span class="pw-tag">Pegunungan</span>
+      <span class="pw-price">Rp5.000–20.000</span>
+      <div class="pw-card-body">
+        <p class="pw-loc">Kabupaten Pesawaran</p>
+        <h2>Gunung Pesawaran</h2>
+        <p class="pw-desc">Panorama alam pegunungan dengan suasana sejuk dan pemandangan yang indah.</p>
+        <span class="pw-more">Lihat cerita <span aria-hidden="true">→</span></span>
+      </div>
+    </a>
+
+  </div>
+  <p class="pw-end">Masih banyak tempat lain di Lampung yang layak dikunjungi.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-bar">
+    <p class="foot-copy">Copyright &copy; 2026 Swarnabhumi Lampung.</p>
+    <p class="foot-desc">Platform digital yang menyajikan informasi seputar Lampung, dari kekayaan budaya dan sejarah hingga potensi serta pariwisata daerah</p>
+    <button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

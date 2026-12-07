@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Swarnabhumi Lampung — Beranda</title>
+
+  <meta name="description" content="Profil Provinsi Lampung: identitas, sejarah, budaya, potensi alam, dan pariwisata di ujung selatan Sumatra.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="icon" href="asset/logo.png">
+<link rel="stylesheet" href="style.css?v=28">
+  <meta name="theme-color" content="#120C08">
+
+  <noscript>
+    <style>
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body class="home" data-page="index.html">
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="nav" id="navbar">
+  <div class="wrap nav-in">
+
+    <!-- LOGO BARU -->
+    <a href="index.html" class="brand" aria-label="Swarnabhumi Lampung">
+      <img
+        src="asset/logo.png"
+        alt=""
+        class="brand-logo"
+        height="44"
+      >
+      <span class="brand-text">Swarnabhumi <em>Lampung</em></span>
+    </a>
+
+    <!-- MENU MOBILE -->
+    <button
+      class="burger"
+      id="navToggle"
+      aria-label="Menu"
+      aria-expanded="false"
+    >
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- NAVIGASI -->
+    <nav class="menu" id="navMenu">
+      <a class="nav-link active" href="index.html">Beranda</a>
+      <a class="nav-link" href="tentang.html">Tentang Lampung</a>
+      <a class="nav-link" href="budaya.html">Budaya</a>
+      <a class="nav-link" href="potensi.html">Potensi Daerah</a>
+      <a class="nav-link" href="pariwisata.html">Pariwisata</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- ================= HERO / BERANDA ================= -->
+
+<main>
+  <section class="siger-hero" id="beranda">
+
+    <span class="orn orn-tl" aria-hidden="true"></span>
+    <span class="orn orn-br" aria-hidden="true"></span>
+
+    <!-- GAMBAR MENARA SIGER -->
+    <figure class="siger-visual reveal">
+      <img
+        src="asset/menara siger.jpg"
+        alt="Menara Siger di Bakauheni, Lampung Selatan, dengan perbukitan hijau di latar belakang"
+        width="800"
+        height="537"
+        fetchpriority="high"
+      >
+    </figure>
+
+    <!-- DEKORASI GELOMBANG -->
+    <svg
+      class="siger-waves"
+      viewBox="0 0 1440 220"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        class="w-beige"
+        d="M0 120C240 60 420 150 700 150S1180 70 1440 40V220H0Z"
+      />
+
+      <path
+        class="w-ivory"
+        d="M0 170C260 120 480 190 760 185S1200 130 1440 110V220H0Z"
+      />
+    </svg>
+
+    <!-- KONTEN HERO -->
+    <div class="wrap siger-grid">
+
+      <div class="siger-text">
+
+        <p class="kicker reveal">
+          Profil Provinsi Lampung
+        </p>
+
+        <h1 class="reveal">
+          Menyingkap Identitas dan Kekayaan <em>Ujung Selatan Sumatra</em>
+        </h1>
+
+        <p class="lead reveal">
+          Di ujung selatan Pulau Sumatra, Provinsi Lampung menyimpan alam, budaya, dan tradisi yang beragam.
+          Dikenal lewat Kain Tapis dan semboyan <b>Sai Bumi Ruwa Jurai</b>, Lampung punya banyak cerita untuk dijelajahi.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="tentang.html" class="btn">
+            Jelajahi Lampung
+            <span aria-hidden="true">→</span>
+          </a>
+          <a href="pariwisata.html" class="btn-ghost">Lihat Pariwisata</a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Petunjuk gulir & semboyan (dekoratif) -->
+    <a class="hero-scroll" href="#jelajahi" aria-label="Gulir ke bagian Jelajahi"><span>Gulir</span><i aria-hidden="true"></i></a>
+
+  </section>
+
+  <!-- ================= JELAJAHI ================= -->
+  <section class="explore" id="jelajahi" aria-label="Jelajahi Lampung">
+    <div class="wrap">
+      <div class="explore-head">
+        <p class="kicker reveal">Jelajahi Lampung</p>
+        <h2 class="explore-title reveal">Mulai menjelajah</h2>
+      </div>
+      <div class="explore-grid">
+        <a class="explore-card reveal" href="budaya.html">
+          <span class="ex-shape"><img src="asset/adat lampung.jpg" alt="" loading="lazy" width="800" height="600"></span>
+          <span class="ex-text">
+            <span class="explore-tag">Budaya</span>
+            <span class="ex-title">Adat, Tapis, dan Siger</span>
+            <span class="ex-desc">Pepadun dan Saibatin, aksara Had Lampung, hingga rumah panggung.</span>
+            <span class="explore-more">Lihat budaya <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
+        <a class="explore-card reveal" href="potensi.html">
+          <span class="ex-shape"><img src="asset/komoditas%20unggulan/kopi.jpg" alt="" loading="lazy" width="800" height="600"></span>
+          <span class="ex-text">
+            <span class="explore-tag">Komoditas Unggulan</span>
+            <span class="ex-title">Kopi, Lada, dan Singkong</span>
+            <span class="ex-desc">Hasil kebun, sawah, dan laut yang menggerakkan ekonomi Lampung.</span>
+            <span class="explore-more">Lihat potensi <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
+        <a class="explore-card reveal" href="pariwisata.html">
+          <span class="ex-shape"><img src="asset/pariwisata/pahawang.jpg" alt="" loading="lazy" width="800" height="600"></span>
+          <span class="ex-text">
+            <span class="explore-tag">Pariwisata</span>
+            <span class="ex-title">Laut, Pantai, dan Gunung</span>
+            <span class="ex-desc">11 destinasi populer dari Pulau Pahawang sampai Gunung Pesagi.</span>
+            <span class="explore-more">Lihat destinasi <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-foot">
+  <div class="wrap site-foot-in">
+
+    <span class="site-foot-orn" aria-hidden="true"></span>
+
+    <p class="site-foot-name">
+      Swarnabhumi <span>Lampung</span>
+    </p>
+
+    <p class="site-foot-desc">
+      Platform digital yang menyajikan informasi seputar Lampung, dari kekayaan budaya dan sejarah hingga potensi serta pariwisata daerah
+    </p>
+
+    <p class="site-foot-copy">
+      Copyright &copy; 2026 Swarnabhumi Lampung
+    </p>
+
+  </div>
+</footer>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
