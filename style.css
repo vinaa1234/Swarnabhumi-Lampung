@@ -2253,20 +2253,19 @@ body[data-page="budaya.html"] { --bx-nav: var(--nav-h, 88px); }
 .about .region-chip.active { background: var(--deep-espresso); border-color: var(--deep-espresso); color: var(--warm-ivory); }
 .about .region-chip:focus-visible { outline: 3px solid rgba(182, 138, 74, .55); outline-offset: 2px; }
 
-.about .ab-next { padding: clamp(3rem, 6vw, 5rem) 0 clamp(3.5rem, 7vw, 6rem); background: linear-gradient(180deg, var(--warm-ivory), var(--sand-beige)); }
-.about .ab-next h2 { margin-bottom: 1.75rem; font-size: clamp(1.9rem, 3.4vw, 2.75rem); }
-.about .ab-next-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-.about .ab-next-grid a { position: relative; display: block; padding: 1.75rem 1.6rem 1.6rem; background: var(--soft-white); border: 1px solid var(--hairline); border-radius: var(--r); box-shadow: var(--shadow); overflow: hidden;
-  transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s; }
-.about .ab-next-grid a::before { content: ""; position: absolute; left: 0; top: 0; width: 56px; height: 3px; background: var(--antique-gold); transition: width .45s var(--ease); }
-.about .ab-next-grid a:hover, .about .ab-next-grid a:focus-visible { transform: translateY(-4px); border-color: rgba(182, 138, 74, .6); box-shadow: var(--shadow-up); }
-.about .ab-next-grid a:hover::before, .about .ab-next-grid a:focus-visible::before { width: 100%; }
-.about .ab-next-grid strong { display: block; margin-bottom: .5rem; font: 700 1.35rem/1.2 var(--sans); letter-spacing: -.02em; }
-.about .ab-next-grid span { font-size: .93rem; line-height: 1.65; color: var(--espresso-soft); }
-@media (max-width: 760px) { .about .ab-next-grid { grid-template-columns: minmax(0, 1fr); } }
+
+
+
+
+
+
+
+
+
+
 @media (prefers-reduced-motion: reduce) {
-  .about .region-chip, .about .ab-next-grid a, .about .ab-next-grid a::before { transition: none; }
-  .about .ab-next-grid a:hover { transform: none; }
+  .about .region-chip { transition: none; }
+  
 }
 
 /* Kompas: rapikan — tanpa huruf watermark, kartu sama tinggi, teks rata atas */
@@ -3293,12 +3292,12 @@ body.dk .region-title { font-family: var(--serif); color: var(--d-ivory); }
 body.dk .region-badge { background: var(--d-gold); color: #252525; }
 body.dk .region-detail-list p { color: rgba(244, 237, 224, .9) !important; }
 
-body.dk .ab-next { background: linear-gradient(180deg, #252525, #2B241D); border-top: 1px solid rgba(185, 154, 104, .3); }
-body.dk .ab-next h2 { font-size: clamp(2.2rem, 4vw, 3.2rem); }
-body.dk .ab-next-grid a { background: linear-gradient(180deg, #493A2B, #3E3228); border-color: var(--d-line); box-shadow: 0 26px 40px -30px rgba(0, 0, 0, .9); }
-body.dk .ab-next-grid a:hover, body.dk .ab-next-grid a:focus-visible { border-color: var(--d-gold); }
-body.dk .ab-next-grid strong { font-family: var(--serif); font-size: 1.9rem; font-weight: 600; letter-spacing: -.01em; color: var(--d-ivory); }
-body.dk .ab-next-grid span { color: var(--d-ivory-70); }
+
+
+
+
+
+
 body.dk .skip-link { background: var(--d-gold); color: #252525; }
 
 /* ==========================================================================
