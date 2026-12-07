@@ -4109,3 +4109,46 @@ body.dk {
 @media (max-width: 960px) {
   body.dk[data-page="budaya.html"] .bx-index { background: rgba(211, 200, 185, .96); }
 }
+
+/* ==========================================================================
+   FADE: hero charcoal memudar pelan ke warna latar konten (tanpa garis pemisah)
+   Berlaku di Tentang, Budaya, Potensi, Pariwisata. Teks hero tetap di atas charcoal.
+   Atur tinggi pudarannya lewat --fade.
+   ========================================================================== */
+body.dk { --fade: clamp(4rem, 9vw, 7rem); }
+
+/* Tentang */
+body.dk[data-page="tentang.html"] .ab-intro {
+  padding-bottom: var(--fade);
+  background:
+    radial-gradient(50% 70% at 88% 18%, rgba(201, 176, 132, .08), transparent 62%),
+    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
+}
+
+/* Budaya */
+body.dk .bx-hero { padding-bottom: calc(clamp(3rem, 6vw, 4.75rem) + var(--fade)); }
+body.dk .bx-hero::before {
+  background:
+    radial-gradient(55% 90% at 88% 8%, rgba(201, 176, 132, .10), transparent 65%),
+    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
+  border-bottom: 0;
+}
+
+/* Potensi */
+body.dk[data-page="potensi.html"] .page-head { padding-bottom: calc(clamp(1.75rem, 3.5vw, 2.75rem) + var(--fade)); }
+body.dk[data-page="potensi.html"] .page-head::before {
+  background:
+    radial-gradient(55% 90% at 88% 8%, rgba(201, 176, 132, .10), transparent 65%),
+    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
+  border-bottom: 0;
+}
+body.dk[data-page="potensi.html"] .page-head::after { display: none; }
+
+/* Pariwisata */
+body.dk .pw-head { padding-bottom: calc(clamp(1.5rem, 3vw, 2.25rem) + var(--fade)); }
+body.dk .pw-head::before {
+  background:
+    radial-gradient(55% 90% at 88% 0%, rgba(201, 176, 132, .10), transparent 65%),
+    linear-gradient(180deg, #2E2A27 0, #292522 calc(100% - var(--fade)), var(--we-ivory) 100%);
+  border-bottom: 0;
+}
