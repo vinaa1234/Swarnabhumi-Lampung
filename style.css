@@ -4094,3 +4094,15 @@ body.home .site-foot {
   box-shadow: 0 -16px 28px -22px rgba(0, 0, 0, .6);
 }
 body.home .site-foot-orn::after { box-shadow: 0 0 0 5px #2E2A27; }
+/* ==========================================================================
+   BLEND: warna latar konten (Tentang → Pariwisata) dibuat lebih hangat & menyatu
+   dengan champagne. Hanya latar; charcoal, kartu, dan isi tidak diubah.
+   Ubah dua nilai ini kalau mau menggeser warnanya.
+   ========================================================================== */
+body.dk {
+  --we-ivory: #E8DDCE;   /* latar utama konten */
+  --we-cream: #DFD2C0;   /* latar sekunder (pita, "Sebelum berangkat", dll.) */
+}
+@media (max-width: 960px) {
+  body.dk[data-page="budaya.html"] .bx-index { background: rgba(232, 221, 206, .96); }
+}
