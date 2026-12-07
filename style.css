@@ -3384,47 +3384,14 @@ body.dk .bx-card h3 { font-family: var(--serif); font-size: 1.9rem; font-weight:
 body.dk .bx-card:hover h3 { color: var(--d-champ); }
 body.dk .bx-card p { color: var(--d-ivory-70); }
 
-/* 3. tarian: foto potret, kolom tengah turun (staggered) + nomor */
-body.dk .bx-dance { counter-reset: dn; }
-body.dk .bx-dance .bx-card { counter-increment: dn; }
-body.dk .bx-dance .bx-ph::before {
-  content: counter(dn, decimal-leading-zero); position: absolute; z-index: 2; top: .6rem; right: .9rem;
-  font: italic 500 2.4rem/1 var(--serif); color: transparent; -webkit-text-stroke: 1px rgba(233, 221, 200, .8);
-}
+/* 3. tarian: foto potret, tinggi kartu seragam, tanpa nomor */
 @media (min-width: 521px) {
   body.dk .bx-dance .bx-ph { aspect-ratio: 4 / 5; }
 }
-@media (min-width: 801px) {
-  body.dk .bx-dance > li:nth-child(3n + 2) { margin-top: 3rem; }
-  body.dk .bx-dance { padding-bottom: 3rem; }
-}
-@media (max-width: 800px) and (min-width: 521px) {
-  body.dk .bx-dance > li:nth-child(even) { margin-top: 2rem; }
-}
+body.dk .bx-dance { align-items: stretch; }
+body.dk .bx-dance > li { margin-top: 0; }
+body.dk .bx-dance .bx-ph::before { content: none; }
 
-/* 4. kuliner: baris editorial, foto bergantian kiri/kanan */
-body.dk .bx-food { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-body.dk .bx-food .bx-card { flex-direction: row; align-items: stretch; background: linear-gradient(180deg, #493A2B, #3E3228); border: 1px solid var(--d-line); border-radius: 22px; overflow: hidden; box-shadow: 0 26px 44px -32px rgba(0, 0, 0, .95); }
-body.dk .bx-food .bx-card:nth-child(even) { flex-direction: row-reverse; }
-body.dk .bx-food .bx-ph { flex: 0 0 46%; aspect-ratio: 4 / 3; border: 0; border-radius: 0; box-shadow: none; }
-body.dk .bx-food .bx-card-body { justify-content: center; padding: clamp(1.25rem, 3vw, 2.5rem); }
-body.dk .bx-food .bx-card h3 { font-size: clamp(2rem, 3.4vw, 2.8rem); }
-body.dk .bx-food .bx-card p { font-size: 1rem; max-width: 26rem; }
-body.dk .bx-food .bx-card em::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: .6rem; background: var(--d-gold); transform: rotate(45deg); vertical-align: middle; }
-@media (max-width: 720px) {
-  body.dk .bx-food .bx-card, body.dk .bx-food .bx-card:nth-child(even) { flex-direction: column; }
-  body.dk .bx-food .bx-ph { flex: none; width: 100%; aspect-ratio: 16 / 10; min-height: 0; }
-  body.dk .bx-food .bx-ph img { position: static; }
-  body.dk .bx-food .bx-card-body { padding: 1.25rem 1.25rem 1.5rem; }
-}
-
-/* 5. tapis & siger */
-body.dk .bx-pair figure { background: linear-gradient(180deg, #493A2B, #3E3228); border: 1px solid rgba(185, 154, 104, .4); border-radius: 22px; padding: clamp(.9rem, 2vw, 1.4rem); box-shadow: 0 30px 50px -36px rgba(0, 0, 0, .95); }
-body.dk .bx-pair figure + figure { margin-top: clamp(1.5rem, 4vw, 3.5rem); }
-body.dk .bx-pair .bx-zoom { border-radius: 14px; }
-body.dk .bx-pair h3 { font-family: var(--serif); font-size: 2.2rem; font-weight: 600; color: var(--d-champ); }
-body.dk .bx-pair p { color: var(--d-ivory-70); }
-@media (max-width: 720px) { body.dk .bx-pair figure + figure { margin-top: 0; } }
 
 /* 6. rumah adat: kolom tak sama lebar */
 body.dk .bx-houses .bx-ph { aspect-ratio: 4 / 3; }
