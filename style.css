@@ -3843,3 +3843,254 @@ body.dk .pw-prep h2 { color: #302923; }
 body.dk .pw-prep-list h3 { color: #302923; }
 body.dk .pw-prep-list p { color: #5B5147; }
 body.dk .pw-num { background: #C5A66D; color: #292522; }
+
+
+/* ==========================================================================
+   WARM EDITORIAL / CULTURAL MAGAZINE — sistem warna bersama
+   Home · Tentang · Budaya · Potensi Daerah · Pariwisata (+ halaman detailnya)
+   Dimuat paling akhir. Hanya warna: background, teks, kartu, elemen visual.
+   Aturan: konten = ivory/cream · pembingkai (navbar, hero, footer) = charcoal ·
+           kartu foto & peta & sorotan = charcoal sebagai aksen.
+   ========================================================================== */
+:root {
+  --we-ivory: #F3EDE2;      /* background utama */
+  --we-cream: #EEE7DA;      /* background sekunder */
+  --we-card: #FBF8F1;       /* kartu teks di atas ivory/cream (ivory yang sedikit lebih terang) */
+  --we-char: #292522;       /* charcoal */
+  --we-brown: #302923;      /* dark brown */
+  --we-text: #51483F;       /* teks isi */
+  --we-gold: #C5A66D;       /* muted gold (dekoratif) */
+  --we-gold-ink: #7F6128;   /* emas tua untuk teks kecil di atas terang */
+  --we-terra: #8F5236;      /* aksen label di atas terang */
+  --we-line: rgba(41, 37, 34, .14);
+  --we-line-strong: rgba(41, 37, 34, .3);
+  --we-on-dark: #F3EDE3;
+  --we-champ: #E9DDC8;
+}
+
+/* ---------- 1. TOKEN: halaman konten menjadi terang, pembingkai tetap gelap ---------- */
+body.dk {
+  --ivory: var(--we-ivory); --warm-ivory: var(--we-ivory);
+  --cream: var(--we-cream); --beige: var(--we-cream); --sand-beige: var(--we-cream);
+  --paper: var(--we-card); --white: var(--we-card); --soft-white: var(--we-card);
+  --char: var(--we-char); --green: var(--we-char); --olive: var(--we-char); --deep-espresso: var(--we-char);
+  --muted: var(--we-text); --espresso-soft: var(--we-text);
+  --line: var(--we-line); --hairline: var(--we-line);
+  --gold-ink: var(--we-gold-ink); --brown-d: var(--we-gold-ink); --gold-deep: var(--we-gold-ink); --gold-text: var(--we-gold-ink);
+  --terracotta-text: var(--we-terra);
+  --shadow: 0 16px 30px -24px rgba(41, 37, 34, .38);
+  --shadow-up: 0 28px 46px -28px rgba(41, 37, 34, .48);
+  background: var(--we-ivory);
+  color: var(--we-text);
+  color-scheme: light;
+}
+body.dk.pw-page {
+  --pw-cream: var(--we-ivory); --pw-paper: var(--we-card); --pw-sand: var(--we-cream);
+  --pw-sand-d: var(--we-line-strong);
+  --pw-ink: var(--we-char); --pw-soft: var(--we-text);
+  --pw-terra: var(--we-terra); --pw-gold-ink: var(--we-gold-ink);
+  background: var(--we-ivory);
+  color: var(--we-text);
+}
+
+/* judul: gelap di area terang; kembali terang di pembingkai gelap */
+body.dk h1, body.dk h2, body.dk h3, body.dk h4 { color: var(--we-char); }
+body.dk .ab-intro h1, body.dk .bx-hero h1, body.dk .pw-head h1, body.dk .pw-hero h1,
+body.dk[data-page="potensi.html"] .page-head h1 { color: var(--we-on-dark); }
+body.dk h2 em { color: var(--we-gold-ink); }
+body.dk .kicker { color: var(--we-gold-ink); }
+body.dk[data-page="potensi.html"] .page-head .kicker { color: #CDB07A; }
+
+/* ---------- 2. TENTANG ---------- */
+body.dk[data-page="tentang.html"] .ab-id { background: var(--we-ivory); border: 0; }
+body.dk[data-page="tentang.html"] .ab-geo { background: var(--we-cream); }
+body.dk[data-page="tentang.html"] .ab-geo::before { opacity: .09; }
+body.dk[data-page="tentang.html"] .ab-head p,
+body.dk[data-page="tentang.html"] .ab-compass article p:last-child { color: var(--we-text); }
+body.dk[data-page="tentang.html"] .ab-head p strong { color: var(--we-char); }
+body.dk[data-page="tentang.html"] .ab-compass article {
+  background: var(--we-card); border-top: 3px solid var(--we-gold);
+  box-shadow: 0 0 0 1px var(--we-line), 0 22px 36px -30px rgba(41, 37, 34, .4);
+}
+body.dk[data-page="tentang.html"] .ab-compass article:hover { box-shadow: 0 0 0 1px rgba(127, 97, 40, .55), 0 30px 44px -30px rgba(41, 37, 34, .5); }
+body.dk[data-page="tentang.html"] .ab-compass h3 { color: var(--we-char); }
+body.dk[data-page="tentang.html"] .ab-dir { color: var(--we-terra); }
+body.dk[data-page="tentang.html"] .ab-rose { filter: drop-shadow(0 8px 18px rgba(127, 97, 40, .25)); }
+body.dk[data-page="tentang.html"] .ab-rose .major { fill: var(--we-card); stroke: var(--we-gold-ink); }
+body.dk[data-page="tentang.html"] .ab-rose .shade { fill: var(--we-gold-ink); }
+body.dk[data-page="tentang.html"] .ab-rose .minor { fill: var(--we-gold); }
+body.dk[data-page="tentang.html"] .ab-rose .ring { stroke: var(--we-gold); }
+body.dk[data-page="tentang.html"] .ab-rose .hub { fill: var(--we-char); stroke: var(--we-card); }
+
+/* wilayah: tanpa band penuh-lebar; langsung di atas ivory */
+body.dk[data-page="tentang.html"] #wilayah { background: none; box-shadow: none; clip-path: none; }
+body.dk[data-page="tentang.html"] .atlas-side .admin-hint {
+  background: var(--we-card); border-color: var(--we-line); border-left-color: var(--we-gold); color: var(--we-text);
+}
+body.dk[data-page="tentang.html"] .region-picker { background: var(--we-cream); border: 1px solid var(--we-line); }
+body.dk[data-page="tentang.html"] .region-chips-label { color: var(--we-gold-ink); }
+body.dk[data-page="tentang.html"] .region-chip {
+  background: var(--we-card); border-color: var(--we-line-strong); color: var(--we-char);
+}
+body.dk[data-page="tentang.html"] .region-chip:hover { background: #fff; border-color: var(--we-gold-ink); color: var(--we-char); }
+body.dk[data-page="tentang.html"] .region-chip.active { background: var(--we-char); border-color: var(--we-char); color: var(--we-on-dark); }
+body.dk[data-page="tentang.html"] .region-chip.active::after { color: var(--we-gold); }
+body.dk[data-page="tentang.html"] .region-chip.is-kota::before { background: var(--we-terra); }
+body.dk .ab-next { background: var(--we-cream); border-top: 0; }
+body.dk .ab-next-grid a { background: var(--we-card); border-color: var(--we-line); box-shadow: var(--shadow); }
+body.dk .ab-next-grid strong { color: var(--we-char); }
+body.dk .ab-next-grid span { color: var(--we-text); }
+
+/* ---------- 3. BUDAYA ---------- */
+/* daftar isi */
+body.dk[data-page="budaya.html"] .bx-index h2 { color: var(--we-gold-ink); }
+body.dk[data-page="budaya.html"] .bx-index ol { border-left-color: var(--we-line); }
+body.dk[data-page="budaya.html"] .bx-index a { color: var(--we-text); }
+body.dk[data-page="budaya.html"] .bx-index a:hover { color: var(--we-char); background: rgba(197, 166, 109, .16); }
+body.dk[data-page="budaya.html"] .bx-index a.is-active { color: var(--we-char); background: rgba(197, 166, 109, .22); }
+/* kepala bagian */
+body.dk[data-page="budaya.html"] .bx-sec > header::before { color: var(--we-gold-ink); }
+body.dk[data-page="budaya.html"] .bx-sec > header p { color: var(--we-text); }
+body.dk[data-page="budaya.html"] .bx-sec b { color: var(--we-char); }
+/* semua bagian rata di atas ivory (tidak ada panel gelap/terang bergantian) */
+body.dk[data-page="budaya.html"] #bahasa, body.dk[data-page="budaya.html"] #kuliner,
+body.dk[data-page="budaya.html"] #rumah, body.dk[data-page="budaya.html"] #busana {
+  background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; color: inherit;
+}
+/* adat */
+body.dk[data-page="budaya.html"] .bx-compare { background: var(--we-card); border-color: var(--we-line); box-shadow: var(--shadow); }
+body.dk[data-page="budaya.html"] .bx-compare > div + div { border-left-color: var(--we-line); }
+body.dk[data-page="budaya.html"] .bx-compare h3 { color: var(--we-char); }
+body.dk[data-page="budaya.html"] .bx-compare dt { color: var(--we-gold-ink); }
+body.dk[data-page="budaya.html"] .bx-compare dd { color: var(--we-text); }
+body.dk[data-page="budaya.html"] .bx-common { background: var(--we-cream); border-top-color: var(--we-line); color: var(--we-char); }
+@media (max-width: 560px) { body.dk[data-page="budaya.html"] .bx-compare > div + div { border-top-color: var(--we-line); } }
+/* bahasa & busana */
+body.dk[data-page="budaya.html"] .bx-facts div { border-bottom-color: var(--we-line); }
+body.dk[data-page="budaya.html"] .bx-facts dt { color: var(--we-char); }
+body.dk[data-page="budaya.html"] .bx-facts dd { color: var(--we-text); }
+body.dk[data-page="budaya.html"] #busana .bx-pair p { color: var(--we-text); }
+body.dk[data-page="budaya.html"] .bx-zoom { background: var(--we-cream); }
+/* kartu foto: foto sebagai visual, teks di bawahnya di atas ivory */
+body.dk[data-page="budaya.html"] .bx-ph { background: var(--we-char); border: 1px solid var(--we-line); box-shadow: 0 22px 36px -28px rgba(41, 37, 34, .55); }
+body.dk[data-page="budaya.html"] #kuliner .bx-food .bx-card { background: none; border: 0; box-shadow: none; }
+body.dk[data-page="budaya.html"] #rumah .bx-ph { border-color: var(--we-line); }
+body.dk[data-page="budaya.html"] .bx-card h3 { color: var(--we-char); }
+body.dk[data-page="budaya.html"] .bx-card:hover h3 { color: var(--we-gold-ink); }
+body.dk[data-page="budaya.html"] .bx-card p { color: var(--we-text); }
+body.dk[data-page="budaya.html"] .bx-card em { color: var(--we-gold-ink); }
+body.dk[data-page="budaya.html"] .bx-ph.is-missing { background-color: var(--we-cream); }
+/* daftar isi melayang di HP */
+@media (max-width: 960px) {
+  body.dk[data-page="budaya.html"] .bx-index { background: rgba(243, 237, 226, .96); border-bottom-color: var(--we-line); }
+  body.dk[data-page="budaya.html"] .bx-index a { background: var(--we-card); border-color: var(--we-line); color: var(--we-text); }
+  body.dk[data-page="budaya.html"] .bx-index a.is-active { background: var(--we-char); border-color: var(--we-char); color: var(--we-on-dark); }
+}
+
+/* ---------- 4. POTENSI DAERAH ---------- */
+body.dk[data-page="potensi.html"] .sec#potensi { background: var(--we-ivory); padding-top: 0; }
+/* hero charcoal penuh-lebar (page-head) */
+body.dk[data-page="potensi.html"] .page-head {
+  position: relative; isolation: isolate; border-bottom: 0;
+  padding-top: clamp(3rem, 6vw, 5.5rem);
+}
+body.dk[data-page="potensi.html"] .page-head::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); pointer-events: none;
+  background: radial-gradient(55% 90% at 88% 8%, rgba(197, 166, 109, .10), transparent 65%), linear-gradient(180deg, #2E2A26, #292522);
+  border-bottom: 1px solid rgba(197, 166, 109, .35);
+}
+body.dk[data-page="potensi.html"] .highlights { box-shadow: var(--shadow-up); border-color: rgba(41, 37, 34, .5); }
+/* kategori: semua rata di atas ivory (tanpa band bergantian) */
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even),
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even):nth-child(4n) {
+  background: none; box-shadow: none; clip-path: none; padding: 0; margin-bottom: 0;
+  margin-top: clamp(3.25rem, 6.5vw, 5.5rem);
+}
+body.dk[data-page="potensi.html"] .cat .cat-head,
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head { border-bottom-color: var(--we-line); }
+body.dk[data-page="potensi.html"] .cat-head h2,
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head h2 { color: var(--we-char); }
+body.dk[data-page="potensi.html"] .cat-head h2::before,
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head h2::before { color: var(--we-gold-ink); }
+body.dk[data-page="potensi.html"] .cat-head span,
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .cat-head span {
+  background: rgba(41, 37, 34, .05); border-color: var(--we-line-strong); color: var(--we-char);
+}
+/* kartu foto charcoal: gradasi hanya di bawah agar foto berlatar putih (singkong) tidak keruh */
+body.dk[data-page="potensi.html"] #potensi .pcard,
+body.dk[data-page="potensi.html"] #potensi .cat:nth-child(even) .pcard {
+  background: var(--we-char); border-color: rgba(41, 37, 34, .35); box-shadow: 0 26px 40px -30px rgba(41, 37, 34, .6);
+}
+body.dk[data-page="potensi.html"] #potensi .pcard .pcard-img::after {
+  background: linear-gradient(180deg, rgba(41, 37, 34, 0) 0%, rgba(41, 37, 34, 0) 36%, rgba(41, 37, 34, .66) 62%, rgba(41, 37, 34, .95) 100%);
+}
+/* detail komoditas */
+body.dk[data-page="potensi.html"] .detail .crumb { color: var(--we-text); }
+body.dk[data-page="potensi.html"] .detail .crumb a { border-bottom-color: var(--we-gold); }
+body.dk[data-page="potensi.html"] .detail .crumb a:hover { color: var(--we-gold-ink); border-color: var(--we-gold-ink); }
+body.dk[data-page="potensi.html"] .detail .back { color: var(--we-gold-ink); }
+body.dk[data-page="potensi.html"] .detail .back:hover { color: var(--we-char); }
+body.dk[data-page="potensi.html"] .detail .detail-img { border: 1px solid var(--we-line); }
+body.dk[data-page="potensi.html"] .detail-body h2 { color: var(--we-char); }
+body.dk[data-page="potensi.html"] .detail-body section { border-top-color: var(--we-line); }
+body.dk[data-page="potensi.html"] .detail-body .sources { border-top-color: var(--we-line-strong); }
+body.dk[data-page="potensi.html"] .detail-body .sources a { color: var(--we-gold-ink); }
+body.dk[data-page="potensi.html"] .detail-body .sources a:hover { color: var(--we-char); }
+body.dk[data-page="potensi.html"] .detail-body li::before { background: var(--we-gold); }
+body.dk[data-page="potensi.html"] .detail-nav a { background: var(--we-card); border-color: var(--we-line); color: var(--we-char); }
+body.dk[data-page="potensi.html"] .detail-nav a:hover { border-color: var(--we-gold-ink); color: var(--we-gold-ink); }
+
+/* ---------- 5. PARIWISATA ---------- */
+/* hero charcoal penuh-lebar */
+body.dk .pw-head { position: relative; isolation: isolate; }
+body.dk .pw-head::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); pointer-events: none;
+  background: radial-gradient(55% 90% at 88% 0%, rgba(197, 166, 109, .10), transparent 65%), linear-gradient(180deg, #2E2A26, #292522);
+  border-bottom: 1px solid rgba(197, 166, 109, .35);
+}
+/* grid destinasi: ivory (tanpa band terang buatan) */
+body.dk .pw-grid {
+  background: none; box-shadow: none; clip-path: none; margin: 0;
+  padding: clamp(1.75rem, 3.5vw, 2.5rem) 0 1.5rem;
+}
+body.dk .pw-card { background: var(--we-char); border-color: rgba(41, 37, 34, .35); box-shadow: 0 26px 40px -30px rgba(41, 37, 34, .6); }
+body.dk .pw-end { color: var(--we-text); }
+/* detail destinasi */
+body.dk .pw-intro, body.dk .pw-more-sec { background: none; box-shadow: none; clip-path: none; margin-top: 0; margin-bottom: 0; }
+body.dk .pw-intro h2, body.dk .pw-feats-sec h2, body.dk .pw-info h2, body.dk .pw-more-sec h2 { color: var(--we-char); }
+body.dk .pw-intro p { color: var(--we-text); }
+body.dk .pw-feat { background: var(--we-card); border-color: var(--we-line); border-top-color: var(--we-gold); box-shadow: var(--shadow); }
+body.dk .pw-feat h3 { color: var(--we-char); }
+body.dk .pw-feat p { color: var(--we-text); }
+body.dk .pw-prep { background: var(--we-cream); }
+body.dk .pw-facts, body.dk .pw-facts > div { border-color: var(--we-line); }
+body.dk .pw-facts dt { color: var(--we-text); }
+body.dk .pw-facts dd { color: var(--we-char); }
+body.dk .pw-fasil h3 { color: var(--we-char); }
+body.dk .pw-fasil li { background: var(--we-card); border-color: var(--we-line-strong); color: var(--we-char); }
+body.dk .pw-note { color: var(--we-text); }
+body.dk .pw-safe { background: var(--we-cream); border: 1px solid var(--we-line); }
+body.dk .pw-safe h3 { color: var(--we-char); }
+body.dk .pw-safe li { color: var(--we-text); }
+body.dk .pw-safe li::before { background: var(--we-gold-ink); }
+
+/* ---------- 6. BERANDA: konten ivory, hero & footer charcoal ---------- */
+body.home { --h-bg: #292522; }
+body.home .w-ivory { fill: var(--we-ivory); }
+body.home .explore {
+  background: linear-gradient(180deg, var(--we-ivory) 0%, var(--we-cream) 100%);
+  color: var(--we-char);
+}
+body.home .explore .kicker { color: var(--we-gold-ink); }
+body.home .explore .kicker::before { background: var(--we-gold); }
+body.home .explore-title { color: var(--we-char); }
+body.home .explore-title::after { background: linear-gradient(90deg, var(--we-gold), transparent); }
+body.home .explore-card { background: var(--we-char); border-color: rgba(41, 37, 34, .35); box-shadow: 0 28px 46px -30px rgba(41, 37, 34, .6); }
+body.home .nav.scrolled { background: rgba(41, 37, 34, .94); }
+/* footer Beranda disamakan dengan footer halaman lain */
+body.home .site-foot {
+  background: linear-gradient(180deg, #332F2A 0%, #242120 100%);
+  border-top: 1px solid rgba(201, 154, 82, .7);
+  box-shadow: 0 -16px 28px -22px rgba(0, 0, 0, .6);
+}
+body.home .site-foot-orn::after { box-shadow: 0 0 0 5px #2E2A26; }
