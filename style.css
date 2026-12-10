@@ -2586,7 +2586,7 @@ body.home .explore-title {
 }
 body.home .explore-title::after { content: ""; display: block; width: 64px; height: 2px; margin-top: 1.2rem; background: linear-gradient(90deg, var(--h-gold), transparent); }
 
-body.home .explore-grid { counter-reset: ex; align-items: start; gap: clamp(1rem, 2.2vw, 1.75rem); }
+body.home .explore-grid { counter-reset: ex; align-items: stretch; gap: clamp(1rem, 2.2vw, 1.75rem); }
 body.home .explore-card {
   counter-increment: ex; position: relative; isolation: isolate;
   display: flex; flex-direction: column; justify-content: flex-end;
@@ -2595,7 +2595,6 @@ body.home .explore-card {
   box-shadow: 0 30px 50px -34px rgba(0, 0, 0, .9);
   transition: opacity .9s var(--h-ease), transform .55s var(--h-ease), box-shadow .55s var(--h-ease), border-color .55s;
 }
-@media (min-width: 901px) { body.home .explore-card:nth-child(2) { margin-top: 3rem; } }
 body.home .explore-card .ex-text { display: contents; }
 
 body.home .explore-card > .ex-shape { position: absolute; inset: 0; z-index: -2; display: block; aspect-ratio: auto; background: var(--h-card); }
@@ -4152,3 +4151,7 @@ body.dk[data-page="potensi.html"] .page-head::after { content: none; display: no
 body.dk .pw-head,
 body.dk .pw-head::before,
 body.dk .pw-hero { border: 0; box-shadow: none; }
+
+/* Jelajahi: ketiga kartu sejajar */
+body.home .explore-grid { align-items: stretch; }
+body.home .explore-card:nth-child(2) { margin-top: 0; }
