@@ -4190,7 +4190,7 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
   }
 
   .nav .menu .nav-item, body .nav .menu .nav-item {
-    flex: 1 1 0; min-width: 0; display: flex; justify-content: center;
+    flex: 1 1 0; min-width: 0; max-width: 20%; display: flex; justify-content: center;
     border: 0 !important; margin: 0; padding: 0;
   }
   /* sisa dropdown/tombol submenu (kalau ada) tidak ditampilkan di tab bar */
@@ -4198,12 +4198,13 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 
   /* tiap tab: ikon di atas, label di bawah */
   .nav .menu .nav-link, body .nav .menu .nav-link, body.home .nav .menu .nav-link, body.dk .nav .menu .nav-link {
-    flex: 1; width: 100%; min-height: 54px;
+    flex: 1; width: 100%; min-height: 58px;
     display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
-    padding: .45rem .1rem !important; margin: 0;
+    padding: .5rem .15rem !important; margin: 0;
     border: 0 !important; border-radius: 16px;
-    font-size: .66rem !important; font-weight: 600; line-height: 1.1; letter-spacing: .01em;
-    white-space: nowrap; text-align: center; text-shadow: none !important;
+    font-size: .62rem !important; font-weight: 600; line-height: 1.15; letter-spacing: 0 !important;
+    text-transform: none !important; white-space: normal !important; text-align: center; text-wrap: balance;
+    min-width: 0; overflow: hidden; text-shadow: none !important;
     color: rgba(236, 229, 219, .68) !important;
     box-shadow: none !important;
     transition: background-color .25s, color .25s;
@@ -4250,6 +4251,6 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 
 /* layar sangat sempit: rapatkan sedikit */
 @media (max-width: 360px) {
-  .nav .menu .nav-link { font-size: .6rem !important; }
+  .nav .menu .nav-link { font-size: .58rem !important; padding-inline: .05rem !important; }
   .nav .menu .nav-link::before { width: 20px; height: 20px; }
 }
