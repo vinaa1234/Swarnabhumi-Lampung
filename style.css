@@ -4155,3 +4155,28 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 /* Jelajahi: ketiga kartu sejajar */
 body.home .explore-grid { align-items: stretch; }
 body.home .explore-card:nth-child(2) { margin-top: 0; }
+
+/* ==========================================================================
+   Hero Beranda (desktop): teks tidak lagi menimpa Menara Siger
+   Foto dipindah ke sisi kanan dan memudar ke charcoal di kiri; judul diperkecil.
+   Mobile (<= 860px) tidak diubah.
+   ========================================================================== */
+@media (min-width: 861px) {
+  body.home .siger-visual img {
+    inset: 0 0 0 auto;
+    width: min(64%, 1240px); height: 100%;
+    object-fit: cover; object-position: 50% 32%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 26%);
+  }
+  body.home .siger-visual::after {
+    background:
+      linear-gradient(90deg, rgba(41, 37, 34, .55) 0%, rgba(41, 37, 34, .25) 36%, rgba(41, 37, 34, 0) 58%),
+      linear-gradient(180deg, rgba(41, 37, 34, .5) 0%, rgba(41, 37, 34, 0) 20%, rgba(41, 37, 34, 0) 74%, rgba(41, 37, 34, .45) 100%);
+  }
+  body.home .siger-text { max-width: min(38rem, 46%); }
+  body.home .siger-text h1 { font-size: clamp(2.4rem, 4.2vw, 3.9rem); line-height: 1.06; margin-bottom: 1.3rem; }
+  body.home .siger-text .lead { max-width: 30rem; margin-bottom: 1.9rem; }
+  body.home .siger-grid { padding-block: clamp(1.5rem, 4vh, 3rem) clamp(5rem, 12vh, 7rem); }
+  body.home .orn { opacity: .14; }
+}
