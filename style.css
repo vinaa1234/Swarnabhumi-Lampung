@@ -4258,3 +4258,72 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 @media (prefers-reduced-motion: reduce) {
   .nav .menu .nav-link, .nav .menu .nav-link.active::before { animation: none !important; transition: none !important; }
 }
+
+/* ==========================================================================
+   BUDAYA — HERO DENGAN FOTO TARI TRADISIONAL LAMPUNG (full-width)
+   Hanya menyasar hero halaman Budaya (.bx-hero). Teks, label, ornamen, navbar,
+   dan struktur HTML tidak diubah.
+   Aset (letakkan di folder asset/, sama seperti gambar lain):
+     asset/tari-lampung-hero.jpg         desktop: penari di kanan, tepi kiri sudah
+                                         memudar ke charcoal agar ruang teks bersih
+     asset/tari-lampung-hero-mobile.jpg  mobile/tablet: foto utuh, tanpa crop
+   Palet: charcoal #292522 · beige (teks) · aksen gold (eyebrow, garis, ornamen).
+   ========================================================================== */
+
+/* Desktop: foto di sisi kanan, overlay charcoal gelap kiri -> kanan */
+body.dk[data-page="budaya.html"] .bx-hero {
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  min-height: clamp(30rem, 34vw, 44rem);
+}
+body.dk[data-page="budaya.html"] .bx-hero::before {
+  background:
+    linear-gradient(90deg,
+      rgba(41, 37, 34, .98) 0%,
+      rgba(41, 37, 34, .92) 34%,
+      rgba(41, 37, 34, .62) 52%,
+      rgba(41, 37, 34, .22) 70%,
+      rgba(41, 37, 34, .08) 100%),
+    radial-gradient(45% 80% at 90% 0%, rgba(201, 176, 132, .10), transparent 65%),
+    url("asset/tari-lampung-hero.jpg") right center / auto 100% no-repeat,
+    #292522;
+}
+/* ornamen tetap ada, dibuat lebih halus agar tidak mengganggu wajah penari */
+body.dk[data-page="budaya.html"] .bx-hero::after { opacity: .1; }
+body.dk[data-page="budaya.html"] .bx-hero p { text-shadow: 0 1px 14px rgba(20, 17, 16, .65); }
+
+/* Laptop kecil / tablet landscape: gradien lebih kuat + teks sedikit lebih sempit */
+@media (min-width: 901px) and (max-width: 1180px) {
+  body.dk[data-page="budaya.html"] .bx-hero::before {
+    background:
+      linear-gradient(90deg,
+        rgba(41, 37, 34, .98) 0%,
+        rgba(41, 37, 34, .93) 50%,
+        rgba(41, 37, 34, .60) 66%,
+        rgba(41, 37, 34, .25) 84%,
+        rgba(41, 37, 34, .10) 100%),
+      radial-gradient(45% 80% at 90% 0%, rgba(201, 176, 132, .10), transparent 65%),
+      url("asset/tari-lampung-hero.jpg") right center / auto 100% no-repeat,
+      #292522;
+  }
+  body.dk[data-page="budaya.html"] .bx-hero p { max-width: 30rem; }
+}
+
+/* Tablet portrait & mobile: teks di atas, foto utuh di bawah (penari tidak terpotong),
+   overlay charcoal memudar dari atas ke bawah */
+@media (max-width: 900px) {
+  body.dk[data-page="budaya.html"] .bx-hero {
+    display: block; min-height: 0;
+    padding-bottom: calc(57vw + 1.5rem);
+  }
+  body.dk[data-page="budaya.html"] .bx-hero::before {
+    background:
+      linear-gradient(180deg,
+        #292522 0%,
+        rgba(41, 37, 34, .78) 20%,
+        rgba(41, 37, 34, .30) 52%,
+        rgba(41, 37, 34, .10) 100%) center bottom / 100% 66.667vw no-repeat,
+      url("asset/tari-lampung-hero-mobile.jpg") center bottom / 100% auto no-repeat,
+      #292522;
+  }
+  body.dk[data-page="budaya.html"] .bx-hero::after { opacity: .08; }
+}
