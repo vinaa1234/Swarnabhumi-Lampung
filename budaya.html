@@ -12,36 +12,34 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=31">
 
-<!-- HERO BUDAYA: teks di kiri, foto di kanan (ditaruh setelah style.css supaya menang) -->
+<!-- HERO BUDAYA: foto sebagai background di sisi kanan, teks tetap di kiri -->
 <style>
-  /* matikan foto background lama dari style.css, sisakan warna charcoal */
-  body.dk[data-page="budaya.html"] .bx-hero::before { background: #292522; }
-
   body.dk[data-page="budaya.html"] .bx-hero {
-    display: block; min-height: 0;
-    padding-top: clamp(2.5rem, 5vw, 4rem);
-    padding-bottom: clamp(2.5rem, 5vw, 4rem);
+    display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+    min-height: clamp(30rem, 38vw, 42rem);
   }
-  body.dk[data-page="budaya.html"] .bx-hero-in {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: clamp(1.5rem, 4vw, 3.5rem);
-    align-items: center;
-  }
-  .bx-hero-photo {
-    margin: 0;
-    border-radius: 6px;
-    overflow: hidden;
-    border: 1px solid rgba(201, 176, 132, .45);
-    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
-    aspect-ratio: 3 / 2;
-    background: #1c1917;
-  }
-  .bx-hero-photo img {
-    display: block; width: 100%; height: 100%; object-fit: cover;
+  body.dk[data-page="budaya.html"] .bx-hero::before {
+    background:
+      linear-gradient(90deg,
+        #292522 0%,
+        rgba(41, 37, 34, .96) 32%,
+        rgba(41, 37, 34, .6) 52%,
+        rgba(41, 37, 34, .15) 75%,
+        rgba(41, 37, 34, 0) 100%),
+      url("asset/tari-lampung-hero.jpg") right center / auto 100% no-repeat,
+      #292522;
   }
   @media (max-width: 900px) {
-    body.dk[data-page="budaya.html"] .bx-hero-in { grid-template-columns: 1fr; }
+    body.dk[data-page="budaya.html"] .bx-hero {
+      display: block; min-height: 0;
+      padding-bottom: calc(67vw + 1.5rem);
+    }
+    body.dk[data-page="budaya.html"] .bx-hero::before {
+      background:
+        linear-gradient(180deg, #292522 0%, rgba(41, 37, 34, .7) 20%, rgba(41, 37, 34, .1) 100%) center bottom / 100% 66.667vw no-repeat,
+        url("asset/tari-lampung-hero.jpg") center bottom / 100% auto no-repeat,
+        #292522;
+    }
   }
 </style>
 </head>
@@ -72,9 +70,6 @@
         <h1>Adat, Bahasa, <em>dan Warisan</em></h1>
         <p>Dari dua kelompok adat hingga sepiring seruit: cara masyarakat Sai Bumi Ruwa Jurai menjaga jati dirinya.</p>
       </div>
-      <figure class="bx-hero-photo">
-        <img src="asset/tari-lampung-hero.jpg" alt="Penari Lampung mengenakan Siger emas dan busana adat merah" width="1050" height="700">
-      </figure>
     </div>
   </section>
 
