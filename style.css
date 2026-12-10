@@ -4180,3 +4180,74 @@ body.home .explore-card:nth-child(2) { margin-top: 0; }
   body.home .siger-grid { padding-block: clamp(1.5rem, 4vh, 3rem) clamp(5rem, 12vh, 7rem); }
   body.home .orn { opacity: .14; }
 }
+
+/* ==========================================================================
+   BOTTOM TAB BAR (HP & tablet kecil, <= 900px)
+   Menu navigasi yang tadinya di atas (hamburger) dipindah jadi bar melayang di bawah
+   layar, mudah dijangkau jempol. Tanpa perubahan HTML: ikon & label pendek dibuat
+   lewat CSS berdasarkan href tiap link. Desktop tidak berubah.
+   ========================================================================== */
+@media (max-width: 900px) {
+  /* backdrop-filter pada .nav membuat anak "fixed" menempel ke navbar, bukan ke layar. Matikan. */
+  html body .nav, html body.home .nav, html body.home .nav.scrolled, html body.dk .nav, html body.dk .nav.scrolled {
+    -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  }
+  html body .nav .burger { display: none !important; }
+
+  html body .nav .menu {
+    display: grid !important; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px;
+    position: fixed !important; top: auto !important; right: auto !important;
+    left: 50% !important; bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+    transform: translateX(-50%);
+    width: min(calc(100% - 24px), 520px); max-height: none !important; overflow: visible !important;
+    margin: 0 !important; padding: 6px !important; z-index: 120;
+    background: rgba(41, 37, 34, .94) !important;
+    -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+    border: 1px solid rgba(201, 176, 132, .38) !important; border-radius: 24px;
+    box-shadow: 0 18px 40px -14px rgba(0, 0, 0, .65), 0 0 0 1px rgba(0, 0, 0, .25) !important;
+  }
+  html body .nav .menu .nav-item { display: contents; border: 0; }
+
+  html body .nav .menu .nav-link {
+    display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+    min-height: 56px; padding: 8px 2px !important; margin: 0;
+    font-size: 0 !important; line-height: 1; letter-spacing: 0; text-transform: none; text-shadow: none;
+    color: rgba(236, 229, 219, .72) !important;
+    border: 0 !important; border-radius: 18px; box-shadow: none !important; background: transparent;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color .25s, color .25s, transform .2s;
+  }
+  html body .nav .menu .nav-link::before {
+    content: ""; display: block; width: 22px; height: 22px; flex: none;
+    background-color: currentColor;
+    -webkit-mask: var(--tab-ico) center / contain no-repeat; mask: var(--tab-ico) center / contain no-repeat;
+  }
+  html body .nav .menu .nav-link::after {
+    content: attr(data-tab); font: 600 .68rem/1.1 var(--sans, "Plus Jakarta Sans", system-ui, sans-serif);
+    letter-spacing: .01em; white-space: nowrap;
+  }
+  html body .nav .menu .nav-link:active { transform: scale(.94); }
+  html body .nav .menu .nav-link:hover { color: #EADFC8 !important; }
+  html body .nav .menu .nav-link.active {
+    color: #E3D3B4 !important; background: rgba(201, 176, 132, .18);
+    box-shadow: inset 0 0 0 1px rgba(201, 176, 132, .35) !important; padding-left: 2px !important;
+  }
+  html body .nav .menu .nav-link:focus-visible { outline: 2px solid #E3D3B4; outline-offset: -2px; }
+  html body .nav .menu a[href$="index.html"] { --tab-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 11l9-8 9 8'/%3E%3Cpath d='M5 10v10h5v-6h4v6h5V10'/%3E%3C/svg%3E"); }
+  html body .nav .menu a[href$="index.html"]::after { content: "Beranda"; }
+  html body .nav .menu a[href$="tentang.html"] { --tab-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z'/%3E%3Ccircle cx='12' cy='10' r='2.5'/%3E%3C/svg%3E"); }
+  html body .nav .menu a[href$="tentang.html"]::after { content: "Tentang"; }
+  html body .nav .menu a[href$="budaya.html"] { --tab-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 10l9-6 9 6'/%3E%3Cpath d='M5 10v8M10 10v8M14 10v8M19 10v8'/%3E%3Cpath d='M3 20h18'/%3E%3C/svg%3E"); }
+  html body .nav .menu a[href$="budaya.html"]::after { content: "Budaya"; }
+  html body .nav .menu a[href$="potensi.html"] { --tab-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21v-8'/%3E%3Cpath d='M12 13c0-4 3-6 7-6 0 4-3 6-7 6z'/%3E%3Cpath d='M12 16c0-3-2.5-5-6-5 0 3.5 2.5 5 6 5z'/%3E%3C/svg%3E"); }
+  html body .nav .menu a[href$="potensi.html"]::after { content: "Potensi"; }
+  html body .nav .menu a[href$="pariwisata.html"] { --tab-ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M15.5 8.5l-2 5-5 2 2-5z'/%3E%3C/svg%3E"); }
+  html body .nav .menu a[href$="pariwisata.html"]::after { content: "Wisata"; }
+
+  /* ruang di bawah halaman supaya footer tidak tertutup bar, dan tombol "ke atas" naik di atas bar */
+  footer, .foot, .site-foot { padding-bottom: calc(6.25rem + env(safe-area-inset-bottom)) !important; }
+  html body > .to-top { bottom: calc(5.9rem + env(safe-area-inset-bottom)) !important; }
+}
+@media (max-width: 900px) and (prefers-reduced-motion: reduce) {
+  html body .nav .menu .nav-link { transition: none; }
+}
