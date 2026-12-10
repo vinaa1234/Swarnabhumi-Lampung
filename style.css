@@ -4171,18 +4171,18 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 
   /* wadah */
   .nav .menu, body .nav .menu, body.home .nav .menu, body.dk .nav .menu {
-    display: flex !important; flex-direction: row !important; align-items: stretch; gap: 6px !important;
+    display: flex !important; flex-direction: row !important; align-items: stretch; gap: 4px !important;
     position: fixed !important; top: auto !important;
-    left: max(10px, env(safe-area-inset-left)) !important;
-    right: max(10px, env(safe-area-inset-right)) !important;
-    bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+    left: max(8px, env(safe-area-inset-left)) !important;
+    right: max(8px, env(safe-area-inset-right)) !important;
+    bottom: calc(4px + env(safe-area-inset-bottom)) !important;
     z-index: 80; width: auto; max-height: none !important; overflow: visible !important;
-    margin: 0 !important; padding: 6px !important;
+    margin: 0 !important; padding: 4px !important;
     background: rgba(30, 28, 27, .96) !important;
     -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
     border: 1px solid rgba(232, 213, 188, .14) !important;
-    border-radius: 20px;
-    box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .6), 0 2px 8px rgba(0, 0, 0, .3) !important;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px -10px rgba(0, 0, 0, .55), 0 1px 4px rgba(0, 0, 0, .3) !important;
   }
   .nav .menu .nav-item, body .nav .menu .nav-item {
     flex: 1 1 0; min-width: 0; display: flex; border: 0 !important; margin: 0; padding: 0;
@@ -4191,10 +4191,10 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 
   /* tile */
   .nav .menu .nav-link, body .nav .menu .nav-link, body.home .nav .menu .nav-link, body.dk .nav .menu .nav-link {
-    flex: 1; width: 100%; min-height: 62px; min-width: 0;
-    display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 7px;
-    padding: .5rem .1rem !important; margin: 0;
-    border: 0 !important; border-radius: 14px;
+    flex: 1; width: 100%; min-height: 46px; min-width: 0;
+    display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+    padding: .3rem .1rem !important; margin: 0;
+    border: 0 !important; border-radius: 12px;
     background: #3A3633 !important; color: #E8D5BC !important;
     box-shadow: none !important; text-shadow: none !important;
     /* teks asli disembunyikan; label pendek dipasang lewat ::after */
@@ -4216,7 +4216,7 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
   /* label pendek */
   .nav .menu .nav-link::after {
     content: "Beranda"; display: block;
-    font-size: .68rem; font-weight: 700; line-height: 1; letter-spacing: .01em;
+    font-size: .62rem; font-weight: 700; line-height: 1; letter-spacing: .01em;
     text-transform: none; white-space: nowrap; color: inherit;
   }
   .nav .menu .nav-link[href*="tentang"]::after { content: "Tentang"; }
@@ -4226,7 +4226,7 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 
   /* ikon garis (krem di tile gelap, gelap di tile krem) */
   .nav .menu .nav-link::before {
-    content: ""; display: block; flex: none; width: 24px; height: 24px;
+    content: ""; display: block; flex: none; width: 18px; height: 18px;
     background-repeat: no-repeat; background-position: center; background-size: contain;
     background-image: var(--ico);
     --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E8D5BC' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7v9H4z'/%3E%3Cpath d='M10 20v-5.5h4V20'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2724' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7v9H4z'/%3E%3Cpath d='M10 20v-5.5h4V20'/%3E%3C/svg%3E");
@@ -4242,16 +4242,17 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
   @keyframes tabPop { 0% { transform: scale(.7); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 
   /* ruang di bawah halaman + tombol kembali ke atas */
-  body .foot, body.dk .foot, body.home .foot {
-    padding-bottom: calc(6.25rem + env(safe-area-inset-bottom)) !important;
+  body .foot, body.dk .foot, body.home .foot, body.home .site-foot {
+    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)) !important;
   }
-  body > .to-top { bottom: calc(92px + env(safe-area-inset-bottom)) !important; }
+  body > .to-top { width: 40px; height: 40px; right: .75rem; bottom: calc(66px + env(safe-area-inset-bottom)) !important; }
 }
 
 @media (max-width: 360px) {
-  .nav .menu .nav-link::after { font-size: .62rem; }
-  .nav .menu .nav-link::before { width: 22px; height: 22px; }
-  .nav .menu { gap: 4px !important; }
+  .nav .menu .nav-link { min-height: 42px; }
+  .nav .menu .nav-link::after { font-size: .58rem; }
+  .nav .menu .nav-link::before { width: 16px; height: 16px; }
+  .nav .menu { gap: 3px !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
