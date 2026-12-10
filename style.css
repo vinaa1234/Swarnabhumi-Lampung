@@ -4246,3 +4246,55 @@ body.home .explore-card:nth-child(2) { margin-top: 0; }
 @media (max-width: 900px) and (prefers-reduced-motion: reduce) {
   html body .nav .menu .nav-link { transition: none; }
 }
+
+/* ==========================================================================
+   HERO BERANDA — disamakan dengan gambar referensi, TANPA BAYANGAN
+   - Overlay gelap (gradasi) di atas foto dihapus
+   - text-shadow & box-shadow di hero/navbar dihapus
+   - Navbar: huruf kapital, renggang, rata kanan, garis bawah emas di menu aktif
+   Mobile (<= 860px) tidak diubah. Taruh blok ini di PALING BAWAH style.css.
+   ========================================================================== */
+
+/* 1) Hapus semua bayangan teks (semua ukuran layar) */
+body.home .brand-text,
+body.home .nav .nav-link,
+body.home .siger-text h1,
+body.home .siger-text .lead,
+body.home .siger-text .kicker { text-shadow: none; }
+
+/* 2) Hapus bayangan tombol hero (semua ukuran layar) */
+body.home .siger-text .hero-actions .btn,
+body.home .siger-text .hero-actions .btn:hover { box-shadow: none; }
+
+@media (min-width: 861px) {
+  /* Foto penuh layar, menara di kanan, tanpa lapisan bayangan */
+  body.home .siger-visual::after { background: none; }
+  body.home .siger-visual img { object-position: 62% 40%; }
+
+  /* Teks hero seperti referensi */
+  body.home .siger-text { max-width: min(46rem, 56%); }
+  body.home .siger-text .kicker { color: #F1EBE2; letter-spacing: .24em; margin-bottom: 1.5rem; }
+  body.home .siger-text h1 {
+    font-size: clamp(2.6rem, 4.6vw, 4.5rem); line-height: 1.06; letter-spacing: -.01em;
+    color: #F5EFE4; margin-bottom: 1.8rem;
+  }
+  body.home .siger-text h1 em { color: #EADFC8; }
+  body.home .siger-text .lead { color: #F1EBE2; max-width: 27rem; margin-bottom: 2.2rem; }
+  body.home .siger-text .lead b { color: #fff; font-weight: 700; }
+  body.home .siger-text .hero-actions .btn { min-height: 58px; padding: .85rem 1.9rem; gap: 1rem; }
+  body.home .orn { opacity: .22; }
+}
+
+@media (min-width: 901px) {
+  /* Navbar transparan di atas foto, garis tipis di bawah */
+  body.home .nav { background: transparent; border-bottom: 1px solid rgba(243, 236, 224, .18); }
+  body.home .nav.scrolled { background: rgba(37, 37, 37, .92); }
+  body.home .menu { justify-content: flex-end; margin-inline: auto 0; gap: clamp(1.4rem, 2.6vw, 2.6rem); }
+  body.home .nav .nav-link {
+    font: 600 .8rem/1 var(--sans); letter-spacing: .1em; text-transform: uppercase;
+    color: #F1EBE2; padding: .6rem 0; border-bottom: 2px solid transparent;
+  }
+  body.home .nav .nav-link:hover { color: #EADFC8; border-color: rgba(205, 182, 140, .5); }
+  body.home .nav .nav-link.active { color: #F5EFE4; border-color: #CDB68C; }
+  body.home .brand-text { color: #F5EFE4; font-weight: 500; font-size: 1.45rem; }
+}
