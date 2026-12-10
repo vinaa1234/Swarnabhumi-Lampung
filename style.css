@@ -4157,39 +4157,22 @@ body.home .explore-grid { align-items: stretch; }
 body.home .explore-card:nth-child(2) { margin-top: 0; }
 
 /* ==========================================================================
-   Hero Beranda (desktop): foto Menara Siger jadi latar PENUH tanpa gradasi/bayangan gelap.
-   Menara digeser sedikit ke kanan, teks dirapikan dalam satu kartu charcoal di kiri
-   sehingga selalu terbaca dan tidak menimpa menara. Mobile (<= 860px) tidak diubah.
+   Hero Beranda (desktop): konsep latar KEMBALI seperti desain awal (foto penuh + gradasi
+   charcoal di kiri). Perubahan hanya: foto digeser sedikit ke kanan agar menara tidak
+   menimpa teks, dan teks dirapikan (judul lebih kecil, kolom lebih sempit).
+   Mobile (<= 860px) tidak diubah.
    ========================================================================== */
 @media (min-width: 861px) {
-  body.home .siger-visual {
-    inset: 0; width: 100%; height: 100%; aspect-ratio: auto; display: block; overflow: hidden; background: none;
-    -webkit-mask-image: none; mask-image: none;
-  }
-  body.home .siger-visual::before, body.home .siger-visual::after { content: none; display: none; background: none; }
   body.home .siger-visual img {
-    position: absolute; z-index: 1; inset: 0 auto 0 5%;
-    width: 105%; height: 100%; aspect-ratio: auto;
-    object-fit: cover; object-position: 50% 62%;
-    border: 0; border-radius: 0; filter: none; transform: none;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 8%);
-    mask-image: linear-gradient(90deg, transparent 0, #000 8%);
+    transform: translateX(9%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 14%);
   }
-
-  /* teks: satu kartu rapi */
-  body.home .siger-text {
-    max-width: min(38rem, 40%);
-    padding: clamp(1.5rem, 2.4vw, 2.25rem) clamp(1.5rem, 2.6vw, 2.4rem);
-    background: rgba(41, 37, 34, .78);
-    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
-    border: 1px solid rgba(201, 176, 132, .4);
-    border-radius: 24px;
-  }
-  body.home .siger-text .kicker { margin-bottom: 1.1rem; text-shadow: none; }
-  body.home .siger-text h1 { font-size: clamp(2.2rem, 3.1vw, 3rem); line-height: 1.08; margin-bottom: 1.1rem; text-shadow: none; }
-  body.home .siger-text .lead { max-width: none; margin-bottom: 1.6rem; font-size: .98rem; line-height: 1.75; text-shadow: none; }
+  body.home .siger-text { max-width: min(34rem, 40%); }
+  body.home .siger-text .kicker { margin-bottom: 1.2rem; }
+  body.home .siger-text h1 { font-size: clamp(2.3rem, 3.8vw, 3.5rem); line-height: 1.08; margin-bottom: 1.2rem; }
+  body.home .siger-text .lead { max-width: 27rem; margin-bottom: 1.8rem; font-size: .98rem; line-height: 1.75; }
   body.home .siger-grid { padding-block: clamp(1.5rem, 4vh, 3rem) clamp(5rem, 12vh, 7rem); }
-  body.home .orn { opacity: .14; }
 }
 
 /* ==========================================================================
