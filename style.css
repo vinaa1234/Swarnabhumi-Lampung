@@ -4156,112 +4156,104 @@ body.dk .pw-hero { border: 0; box-shadow: none; }
 
 /* =====================================================================
    BOTTOM TAB BAR (mobile)
-   Di layar <= 900px menu utama pindah dari atas ke bawah layar,
-   seperti navigasi aplikasi native. Header atas hanya menampilkan brand.
+   Di layar <= 900px menu utama pindah ke bawah layar sebagai deretan
+   "tile" membulat: tab aktif terisi krem, tab lain abu gelap.
    Blok ini sengaja ditaruh paling akhir agar menimpa aturan nav lama.
    ===================================================================== */
 @media (max-width: 900px) {
-  /* .nav tidak boleh punya backdrop-filter, kalau ada, menu "fixed" di dalamnya
-     akan menempel ke header, bukan ke layar. */
+  /* backdrop-filter di .nav membuat menu "fixed" menempel ke header, bukan layar */
   .nav, body .nav, body.home .nav, body.dk .nav {
     -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
   }
-
-  /* tombol burger tidak dipakai lagi */
   .burger, body .burger, body.home .burger { display: none !important; }
   .nav-in { justify-content: flex-start; }
   .brand { margin-right: auto; }
 
-  /* wadah tab bar */
+  /* wadah */
   .nav .menu, body .nav .menu, body.home .nav .menu, body.dk .nav .menu {
-    display: flex !important; flex-direction: row !important; align-items: stretch;
-    justify-content: space-between; gap: 2px !important;
+    display: flex !important; flex-direction: row !important; align-items: stretch; gap: 6px !important;
     position: fixed !important; top: auto !important;
     left: max(10px, env(safe-area-inset-left)) !important;
     right: max(10px, env(safe-area-inset-right)) !important;
     bottom: calc(10px + env(safe-area-inset-bottom)) !important;
     z-index: 80; width: auto; max-height: none !important; overflow: visible !important;
     margin: 0 !important; padding: 6px !important;
-    background: rgba(41, 37, 34, .94) !important;
-    -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
-    border: 1px solid rgba(205, 182, 140, .32) !important;
-    border-radius: 22px;
-    box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .55), 0 2px 8px rgba(0, 0, 0, .25) !important;
+    background: rgba(30, 28, 27, .96) !important;
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border: 1px solid rgba(232, 213, 188, .14) !important;
+    border-radius: 20px;
+    box-shadow: 0 18px 40px -12px rgba(0, 0, 0, .6), 0 2px 8px rgba(0, 0, 0, .3) !important;
   }
-
   .nav .menu .nav-item, body .nav .menu .nav-item {
-    flex: 1 1 0; min-width: 0; max-width: 20%; display: flex; justify-content: center;
-    border: 0 !important; margin: 0; padding: 0;
+    flex: 1 1 0; min-width: 0; display: flex; border: 0 !important; margin: 0; padding: 0;
   }
-  /* sisa dropdown/tombol submenu (kalau ada) tidak ditampilkan di tab bar */
   .nav .menu .nav-item > button, .nav .menu .nav-item > ul { display: none !important; }
 
-  /* tiap tab: ikon di atas, label di bawah */
+  /* tile */
   .nav .menu .nav-link, body .nav .menu .nav-link, body.home .nav .menu .nav-link, body.dk .nav .menu .nav-link {
-    flex: 1; width: 100%; min-height: 62px;
-    display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
-    padding: .4rem .15rem .45rem !important; margin: 0;
-    border: 0 !important; border-radius: 16px;
-    font-size: .62rem !important; font-weight: 600; line-height: 1.15; letter-spacing: 0 !important;
-    text-transform: none !important; white-space: normal !important; text-align: center; text-wrap: balance;
-    min-width: 0; overflow: visible; text-shadow: none !important;
-    color: rgba(236, 229, 219, .68) !important;
-    box-shadow: none !important;
-    transition: background-color .25s, color .25s;
+    flex: 1; width: 100%; min-height: 62px; min-width: 0;
+    display: flex !important; flex-direction: column; align-items: center; justify-content: center; gap: 7px;
+    padding: .5rem .1rem !important; margin: 0;
+    border: 0 !important; border-radius: 14px;
+    background: #3A3633 !important; color: #E8D5BC !important;
+    box-shadow: none !important; text-shadow: none !important;
+    /* teks asli disembunyikan; label pendek dipasang lewat ::after */
+    font-size: 0 !important; line-height: 0 !important; letter-spacing: 0 !important;
+    transition: background-color .25s, color .25s, transform .2s;
   }
-  .nav .menu .nav-link:hover { color: #ECE5DB !important; background: rgba(236, 229, 219, .06); }
+  .nav .menu .nav-link > * { font-size: 0 !important; }
+  .nav .menu .nav-link:hover { background: #46413D !important; }
+  .nav .menu .nav-link:active { transform: scale(.95); }
+  .nav .menu .nav-link:focus-visible { outline: 2px solid #E8D5BC; outline-offset: 2px; }
+
+  /* tile aktif: terisi krem */
   .nav .menu .nav-link.active, body .nav .menu .nav-link.active, body.home .nav .menu .nav-link.active, body.dk .nav .menu .nav-link.active {
-    color: #EADFC8 !important; font-weight: 700;
-    background: linear-gradient(180deg, rgba(201, 176, 132, .16), rgba(201, 176, 132, .04));
-    box-shadow: inset 0 0 0 1px rgba(201, 176, 132, .22) !important;
-    padding-left: .15rem !important;
+    background: #E8D5BC !important; color: #2B2724 !important;
+    box-shadow: 0 8px 18px -10px rgba(232, 213, 188, .55) !important;
+    padding-left: .1rem !important;
   }
-  .nav .menu .nav-link:focus-visible { outline: 2px solid #CDB68C; outline-offset: -2px; }
 
-  /* ikon: gambar berwarna (bukan mask) supaya tab aktif bisa pakai versi duotone */
+  /* label pendek */
+  .nav .menu .nav-link::after {
+    content: "Beranda"; display: block;
+    font-size: .68rem; font-weight: 700; line-height: 1; letter-spacing: .01em;
+    text-transform: none; white-space: nowrap; color: inherit;
+  }
+  .nav .menu .nav-link[href*="tentang"]::after { content: "Tentang"; }
+  .nav .menu .nav-link[href*="budaya"]::after { content: "Budaya"; }
+  .nav .menu .nav-link[href*="potensi"]::after { content: "Potensi"; }
+  .nav .menu .nav-link[href*="pariwisata"]::after { content: "Wisata"; }
+
+  /* ikon garis (krem di tile gelap, gelap di tile krem) */
   .nav .menu .nav-link::before {
-    content: ""; display: block; flex: none; width: 34px; height: 34px; border-radius: 50%;
-    background-repeat: no-repeat; background-position: center; background-size: 22px 22px;
+    content: ""; display: block; flex: none; width: 24px; height: 24px;
+    background-repeat: no-repeat; background-position: center; background-size: contain;
     background-image: var(--ico);
-    transition: transform .4s cubic-bezier(.34, 1.56, .64, 1), box-shadow .3s, background-color .3s;
-    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBC2B8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7v9H4z'/%3E%3Cpath d='M10 20v-5h4v5'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23292522' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7v9H4z' fill='%23292522' fill-opacity='.2'/%3E%3Cpath d='M10 20v-5h4v5'/%3E%3C/svg%3E");
+    --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E8D5BC' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7v9H4z'/%3E%3Cpath d='M10 20v-5.5h4V20'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2724' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 11l8-7 8 7v9H4z'/%3E%3Cpath d='M10 20v-5.5h4V20'/%3E%3C/svg%3E");
   }
-  .nav .menu .nav-link[href*="tentang"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBC2B8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 4L3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5z'/%3E%3Cpath d='M9 4v13.5M15 6.5V20'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23292522' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 4L3 6.5V20l6-2.5 6 2.5 6-2.5V4l-6 2.5z' fill='%23292522' fill-opacity='.2'/%3E%3Cpath d='M9 4v13.5M15 6.5V20'/%3E%3C/svg%3E"); }
-  .nav .menu .nav-link[href*="budaya"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBC2B8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 18.5L2.8 8.5l5 3.7L12 5l4.2 7.2 5-3.7-.7 10z'/%3E%3Cpath d='M5 21.5h14'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23292522' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 18.5L2.8 8.5l5 3.7L12 5l4.2 7.2 5-3.7-.7 10z' fill='%23292522' fill-opacity='.2'/%3E%3Cpath d='M5 21.5h14'/%3E%3C/svg%3E"); }
-  .nav .menu .nav-link[href*="potensi"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBC2B8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21v-9'/%3E%3Cpath d='M12 14C7 14 5 11 5 7c4 0 7 2 7 7z'/%3E%3Cpath d='M12 11c0-4 2.5-7 7-7 0 4-2.5 7-7 7z'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23292522' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21v-9'/%3E%3Cpath d='M12 14C7 14 5 11 5 7c4 0 7 2 7 7z' fill='%23292522' fill-opacity='.2'/%3E%3Cpath d='M12 11c0-4 2.5-7 7-7 0 4-2.5 7-7 7z' fill='%23292522' fill-opacity='.2'/%3E%3C/svg%3E"); }
-  .nav .menu .nav-link[href*="pariwisata"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CBC2B8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21.5s7-6 7-11.5a7 7 0 10-14 0c0 5.5 7 11.5 7 11.5z'/%3E%3Ccircle cx='12' cy='10' r='2.6'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23292522' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21.5s7-6 7-11.5a7 7 0 10-14 0c0 5.5 7 11.5 7 11.5z' fill='%23292522' fill-opacity='.2'/%3E%3Ccircle cx='12' cy='10' r='2.6'/%3E%3C/svg%3E"); }
-
-  .nav .menu .nav-link:hover::before { transform: translateY(-2px); }
-  .nav .menu .nav-link:active::before { transform: scale(.88); }
-
-  /* tab aktif: badge emas yang terangkat + ikon gelap duotone */
+  .nav .menu .nav-link[href*="tentang"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E8D5BC' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9.5L12 4l9 5.5z'/%3E%3Cpath d='M5.5 12v5.5M9.8 12v5.5M14.2 12v5.5M18.5 12v5.5'/%3E%3Cpath d='M3.5 20.5h17M4.5 18h15'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2724' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9.5L12 4l9 5.5z'/%3E%3Cpath d='M5.5 12v5.5M9.8 12v5.5M14.2 12v5.5M18.5 12v5.5'/%3E%3Cpath d='M3.5 20.5h17M4.5 18h15'/%3E%3C/svg%3E"); }
+  .nav .menu .nav-link[href*="budaya"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E8D5BC' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='12' cy='8' rx='8' ry='3'/%3E%3Cpath d='M4 8v8c0 1.7 3.6 3 8 3s8-1.3 8-3V8'/%3E%3Cpath d='M5.5 11.2l3.6 5.6 2.9-5.4 2.9 5.4 3.6-5.6'/%3E%3Cpath d='M8 2.5l3 2.4M16 2.5l-3 2.4'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2724' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='12' cy='8' rx='8' ry='3'/%3E%3Cpath d='M4 8v8c0 1.7 3.6 3 8 3s8-1.3 8-3V8'/%3E%3Cpath d='M5.5 11.2l3.6 5.6 2.9-5.4 2.9 5.4 3.6-5.6'/%3E%3Cpath d='M8 2.5l3 2.4M16 2.5l-3 2.4'/%3E%3C/svg%3E"); }
+  .nav .menu .nav-link[href*="potensi"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E8D5BC' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21V7.5'/%3E%3Cpath d='M12 2.8c1.3 1.3 1.3 3.2 0 4.7-1.3-1.5-1.3-3.4 0-4.7z'/%3E%3Cpath d='M12 11c-2.5.2-4.3-1.3-4.5-3.8 2.5-.2 4.3 1.3 4.5 3.8z'/%3E%3Cpath d='M12 11c2.5.2 4.3-1.3 4.5-3.8-2.5-.2-4.3 1.3-4.5 3.8z'/%3E%3Cpath d='M12 16.5c-2.5.2-4.3-1.3-4.5-3.8 2.5-.2 4.3 1.3 4.5 3.8z'/%3E%3Cpath d='M12 16.5c2.5.2 4.3-1.3 4.5-3.8-2.5-.2-4.3 1.3-4.5 3.8z'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2724' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21V7.5'/%3E%3Cpath d='M12 2.8c1.3 1.3 1.3 3.2 0 4.7-1.3-1.5-1.3-3.4 0-4.7z'/%3E%3Cpath d='M12 11c-2.5.2-4.3-1.3-4.5-3.8 2.5-.2 4.3 1.3 4.5 3.8z'/%3E%3Cpath d='M12 11c2.5.2 4.3-1.3 4.5-3.8-2.5-.2-4.3 1.3-4.5 3.8z'/%3E%3Cpath d='M12 16.5c-2.5.2-4.3-1.3-4.5-3.8 2.5-.2 4.3 1.3 4.5 3.8z'/%3E%3Cpath d='M12 16.5c2.5.2 4.3-1.3 4.5-3.8-2.5-.2-4.3 1.3-4.5 3.8z'/%3E%3C/svg%3E"); }
+  .nav .menu .nav-link[href*="pariwisata"]::before { --ico: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E8D5BC' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21.5s7-6 7-11.5a7 7 0 10-14 0c0 5.5 7 11.5 7 11.5z'/%3E%3Ccircle cx='12' cy='10' r='2.6'/%3E%3C/svg%3E"); --ico-on: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B2724' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 21.5s7-6 7-11.5a7 7 0 10-14 0c0 5.5 7 11.5 7 11.5z'/%3E%3Ccircle cx='12' cy='10' r='2.6'/%3E%3C/svg%3E"); }
   .nav .menu .nav-link.active::before {
-    background-image: var(--ico-on), linear-gradient(145deg, #F2E8D2, #C9B084);
-    background-size: 22px 22px, 100% 100%;
-    box-shadow: 0 8px 16px -6px rgba(201, 176, 132, .8), inset 0 1px 0 rgba(255, 255, 255, .55);
-    transform: translateY(-5px);
-    animation: tabPop .55s cubic-bezier(.34, 1.56, .64, 1);
+    background-image: var(--ico-on);
+    animation: tabPop .45s cubic-bezier(.34, 1.56, .64, 1);
   }
-  @keyframes tabPop {
-    0%   { transform: translateY(4px) scale(.7); }
-    60%  { transform: translateY(-9px) scale(1.08); }
-    100% { transform: translateY(-5px) scale(1); }
-  }
+  @keyframes tabPop { 0% { transform: scale(.7); } 60% { transform: scale(1.15); } 100% { transform: scale(1); } }
 
-  /* beri ruang di bawah halaman supaya footer tidak tertutup tab bar */
+  /* ruang di bawah halaman + tombol kembali ke atas */
   body .foot, body.dk .foot, body.home .foot {
-    padding-bottom: calc(6.75rem + env(safe-area-inset-bottom)) !important;
+    padding-bottom: calc(6.25rem + env(safe-area-inset-bottom)) !important;
   }
-  /* tombol "kembali ke atas" naik di atas tab bar */
-  body > .to-top { bottom: calc(96px + env(safe-area-inset-bottom)) !important; }
+  body > .to-top { bottom: calc(92px + env(safe-area-inset-bottom)) !important; }
 }
 
-/* layar sangat sempit: rapatkan sedikit */
 @media (max-width: 360px) {
-  .nav .menu .nav-link { font-size: .58rem !important; padding-inline: .05rem !important; }
-  .nav .menu .nav-link::before { width: 30px; height: 30px; background-size: 20px 20px; }
+  .nav .menu .nav-link::after { font-size: .62rem; }
+  .nav .menu .nav-link::before { width: 22px; height: 22px; }
+  .nav .menu { gap: 4px !important; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .nav .menu .nav-link::before, .nav .menu .nav-link.active::before { animation: none !important; transition: none !important; }
+  .nav .menu .nav-link, .nav .menu .nav-link.active::before { animation: none !important; transition: none !important; }
 }
