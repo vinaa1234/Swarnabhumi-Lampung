@@ -2595,7 +2595,8 @@ body.home .explore-card {
   box-shadow: 0 30px 50px -34px rgba(0, 0, 0, .9);
   transition: opacity .9s var(--h-ease), transform .55s var(--h-ease), box-shadow .55s var(--h-ease), border-color .55s;
 }
-@media (min-width: 901px) { body.home .explore-card:nth-child(2) { margin-top: 3rem; } }
+/* Kartu dibuat sejajar: offset kartu tengah dihapus */
+@media (min-width: 901px) { body.home .explore-card:nth-child(2) { margin-top: 0; } }
 body.home .explore-card .ex-text { display: contents; }
 
 body.home .explore-card > .ex-shape { position: absolute; inset: 0; z-index: -2; display: block; aspect-ratio: auto; background: var(--h-card); }
