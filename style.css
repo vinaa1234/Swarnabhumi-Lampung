@@ -4157,26 +4157,26 @@ body.home .explore-grid { align-items: stretch; }
 body.home .explore-card:nth-child(2) { margin-top: 0; }
 
 /* ==========================================================================
-   Hero Beranda (desktop): teks tidak lagi menimpa Menara Siger
-   Foto dipindah ke sisi kanan dan memudar ke charcoal di kiri; judul diperkecil.
-   Mobile (<= 860px) tidak diubah.
+   Hero Beranda (desktop): foto Menara Siger tetap jadi latar penuh (seperti desain awal),
+   tetapi menara digeser ke kanan supaya tidak menimpa teks. Teks dirapikan & diberi
+   pelindung gradasi charcoal di sisi kiri. Mobile (<= 860px) tidak diubah.
    ========================================================================== */
 @media (min-width: 861px) {
   body.home .siger-visual img {
-    inset: 0 0 0 auto;
-    width: min(64%, 1240px); height: 100%;
+    inset: 0 auto 0 20%;                 /* geser foto ke kanan: menara berada di sekitar 70% lebar layar */
+    width: 100%; height: 100%;
     object-fit: cover; object-position: 50% 32%;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26%);
-    mask-image: linear-gradient(90deg, transparent 0, #000 26%);
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 30%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 30%);
   }
   body.home .siger-visual::after {
     background:
-      linear-gradient(90deg, rgba(41, 37, 34, .55) 0%, rgba(41, 37, 34, .25) 36%, rgba(41, 37, 34, 0) 58%),
-      linear-gradient(180deg, rgba(41, 37, 34, .5) 0%, rgba(41, 37, 34, 0) 20%, rgba(41, 37, 34, 0) 74%, rgba(41, 37, 34, .45) 100%);
+      linear-gradient(90deg, rgba(41, 37, 34, .94) 0%, rgba(41, 37, 34, .82) 24%, rgba(41, 37, 34, .5) 42%, rgba(41, 37, 34, .12) 58%, rgba(41, 37, 34, 0) 70%),
+      linear-gradient(180deg, rgba(41, 37, 34, .55) 0%, rgba(41, 37, 34, 0) 20%, rgba(41, 37, 34, 0) 72%, rgba(41, 37, 34, .5) 100%);
   }
-  body.home .siger-text { max-width: min(38rem, 46%); }
+  body.home .siger-text { max-width: min(36rem, 44%); }
   body.home .siger-text h1 { font-size: clamp(2.4rem, 4.2vw, 3.9rem); line-height: 1.06; margin-bottom: 1.3rem; }
-  body.home .siger-text .lead { max-width: 30rem; margin-bottom: 1.9rem; }
+  body.home .siger-text .lead { max-width: 28rem; margin-bottom: 1.9rem; text-shadow: 0 1px 16px rgba(41, 37, 34, .85); }
   body.home .siger-grid { padding-block: clamp(1.5rem, 4vh, 3rem) clamp(5rem, 12vh, 7rem); }
   body.home .orn { opacity: .14; }
 }
