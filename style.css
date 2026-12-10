@@ -4298,3 +4298,38 @@ body.home .siger-text .hero-actions .btn:hover { box-shadow: none; }
   body.home .nav .nav-link.active { color: #F5EFE4; border-color: #CDB68C; }
   body.home .brand-text { color: #F5EFE4; font-weight: 500; font-size: 1.45rem; }
 }
+
+/* ==========================================================================
+   HERO BERANDA — perbaikan lanjutan (v2)
+   Penyebab foto zoom & kiri gelap: aturan lama menggeser foto (translateX 16%),
+   memberi mask pudar di kiri, dan parallax scale(1.2). Semua dinetralkan di sini.
+   Foto sekarang naik ke belakang navbar, seperti di referensi.
+   ========================================================================== */
+@media (min-width: 861px) {
+  body.home .siger-hero { margin-top: calc(-1 * var(--nav-h)); }
+  body.home .siger-hero .siger-visual { inset: 0; width: 100%; height: 100%; }
+  body.home .siger-hero .siger-visual::before,
+  body.home .siger-hero .siger-visual::after { content: none; display: none; background: none; }
+  body.home .siger-hero .siger-visual img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    transform: none !important; will-change: auto;
+    -webkit-mask-image: none; mask-image: none;
+    object-fit: cover; object-position: 70% 8%;   /* naikkan angka kedua = tampilkan bagian atas menara */
+  }
+}
+@media (min-width: 901px) {
+  body.home .nav, body.home .nav:not(.scrolled) {
+    background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none;
+    border-bottom: 1px solid rgba(243, 236, 224, .18);
+  }
+  body.home .nav.scrolled { background: rgba(37, 37, 37, .92); }
+}
+/* tanpa bayangan: spesifisitas dinaikkan agar pasti menang */
+body.home .siger-hero .siger-text h1,
+body.home .siger-hero .siger-text .lead,
+body.home .siger-hero .siger-text .kicker,
+body.home .nav .brand-text,
+body.home .nav .nav-link { text-shadow: none; }
+body.home .siger-hero .siger-text .hero-actions .btn,
+body.home .siger-hero .siger-text .hero-actions .btn:hover,
+body.home .siger-hero .siger-text .hero-actions .btn:focus-visible { box-shadow: none; }
