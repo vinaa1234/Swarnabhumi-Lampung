@@ -4604,3 +4604,23 @@ body.dk[data-page="tentang.html"] .ab-rose {
   body.dk[data-page="tentang.html"] .ab-compass { gap: 2.2rem; }
   body.dk[data-page="tentang.html"] .ab-compass article { text-align: center; border: 0; padding: 2.3rem 1.3rem 1.4rem; }
 }
+
+
+/* ==========================================================================
+   TENTANG v36 — foto Bandar Lampung tidak terpotong di HP/tablet
+   Foto aslinya potret (±4:5), jadi di semua ukuran layar bingkai dibuat 4:5.
+   ========================================================================== */
+body.dk[data-page="tentang.html"] .ab-photo,
+body.dk[data-page="tentang.html"] .ab-photo[class] {
+  aspect-ratio: 4 / 5; max-height: none; height: auto;
+}
+body.dk[data-page="tentang.html"] .ab-photo img { object-fit: cover; object-position: 50% 30%; }
+@media (max-width: 960px) {
+  body.dk[data-page="tentang.html"] .ab-photo { aspect-ratio: 4 / 5; max-height: none; max-width: 440px; justify-self: center; width: calc(100% - 28px); margin: 0 auto; }
+}
+@media (max-width: 520px) {
+  body.dk[data-page="tentang.html"] .ab-photo { aspect-ratio: 4 / 5; max-height: none; width: calc(100% - 24px); margin: 0 auto; }
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  body.dk[data-page="tentang.html"] .ab-photo { aspect-ratio: 4 / 5; max-height: none; max-width: 320px; }
+}
