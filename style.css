@@ -4742,3 +4742,39 @@ body.dk .nav:has(.menu.open) { background: rgba(37, 33, 30, .98); }
 body.dk .brand-text, body.dk .nav .nav-link { text-shadow: 0 1px 10px rgba(37, 33, 30, .55); }
 /* bagian pertama setiap halaman memberi ruang untuk navbar yang menimpanya */
 body.dk main > :first-child { padding-top: calc(var(--nav-h, 88px) + clamp(2rem, 4vw, 3.5rem)); }
+
+
+/* ==========================================================================
+   v41 — navigasi bawah di HP: satu bilah kapsul melayang (bukan 5 kotak terpisah)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .nav .menu, body .nav .menu, body.home .nav .menu, body.dk .nav .menu {
+    left: max(14px, env(safe-area-inset-left)) !important;
+    right: max(14px, env(safe-area-inset-right)) !important;
+    bottom: calc(10px + env(safe-area-inset-bottom)) !important;
+    gap: 2px !important; padding: 6px !important;
+    background: rgba(32, 29, 27, .88) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.2); backdrop-filter: blur(18px) saturate(1.2);
+    border: 1px solid rgba(201, 176, 132, .28) !important;
+    border-radius: 28px;
+    box-shadow: 0 18px 36px -14px rgba(0, 0, 0, .7), 0 2px 8px rgba(0, 0, 0, .35) !important;
+  }
+  .nav .menu .nav-link, body .nav .menu .nav-link, body.home .nav .menu .nav-link, body.dk .nav .menu .nav-link {
+    min-height: 54px; gap: 4px; border-radius: 22px;
+    background: transparent !important; color: #CBBFAE !important;
+  }
+  .nav .menu .nav-link:hover { background: rgba(236, 229, 219, .08) !important; }
+  .nav .menu .nav-link::before { width: 20px; height: 20px; }
+  .nav .menu .nav-link::after { font-size: .7rem; font-weight: 600; letter-spacing: .01em; }
+  .nav .menu .nav-link.active, body .nav .menu .nav-link.active, body.home .nav .menu .nav-link.active, body.dk .nav .menu .nav-link.active {
+    background: linear-gradient(180deg, #EFE3CC, #DCC9A2) !important; color: #292522 !important;
+    box-shadow: 0 8px 18px -10px rgba(220, 201, 162, .7) !important;
+  }
+  .nav .menu .nav-link.active::after { font-weight: 700; }
+
+  /* ruang di bawah halaman + tombol kembali ke atas menyesuaikan bilah yang lebih tinggi */
+  body .foot, body.dk .foot, body.home .foot, body.home .site-foot {
+    padding-bottom: calc(6rem + env(safe-area-inset-bottom)) !important;
+  }
+  body > .to-top { bottom: calc(86px + env(safe-area-inset-bottom)) !important; }
+}
