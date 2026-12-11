@@ -4512,41 +4512,40 @@ body.dk[data-page="tentang.html"] .ab-stats > div {
 }
 body.dk[data-page="tentang.html"] .ab-stats dd { color: #E3D3B4; }
 
-/* ---------- FOTO: persegi panjang membulat + bingkai emas bergeser ---------- */
+/* ---------- FOTO: bingkai emas simetris (frame-dalam-frame), foto rata tengah ---------- */
 body.dk[data-page="tentang.html"] .ab-photo {
-  overflow: visible; outline: 0; background: transparent; border-radius: 28px;
-  max-width: min(500px, 100%); margin: 0 22px 22px 0;
+  overflow: visible; outline: 0; background: transparent; border-radius: 26px;
+  max-width: min(480px, 100%); margin: 0 18px 0 0; align-self: center; justify-self: center;
   box-shadow: none; isolation: isolate;
 }
 body.dk[data-page="tentang.html"] .ab-photo::before {
-  content: ""; position: absolute; inset: 0; z-index: -3;
-  transform: translate(22px, 22px);
-  border: 1px solid #C9B084; border-radius: 28px;
+  content: ""; position: absolute; inset: -14px; z-index: -3; transform: none;
+  border: 1px solid rgba(201, 176, 132, .75); border-radius: 40px;
 }
 body.dk[data-page="tentang.html"] .ab-photo img {
-  border-radius: 28px; animation: none; transform: none;
-  box-shadow: 0 34px 60px -26px rgba(0, 0, 0, .85);
-  object-position: 50% 45%;
+  border-radius: 26px; animation: none; transform: none;
+  box-shadow: 0 30px 60px -28px rgba(0, 0, 0, .85);
+  object-position: 50% 12%;
 }
 body.dk[data-page="tentang.html"] .ab-photo::after {
-  border-radius: 28px;
-  background: linear-gradient(to top, rgba(26, 21, 18, .92) 0%, rgba(26, 21, 18, .5) 26%, rgba(26, 21, 18, 0) 55%);
+  border-radius: 26px;
+  background: linear-gradient(to top, rgba(26, 21, 18, .9) 0%, rgba(26, 21, 18, .45) 20%, rgba(26, 21, 18, 0) 42%);
 }
 body.dk[data-page="tentang.html"] .ab-photo figcaption {
-  padding: 1.6rem 1.7rem 1.5rem; font: 600 1.5rem/1.2 var(--serif); font-style: normal; letter-spacing: -.005em;
+  padding: 1.4rem 1.6rem 1.35rem; font: 600 1.7rem/1.1 var(--serif); font-style: normal; letter-spacing: -.005em;
 }
 body.dk[data-page="tentang.html"] .ab-photo figcaption::before {
-  content: "Ibu kota provinsi"; display: block; margin-bottom: .45rem;
-  font: 700 .7rem/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #E3D3B4;
+  content: "Ibu kota provinsi"; display: block; margin-bottom: .5rem;
+  font: 700 .68rem/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #E3D3B4;
 }
 
 @media (max-width: 960px) {
-  body.dk[data-page="tentang.html"] .ab-photo { max-width: none; margin: 0 16px 16px 0; }
-  body.dk[data-page="tentang.html"] .ab-photo::before { transform: translate(16px, 16px); }
+  body.dk[data-page="tentang.html"] .ab-photo { max-width: none; margin: 0 14px; justify-self: stretch; }
+  body.dk[data-page="tentang.html"] .ab-photo::before { inset: -10px; border-radius: 36px; }
 }
 @media (max-width: 520px) {
-  body.dk[data-page="tentang.html"] .ab-photo { border-radius: 20px; width: auto; margin: 0 12px 12px 0; }
-  body.dk[data-page="tentang.html"] .ab-photo::before { transform: translate(12px, 12px); border-radius: 20px; }
+  body.dk[data-page="tentang.html"] .ab-photo { border-radius: 20px; width: auto; margin: 0 10px; }
+  body.dk[data-page="tentang.html"] .ab-photo::before { inset: -8px; border-radius: 28px; }
   body.dk[data-page="tentang.html"] .ab-photo img, body.dk[data-page="tentang.html"] .ab-photo::after { border-radius: 20px; }
-  body.dk[data-page="tentang.html"] .ab-photo figcaption { font-size: 1.2rem; padding: 1.2rem 1.2rem 1.1rem; }
+  body.dk[data-page="tentang.html"] .ab-photo figcaption { font-size: 1.35rem; padding: 1.1rem 1.2rem 1rem; }
 }
