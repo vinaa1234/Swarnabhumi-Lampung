@@ -4694,3 +4694,51 @@ body.dk[data-page="tentang.html"] .region-drawer #regionNext { background: #C9B0
 body.dk[data-page="tentang.html"] .region-drawer #regionNext:hover { background: #DCC9A2; color: #292522; }
 body.dk[data-page="tentang.html"] .region-drawer .region-step:disabled { background: transparent; color: #CBC2B8; border-color: rgba(236, 229, 219, .25); }
 body.dk[data-page="tentang.html"] .region-drawer .region-counter { font-size: .8rem; color: #CBC2B8 !important; }
+
+
+/* ==========================================================================
+   TENTANG v39 — navbar transparan seperti Beranda (menyatu dengan hero),
+   berubah jadi kaca gelap saat halaman digulir
+   ========================================================================== */
+body.dk[data-page="tentang.html"] .nav {
+  position: sticky; top: 0; z-index: 50;
+  margin-bottom: calc(-1 * var(--nav-h, 88px));
+  background: linear-gradient(180deg, rgba(37, 33, 30, .72) 0%, rgba(37, 33, 30, .32) 60%, rgba(37, 33, 30, 0) 100%);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  border-bottom: 1px solid transparent; box-shadow: none;
+  transition: background-color .4s ease, border-color .4s ease, box-shadow .4s ease;
+}
+body.dk[data-page="tentang.html"] .nav.scrolled {
+  background: rgba(37, 33, 30, .9);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+  border-bottom-color: rgba(201, 176, 132, .22);
+  box-shadow: 0 18px 40px -26px rgba(0, 0, 0, .85);
+}
+body.dk[data-page="tentang.html"] .nav:has(.menu.open) { background: rgba(37, 33, 30, .98); }
+body.dk[data-page="tentang.html"] .brand-text, body.dk[data-page="tentang.html"] .nav .nav-link { text-shadow: 0 1px 10px rgba(37, 33, 30, .55); }
+/* hero memberi ruang untuk navbar yang menimpanya */
+body.dk[data-page="tentang.html"] .ab-intro { padding-top: var(--nav-h, 88px); }
+
+
+/* ==========================================================================
+   v40 — navbar transparan seperti Beranda di SEMUA halaman gelap
+   (Tentang, Budaya, Potensi, Pariwisata): transparan di atas, kaca gelap saat digulir
+   ========================================================================== */
+body.dk .nav {
+  position: sticky; top: 0; z-index: 50;
+  margin-bottom: calc(-1 * var(--nav-h, 88px));
+  background: linear-gradient(180deg, rgba(37, 33, 30, .72) 0%, rgba(37, 33, 30, .32) 60%, rgba(37, 33, 30, 0) 100%);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  border-bottom: 1px solid transparent; box-shadow: none;
+  transition: background-color .4s ease, border-color .4s ease, box-shadow .4s ease;
+}
+body.dk .nav.scrolled {
+  background: rgba(37, 33, 30, .9);
+  -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2);
+  border-bottom-color: rgba(201, 176, 132, .22);
+  box-shadow: 0 18px 40px -26px rgba(0, 0, 0, .85);
+}
+body.dk .nav:has(.menu.open) { background: rgba(37, 33, 30, .98); }
+body.dk .brand-text, body.dk .nav .nav-link { text-shadow: 0 1px 10px rgba(37, 33, 30, .55); }
+/* bagian pertama setiap halaman memberi ruang untuk navbar yang menimpanya */
+body.dk main > :first-child { padding-top: calc(var(--nav-h, 88px) + clamp(2rem, 4vw, 3.5rem)); }
