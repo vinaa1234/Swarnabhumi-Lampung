@@ -5129,3 +5129,25 @@ body.dk[data-page="budaya.html"] .bx-pair .bx-zoom img {
   body.dk[data-page="budaya.html"] .bx-adat .bx-zoom,
   body.dk[data-page="budaya.html"] .bx-bahasa .bx-zoom { aspect-ratio: var(--bx-photo-ratio); min-height: 0; }
 }
+
+/* =========================================================
+   REVISI: foto memenuhi bingkai (tanpa pita kosong)
+   Bingkai 3:2 mengikuti bentuk foto asli, jadi hampir tidak ada
+   bagian yang terpotong. Hanya Aksara, Tapis, dan Siger yang tetap
+   utuh (contain) karena berupa gambar/objek di latar putih.
+   ========================================================= */
+body.dk[data-page="budaya.html"] { --bx-photo-ratio: 3 / 2; }
+
+body.dk[data-page="budaya.html"] .bx-ph img,
+body.dk[data-page="budaya.html"] .bx-dance .bx-ph img,
+body.dk[data-page="budaya.html"] .bx-food .bx-ph img,
+body.dk[data-page="budaya.html"] .bx-houses .bx-ph img,
+body.dk[data-page="budaya.html"] .bx-adat .bx-zoom img {
+  object-fit: cover; object-position: center;
+}
+body.dk[data-page="budaya.html"] .bx-bahasa .bx-zoom img,
+body.dk[data-page="budaya.html"] .bx-pair .bx-zoom img {
+  object-fit: contain; padding: .75rem; background: #fff;
+}
+body.dk[data-page="budaya.html"] .bx-bahasa .bx-zoom,
+body.dk[data-page="budaya.html"] .bx-pair .bx-zoom { background: #fff; }
