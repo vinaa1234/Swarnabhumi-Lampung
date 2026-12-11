@@ -5158,7 +5158,7 @@ body.dk[data-page="potensi.html"] .potensi-hero {
   isolation: isolate;
   display: flex;
   align-items: flex-end;
-  min-height: clamp(560px, 44vw, 740px);
+  min-height: clamp(520px, 40vw, 640px);
   overflow: hidden;
   background: #2F2B28;
 }
@@ -5191,7 +5191,7 @@ body.dk[data-page="potensi.html"] .potensi-hero-inner {
   align-items: flex-end;
   justify-content: space-between;
   gap: 2rem;
-  width: min(1200px, calc(100% - 2 * var(--gutter)));
+  width: min(1040px, calc(100% - 2 * var(--gutter)));
   margin-inline: auto;
   box-sizing: border-box;
   padding-top: clamp(7rem, 12vw, 10rem);
@@ -5224,7 +5224,8 @@ body.dk[data-page="potensi.html"] .potensi-hero-index i { color: #e5c990; font-s
 /* kartu sorotan: duduk di bawah hero dengan batas tegas */
 body.dk[data-page="potensi.html"] .highlights {
   position: relative; z-index: 3;
-  margin-top: 0;
+  margin-top: clamp(1.75rem, 3.5vw, 3rem); /* jarak dari hero */
+  width: min(1040px, 100%); margin-inline: auto; /* selebar isi hero */
   border-top: 2px solid var(--d-gold, #C9B084);
 }
 
