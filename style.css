@@ -4466,3 +4466,87 @@ body.home .explore-grid { gap: clamp(1.25rem, 2.4vw, 2.5rem); }
 @media (min-width: 901px) {
   body.home .ex-title { display: flex; align-items: flex-end; min-height: calc(var(--glass-title) * 2.08); }
 }
+
+
+/* ==========================================================================
+   TENTANG v33 — hero lebih hidup + bingkai foto Bandar Lampung dirapikan
+   (hanya halaman tentang.html; blok ini sengaja di paling bawah agar menang)
+   ========================================================================== */
+body.dk[data-page="tentang.html"] .ab-intro {
+  background:
+    radial-gradient(48% 70% at 84% 40%, rgba(201, 176, 132, .22), transparent 66%),
+    radial-gradient(40% 55% at 0% 100%, rgba(236, 229, 219, .04), transparent 62%),
+    linear-gradient(180deg, #302B28, #262220);
+}
+body.dk[data-page="tentang.html"] .ab-intro::before {
+  opacity: .2;
+  -webkit-mask-image: radial-gradient(80% 100% at 100% 30%, #000, transparent 75%);
+  mask-image: radial-gradient(80% 100% at 100% 30%, #000, transparent 75%);
+}
+/* garis emas tipis di dasar hero */
+body.dk[data-page="tentang.html"] .ab-intro::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, #C9B084 30%, #E3D3B4 50%, #C9B084 70%, transparent);
+}
+body.dk[data-page="tentang.html"] .ab-hero { padding-block: clamp(3rem, 6vw, 5.5rem) clamp(3.5rem, 7vw, 6rem); }
+
+/* kicker */
+body.dk[data-page="tentang.html"] .ab-kicker {
+  font-size: .78rem; font-weight: 700; letter-spacing: .24em; text-transform: uppercase; color: #E3D3B4;
+}
+body.dk[data-page="tentang.html"] .ab-kicker::before { width: 44px; height: 1px; }
+
+/* judul lebih besar, kata "Lampung" menonjol */
+body.dk[data-page="tentang.html"] .ab-hero h1 {
+  font-size: clamp(3rem, 6.4vw, 5.8rem); line-height: .96; letter-spacing: -.02em;
+}
+body.dk[data-page="tentang.html"] .ab-hero h1 em { display: inline; color: #E3D3B4; }
+body.dk[data-page="tentang.html"] .ab-hero-text > p:not(.ab-kicker) { font-size: 1.12rem; color: #D6CDC3; }
+
+/* kartu angka */
+body.dk[data-page="tentang.html"] .ab-stats > div {
+  background: rgba(236, 229, 219, .06);
+  border: 1px solid rgba(201, 176, 132, .38);
+  border-top: 1px solid rgba(201, 176, 132, .38);
+  border-radius: 18px;
+}
+body.dk[data-page="tentang.html"] .ab-stats dd { color: #E3D3B4; }
+
+/* ---------- FOTO: persegi panjang membulat + bingkai emas bergeser ---------- */
+body.dk[data-page="tentang.html"] .ab-photo {
+  overflow: visible; outline: 0; background: transparent; border-radius: 28px;
+  max-width: min(500px, 100%); margin: 0 22px 22px 0;
+  box-shadow: none; isolation: isolate;
+}
+body.dk[data-page="tentang.html"] .ab-photo::before {
+  content: ""; position: absolute; inset: 0; z-index: -3;
+  transform: translate(22px, 22px);
+  border: 1px solid #C9B084; border-radius: 28px;
+}
+body.dk[data-page="tentang.html"] .ab-photo img {
+  border-radius: 28px; animation: none; transform: none;
+  box-shadow: 0 34px 60px -26px rgba(0, 0, 0, .85);
+  object-position: 50% 45%;
+}
+body.dk[data-page="tentang.html"] .ab-photo::after {
+  border-radius: 28px;
+  background: linear-gradient(to top, rgba(26, 21, 18, .92) 0%, rgba(26, 21, 18, .5) 26%, rgba(26, 21, 18, 0) 55%);
+}
+body.dk[data-page="tentang.html"] .ab-photo figcaption {
+  padding: 1.6rem 1.7rem 1.5rem; font: 600 1.5rem/1.2 var(--serif); font-style: normal; letter-spacing: -.005em;
+}
+body.dk[data-page="tentang.html"] .ab-photo figcaption::before {
+  content: "Ibu kota provinsi"; display: block; margin-bottom: .45rem;
+  font: 700 .7rem/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: #E3D3B4;
+}
+
+@media (max-width: 960px) {
+  body.dk[data-page="tentang.html"] .ab-photo { max-width: none; margin: 0 16px 16px 0; }
+  body.dk[data-page="tentang.html"] .ab-photo::before { transform: translate(16px, 16px); }
+}
+@media (max-width: 520px) {
+  body.dk[data-page="tentang.html"] .ab-photo { border-radius: 20px; width: auto; margin: 0 12px 12px 0; }
+  body.dk[data-page="tentang.html"] .ab-photo::before { transform: translate(12px, 12px); border-radius: 20px; }
+  body.dk[data-page="tentang.html"] .ab-photo img, body.dk[data-page="tentang.html"] .ab-photo::after { border-radius: 20px; }
+  body.dk[data-page="tentang.html"] .ab-photo figcaption { font-size: 1.2rem; padding: 1.2rem 1.2rem 1.1rem; }
+}
