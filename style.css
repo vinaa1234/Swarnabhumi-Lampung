@@ -4624,3 +4624,12 @@ body.dk[data-page="tentang.html"] .ab-photo img { object-fit: cover; object-posi
 @media (orientation: landscape) and (max-height: 480px) {
   body.dk[data-page="tentang.html"] .ab-photo { aspect-ratio: 4 / 5; max-height: none; max-width: 320px; }
 }
+
+
+/* ==========================================================================
+   TENTANG v37 — peta ikut menempel saat panel detail wilayah panjang
+   ========================================================================== */
+@media (min-width: 961px) {
+  body.dk[data-page="tentang.html"] .atlas { align-items: start; }
+  body.dk[data-page="tentang.html"] .atlas-map { position: sticky; top: 96px; align-self: start; }
+}
