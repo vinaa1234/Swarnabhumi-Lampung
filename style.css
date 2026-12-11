@@ -4336,7 +4336,7 @@ body.dk[data-page="budaya.html"] .bx-hero p { text-shadow: 0 1px 14px rgba(20, 1
    Atur: --glass-blur (blur), --glass-top / --glass-bot (kepekatan charcoal).
    ========================================================================== */
 body.home .explore-card {
-  --glass-blur: 5px;
+  --glass-blur: 2px;
   --glass-top: .30;
   --glass-bot: .54;
   --glass-inset: .75rem;
