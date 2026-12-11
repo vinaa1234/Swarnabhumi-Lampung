@@ -1,38 +1,23 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Swarnabhumi Lampung — Beranda</title>
-
-  <meta name="description" content="Profil Provinsi Lampung: identitas, sejarah, budaya, potensi alam, dan pariwisata di ujung selatan Sumatra.">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link rel="icon" href="asset/logo.png">
-  <link rel="stylesheet" href="style.css?v=36">
-  <meta name="theme-color" content="#120C08">
-
-  <noscript>
-    <style>
-      .reveal {
-        opacity: 1 !important;
-        transform: none !important;
-      }
-    </style>
-  </noscript>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swarnabhumi Lampung — Tentang Lampung</title>
+<meta name="description" content="Peta dan profil singkat 15 kabupaten/kota Provinsi Lampung: letak geografis, ibu kota, karakteristik, dan potensi tiap wilayah.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="asset/logo.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=33">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
-
-<body class="home" data-page="index.html">
-
-<!-- ================= NAVBAR ================= -->
-
+<body class="about dk" data-page="tentang.html">
+<a class="skip-link" href="#tentang">Lewati ke konten utama</a>
+<div class="progress" id="scrollProgress"></div>
 <header class="nav" id="navbar">
   <div class="wrap nav-in">
-
-    <!-- LOGO BARU -->
     <a href="index.html" class="brand" aria-label="Swarnabhumi Lampung">
       <img
         src="asset/logo.png"
@@ -42,169 +27,270 @@
       >
       <span class="brand-text">Swarnabhumi <em>Lampung</em></span>
     </a>
-
-    <!-- MENU MOBILE -->
-    <button
-      class="burger"
-      id="navToggle"
-      aria-label="Menu"
-      aria-expanded="false"
-    >
-      <span></span>
-      <span></span>
-    </button>
-
-    <!-- NAVIGASI -->
+    <button class="burger" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     <nav class="menu" id="navMenu">
-      <a class="nav-link active" href="index.html">Beranda</a>
-      <a class="nav-link" href="tentang.html">Tentang Lampung</a>
+      <a class="nav-link" href="index.html">Beranda</a>
+      <a class="nav-link active" href="tentang.html">Tentang Lampung</a>
       <a class="nav-link" href="budaya.html">Budaya</a>
       <a class="nav-link" href="potensi.html">Potensi Daerah</a>
       <a class="nav-link" href="pariwisata.html">Pariwisata</a>
     </nav>
-
   </div>
 </header>
 
-
-<!-- ================= HERO / BERANDA ================= -->
-
 <main>
-  <section class="siger-hero" id="beranda">
-
-    <span class="orn orn-tl" aria-hidden="true"></span>
-    <span class="orn orn-br" aria-hidden="true"></span>
-
-    <!-- GAMBAR MENARA SIGER -->
-    <figure class="siger-visual reveal">
-      <img
-        src="asset/menara siger.jpg"
-        alt="Menara Siger di Bakauheni, Lampung Selatan, dengan perbukitan hijau di latar belakang"
-        width="800"
-        height="537"
-        fetchpriority="high"
-      >
+<section class="ab-intro" id="tentang">
+  <div class="wrap ab-hero">
+    <header class="ab-hero-text reveal">
+      <p class="ab-kicker">Tentang Lampung</p>
+      <h1>Mengenal <em>Provinsi</em> Lampung</h1>
+      <p>Wilayah di ujung selatan Pulau Sumatra dengan kekayaan alam, sejarah, dan warisan budaya.</p>
+      <dl class="ab-stats">
+        <div><dt>Kabupaten</dt><dd>13</dd></div>
+        <div><dt>Kota</dt><dd>2</dd></div>
+        <div><dt>Perairan di perbatasan</dt><dd>3</dd></div>
+      </dl>
+      <nav class="ab-jump" aria-label="Isi halaman">
+        <a href="#geografis">Letak geografis</a>
+        <a href="#wilayah">15 kabupaten/kota</a>
+      </nav>
+    </header>
+    <figure class="ab-photo reveal">
+      <img src="asset/bandar lampung.jpg" alt="Pemandangan Kota Bandar Lampung saat senja">
+      <figcaption>Bandar Lampung, Ibu Kota Provinsi Lampung</figcaption>
     </figure>
+  </div>
+</section>
 
-    <!-- DEKORASI GELOMBANG -->
-    <svg
-      class="siger-waves"
-      viewBox="0 0 1440 220"
-      preserveAspectRatio="none"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <path
-        class="w-beige"
-        d="M0 120C240 60 420 150 700 150S1180 70 1440 40V220H0Z"
-      />
+<section class="ab-id" aria-label="Identitas Lampung">
+  <div class="wrap">
+    <ul class="ab-id-list reveal">
+      <li><span>Semboyan</span><strong>Sai Bumi Ruwa Jurai</strong><p>Satu bumi, dua golongan adat: Pepadun dan Saibatin.</p></li>
+      <li><span>Lambang adat</span><strong>Siger</strong><p>Mahkota adat yang juga menjadi menara ikonik di Bakauheni.</p></li>
+      <li><span>Gerbang Sumatra</span><strong>Bakauheni</strong><p>Pelabuhan penghubung Sumatra dan Jawa lewat Selat Sunda.</p></li>
+      <li><span>Ibu kota</span><strong>Bandar Lampung</strong><p>Pusat pemerintahan dan ekonomi di ujung Teluk Lampung.</p></li>
+    </ul>
+  </div>
+</section>
 
-      <path
-        class="w-ivory"
-        d="M0 170C260 120 480 190 760 185S1200 130 1440 110V220H0Z"
-      />
-    </svg>
+<section class="sec ab-geo" id="geografis">
+  <div class="wrap">
+    <header class="ab-head reveal">
+      <h2>Gerbang selatan <em>Sumatra</em></h2>
+      <p>Batas wilayah Lampung menurut arah mata angin.</p>
+    </header>
+    <div class="ab-compass reveal">
+      <article class="dir-n"><p class="ab-dir">Utara &amp; barat laut</p><h3>Perbatasan darat</h3><p>Wilayah utara berbatasan dengan Sumatera Selatan; Lampung Barat juga berbatasan dengan Bengkulu.</p></article>
+      <article class="dir-w"><p class="ab-dir">Barat</p><h3>Samudra Hindia</h3><p>Garis pantai Pesisir Barat menghadap langsung ke samudra, berdampingan dengan hutan Bukit Barisan.</p></article>
+      <div class="ab-rose" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="92" class="ring"/>
+          <circle cx="100" cy="100" r="68" class="ring dash"/>
+          <path class="minor" d="M100 100 142 58 112 100 142 142 100 112 58 142 88 100 58 58 100 88Z"/>
+          <path class="major" d="M100 14 114 86 186 100 114 114 100 186 86 114 14 100 86 86Z"/>
+          <path class="shade" d="M100 14V100H114V86ZM186 100H100V114H114ZM100 186V100H86V114ZM14 100H100V86H86Z"/>
+          <circle cx="100" cy="100" r="7" class="hub"/>
+        </svg>
+      </div>
+      <article class="dir-e"><p class="ab-dir">Timur</p><h3>Laut Jawa</h3><p>Pesisir timur berupa dataran rendah, termasuk kawasan Way Kambas.</p></article>
+      <article class="dir-s"><p class="ab-dir">Selatan</p><h3>Selat Sunda</h3><p>Lampung Selatan, dengan Pelabuhan Bakauheni, menjadi gerbang utama Pulau Sumatra.</p></article>
+    </div>
+  </div>
+</section>
 
-    <!-- KONTEN HERO -->
-    <div class="wrap siger-grid">
-
-      <div class="siger-text">
-
-        <p class="kicker reveal">
-          Profil Provinsi Lampung
-        </p>
-
-        <h1 class="reveal">
-          Menyingkap Identitas dan Kekayaan <em>Ujung Selatan Sumatra</em>
-        </h1>
-
-        <p class="lead reveal">
-          Di ujung selatan Pulau Sumatra, Provinsi Lampung menyimpan alam, budaya, dan tradisi yang beragam.
-          Dikenal lewat Kain Tapis dan semboyan <b>Sai Bumi Ruwa Jurai</b>, Lampung punya banyak cerita untuk dijelajahi.
-        </p>
-
-        <div class="hero-actions reveal">
-          <a href="tentang.html" class="btn">
-            Jelajahi Lampung
-            <span aria-hidden="true">→</span>
-          </a>
+<section class="sec wrap" id="wilayah">
+  <header class="ab-head reveal">
+    <h2>15 kabupaten <em>dan kota</em></h2>
+    <p>Provinsi Lampung terdiri atas <strong>13 kabupaten</strong> dan <strong>2 kota</strong>. Setiap wilayah memiliki karakteristik dan potensi yang berbeda, dari segi alam, budaya, maupun perekonomian.</p>
+  </header>
+  <div class="atlas">
+    <div class="atlas-map">
+    <div class="interactive-map-box reveal">
+      <div class="map-toolbar">
+        <div>
+          <h3 class="ab-map-title">Peta wilayah</h3>
+          <p class="map-hover-label" id="mapHoverLabel" aria-live="polite">Klik wilayah di peta, atau pilih dari daftar</p>
         </div>
+        <div class="map-legend" aria-hidden="true">
+          <span><i class="lg-kab"></i> Area warna = kabupaten (13)</span>
+          <span><i class="lg-kota"></i> Penanda = kota (2)</span>
+        </div>
+      </div>
 
+      <div class="svg-map-wrap">
+        <div id="lampungLeaflet" role="region" aria-label="Peta interaktif Provinsi Lampung"></div>
+        <svg id="lampungAdminMap" viewBox="0 0 640 540" role="img" aria-label="Peta administratif Provinsi Lampung: 13 kabupaten dan 2 kota">
+          <!-- Latar perairan -->
+          <defs>
+            <linearGradient id="abSea" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#E4ECE6"/>
+              <stop offset="1" stop-color="#C9D9D6"/>
+            </linearGradient>
+            <pattern id="abDots" width="16" height="16" patternUnits="userSpaceOnUse">
+              <circle cx="2" cy="2" r="1" fill="#6B5235" fill-opacity=".12"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="640" height="540" rx="6" class="map-sea"/>
+          <rect x="0" y="0" width="640" height="540" rx="6" class="map-grid" aria-hidden="true"/>
+          <text x="48" y="455" class="sea-label">SAMUDRA HINDIA</text>
+          <text x="600" y="270" class="sea-label" text-anchor="middle" transform="rotate(90 600 270)">LAUT JAWA</text>
+          <text x="395" y="510" class="sea-label">SELAT SUNDA</text>
+
+          <!-- 1. MESUJI (Ujung timur laut, berbatasan OKI Sumsel & Laut Jawa) -->
+          <path class="map-region is-kab" data-region="mesuji" aria-label="Kabupaten Mesuji"
+            d="M412,34 L486,32 L542,74 L554,132 L494,142 L434,122 L404,84 Z"/>
+
+          <!-- 2. TULANG BAWANG (Pesisir timur laut di bawah Mesuji) -->
+          <path class="map-region is-kab" data-region="tulang-bawang" aria-label="Kabupaten Tulang Bawang"
+            d="M434,122 L494,142 L554,132 L566,196 L536,238 L462,226 L422,188 L418,148 Z"/>
+
+          <!-- 3. TULANG BAWANG BARAT (Barat Tulang Bawang, timur Way Kanan) -->
+          <path class="map-region is-kab" data-region="tulang-bawang-barat" aria-label="Kabupaten Tulang Bawang Barat"
+            d="M342,84 L404,84 L434,122 L418,148 L422,188 L368,204 L338,168 L334,118 Z"/>
+
+          <!-- 4. WAY KANAN (Utara-barat laut, berbatasan OKU Timur & OKU Selatan Sumsel) -->
+          <path class="map-region is-kab" data-region="way-kanan" aria-label="Kabupaten Way Kanan"
+            d="M174,82 L264,66 L342,84 L334,118 L338,168 L284,186 L218,176 L178,134 Z"/>
+
+          <!-- 5. LAMPUNG UTARA (Tengah-utara, selatan Way Kanan) -->
+          <path class="map-region is-kab" data-region="lampung-utara" aria-label="Kabupaten Lampung Utara"
+            d="M218,176 L284,186 L338,168 L368,204 L352,256 L278,266 L224,244 L204,206 Z"/>
+
+          <!-- 6. LAMPUNG BARAT (Pegunungan Bukit Barisan barat laut, berbatasan Bengkulu & Sumsel) -->
+          <path class="map-region is-kab" data-region="lampung-barat" aria-label="Kabupaten Lampung Barat"
+            d="M84,142 L174,82 L178,134 L218,176 L204,206 L224,244 L196,286 L138,274 L106,222 Z"/>
+
+          <!-- 7. PESISIR BARAT (Garis pantai barat menghadap Samudra Hindia hingga Tampang/Belimbing) -->
+          <path class="map-region is-kab" data-region="pesisir-barat" aria-label="Kabupaten Pesisir Barat"
+            d="M36,168 L84,142 L106,222 L138,274 L168,354 L188,438 L156,448 L114,382 L68,286 L32,208 Z"/>
+
+          <!-- 8. LAMPUNG TENGAH (Jantung provinsi, terluas di bagian tengah) -->
+          <path class="map-region is-kab" data-region="lampung-tengah" aria-label="Kabupaten Lampung Tengah"
+            d="M224,244 L278,266 L352,256 L368,204 L422,188 L462,226 L444,302 L386,326 L342,324 L318,342 L254,328 L236,286 Z"/>
+
+          <!-- 9. LAMPUNG TIMUR (Pesisir timur menghadap Laut Jawa, Way Kambas) -->
+          <path class="map-region is-kab" data-region="lampung-timur" aria-label="Kabupaten Lampung Timur"
+            d="M462,226 L536,238 L528,318 L512,396 L446,392 L412,354 L386,326 L444,302 Z"/>
+
+          <!-- 11. TANGGAMUS (Teluk Semangka, barat daya, berbatasan Pesisir Barat & Pringsewu) -->
+          <path class="map-region is-kab" data-region="tanggamus" aria-label="Kabupaten Tanggamus"
+            d="M138,274 L196,286 L236,286 L254,328 L256,374 L274,412 L244,446 L212,418 L188,438 L168,354 Z"/>
+
+          <!-- 12. PRINGSEWU (Pedalaman selatan antara Tanggamus, Lampung Tengah & Pesawaran) -->
+          <path class="map-region is-kab" data-region="pringsewu" aria-label="Kabupaten Pringsewu"
+            d="M254,328 L306,334 L314,378 L274,394 L256,374 Z"/>
+
+          <!-- 13. PESAWARAN (Teluk Lampung bagian barat & gugusan pulau Pahawang/Legundi) -->
+          <path class="map-region is-kab" data-region="pesawaran" aria-label="Kabupaten Pesawaran"
+            d="M306,334 L342,324 L356,368 L346,406 L338,444 L292,438 L274,412 L274,394 L314,378 Z"/>
+
+          <!-- 14. KOTA BANDAR LAMPUNG (Ibu kota provinsi di ujung utara Teluk Lampung) -->
+          <path class="map-region is-kota" data-region="bandar-lampung" aria-label="Kota Bandar Lampung"
+            d="M348,376 L382,374 L388,406 L354,412 L346,396 Z"/>
+
+          <!-- 15. LAMPUNG SELATAN (Semenanjung tenggara hingga Bakauheni & Kalianda) -->
+          <path class="map-region is-kab" data-region="lampung-selatan" aria-label="Kabupaten Lampung Selatan"
+            d="M342,324 L386,326 L412,354 L446,392 L468,456 L444,492 L396,474 L382,424 L388,406 L382,374 L348,376 Z"/>
+
+          <!-- 10. KOTA METRO (Enklave perkotaan di antara Lampung Tengah & Lampung Timur) -->
+          <path class="map-region is-kota" data-region="metro" aria-label="Kota Metro"
+            d="M366,314 L396,312 L404,336 L374,342 L360,328 Z"/>
+
+          <!-- Label ringkas wilayah pada peta -->
+          <g class="map-labels" pointer-events="none">
+            <text x="478" y="92">Mesuji</text>
+            <text x="488" y="182">Tulang Bawang</text>
+            <text x="380" y="146">Tubaba</text>
+            <text x="260" y="128">Way Kanan</text>
+            <text x="288" y="222">Lampung Utara</text>
+            <text x="152" y="210">Lampung Barat</text>
+            <text x="92" y="302">Pesisir Barat</text>
+            <text x="342" y="276">Lampung Tengah</text>
+            <text x="468" y="318">Lampung Timur</text>
+            <text x="382" y="330" class="lbl-kota">Metro</text>
+            <text x="206" y="362">Tanggamus</text>
+            <text x="284" y="364">Pringsewu</text>
+            <text x="312" y="416">Pesawaran</text>
+            <text x="368" y="396" class="lbl-kota">B. Lampung</text>
+            <text x="424" y="438">Lampung Selatan</text>
+          </g>
+        </svg>
       </div>
     </div>
-
-    <!-- Petunjuk gulir & semboyan (dekoratif) -->
-    <a class="hero-scroll" href="#jelajahi" aria-label="Gulir ke bagian Jelajahi"><span>Gulir</span><i aria-hidden="true"></i></a>
-
-  </section>
-
-  <!-- ================= JELAJAHI ================= -->
-  <section class="explore" id="jelajahi" aria-label="Jelajahi Lampung">
-    <div class="wrap">
-      <div class="explore-head">
-        <p class="kicker reveal">Jelajahi Lampung</p>
-        <h2 class="explore-title reveal">Mulai menjelajah</h2>
-      </div>
-      <div class="explore-grid">
-        <a class="explore-card reveal" href="budaya.html">
-          <span class="ex-shape"><img src="asset/adat lampung.jpg" alt="" loading="lazy" width="800" height="600"></span>
-          <span class="ex-text">
-            <span class="explore-tag">Budaya</span>
-            <span class="ex-title">Adat, Tapis, dan Siger</span>
-            <span class="ex-desc">Pepadun dan Saibatin, aksara Had Lampung, hingga rumah panggung.</span>
-            <span class="explore-more">Lihat budaya <span aria-hidden="true">→</span></span>
-          </span>
-        </a>
-        <a class="explore-card reveal" href="potensi.html">
-          <span class="ex-shape"><img src="asset/komoditas%20unggulan/kopi.jpg" alt="" loading="lazy" width="800" height="600"></span>
-          <span class="ex-text">
-            <span class="explore-tag">Komoditas Unggulan</span>
-            <span class="ex-title">Kopi, Lada, dan Singkong</span>
-            <span class="ex-desc">Hasil kebun, sawah, dan laut yang menggerakkan ekonomi Lampung.</span>
-            <span class="explore-more">Lihat potensi <span aria-hidden="true">→</span></span>
-          </span>
-        </a>
-        <a class="explore-card reveal" href="pariwisata.html">
-          <span class="ex-shape"><img src="asset/pariwisata/pahawang.jpg" alt="" loading="lazy" width="800" height="600"></span>
-          <span class="ex-text">
-            <span class="explore-tag">Pariwisata</span>
-            <span class="ex-title">Laut, Pantai, dan Gunung</span>
-            <span class="ex-desc">11 destinasi populer dari Pulau Pahawang sampai Gunung Pesagi.</span>
-            <span class="explore-more">Lihat destinasi <span aria-hidden="true">→</span></span>
-          </span>
-        </a>
-      </div>
+    <p class="caption map-note">Peta dasar &copy; Esri. Batas wilayah: GADM, disederhanakan dan bukan acuan resmi. Warna hanya pembeda antarwilayah. Batas Lampung Barat dan Pesisir Barat merupakan perkiraan.</p>
     </div>
-  </section>
+    <div class="atlas-side">
+      <p class="admin-hint">Klik langsung pada peta, atau pilih dari daftar di bawah, untuk melihat karakteristik dan potensinya. Wilayah yang dipilih akan disorot pada peta.</p>
+      <div class="region-picker">
+        <select class="region-select" id="regionSelect" hidden aria-hidden="true" tabindex="-1">
+          <option value="">Pilih kabupaten atau kota…</option>
+          <optgroup label="13 Kabupaten">
+          <option value="lampung-barat">Lampung Barat</option>
+          <option value="tanggamus">Tanggamus</option>
+          <option value="lampung-selatan">Lampung Selatan</option>
+          <option value="lampung-timur">Lampung Timur</option>
+          <option value="lampung-tengah">Lampung Tengah</option>
+          <option value="lampung-utara">Lampung Utara</option>
+          <option value="way-kanan">Way Kanan</option>
+          <option value="tulang-bawang">Tulang Bawang</option>
+          <option value="pesawaran">Pesawaran</option>
+          <option value="pringsewu">Pringsewu</option>
+          <option value="mesuji">Mesuji</option>
+          <option value="tulang-bawang-barat">Tulang Bawang Barat</option>
+          <option value="pesisir-barat">Pesisir Barat</option>
+          </optgroup>
+          <optgroup label="2 Kota">
+          <option value="bandar-lampung">Bandar Lampung</option>
+          <option value="metro">Metro</option>
+          </optgroup>
+        </select>
+        <p class="region-chips-label" id="regionChipsLabel">Pilih wilayah</p>
+        <div class="region-chips" id="regionChips" role="group" aria-labelledby="regionChipsLabel"></div>
+      </div>
+      <aside class="region-drawer" id="regionDrawer" aria-live="polite" hidden>
+      <div class="region-drawer-top">
+        <span class="region-badge" id="regionType">Kabupaten</span>
+        <button type="button" class="region-close" id="regionClose" aria-label="Tutup panel informasi">Tutup ✕</button>
+      </div>
+      <h2 class="region-title" id="regionName">Nama Wilayah</h2>
+      <p class="region-capital" id="regionCapital">Ibu Kota: —</p>
+      <div class="region-detail-list">
+        <div>
+          <h3>Gambaran Singkat</h3>
+          <p id="regionOverview"></p>
+        </div>
+        <div>
+          <h3>Karakteristik &amp; Ciri Khas</h3>
+          <p id="regionCharacter"></p>
+        </div>
+        <div>
+          <h3>Potensi Unggulan</h3>
+          <p id="regionPotential"></p>
+        </div>
+      </div>
+      <div class="region-nav-bar">
+        <button type="button" class="region-step" id="regionPrev" aria-label="Wilayah sebelumnya">← Sebelumnya</button>
+        <span class="region-counter" id="regionCounter">1 / 15</span>
+        <button type="button" class="region-step" id="regionNext" aria-label="Wilayah berikutnya">Berikutnya →</button>
+      </div>
+    </aside>
+    </div>
+  </div>
+</section>
 </main>
 
-
-<!-- ================= FOOTER ================= -->
-
-<footer class="site-foot">
-  <div class="wrap site-foot-in">
-
-    <span class="site-foot-orn" aria-hidden="true"></span>
-
-    <p class="site-foot-name">
-      Swarnabhumi <span>Lampung</span>
-    </p>
-
-    <p class="site-foot-desc">
-      Platform digital yang menyajikan informasi seputar Lampung, dari kekayaan budaya dan sejarah hingga potensi serta pariwisata daerah
-    </p>
-
-    <p class="site-foot-copy">
-      Copyright &copy; 2026 Swarnabhumi Lampung
-    </p>
-
+<footer class="foot">
+  <div class="wrap foot-bar">
+    <span class="foot-orn" aria-hidden="true"></span>
+    <p class="foot-name">Swarnabhumi <span>Lampung</span></p>
+    <p class="foot-copy">Copyright &copy; 2026 Swarnabhumi Lampung.</p>
+    <p class="foot-desc">Platform digital yang menyajikan informasi seputar Lampung, dari kekayaan budaya dan sejarah hingga potensi serta pariwisata daerah</p>
   </div>
 </footer>
 
+<button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button>
 
-<!-- ================= JAVASCRIPT ================= -->
-
-<script src="script.js"></script>
-
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="script.js?v=15"></script>
 </body>
 </html>
