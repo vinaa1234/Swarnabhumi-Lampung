@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="icon" href="asset/logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=32">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -24,8 +24,7 @@
         height="44"
       >
       <span class="brand-text">Swarnabhumi <em>Lampung</em></span>
-    </a>
-    <button class="burger" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </a>    <button class="burger" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
     <nav class="menu" id="navMenu">
       <a class="nav-link" href="index.html">Beranda</a>
       <a class="nav-link" href="tentang.html">Tentang Lampung</a>
@@ -37,213 +36,87 @@
 </header>
 
 <main>
-  <!-- FULL-WIDTH CINEMATIC EDITORIAL HERO -->
-  <section class="pt-hero" aria-labelledby="potensi-title">
-    <figure class="pt-hero-media">
-      <img src="asset/visual budaya.jpg" alt="Kekayaan alam dan budaya Swarnabhumi Lampung">
-    </figure>
-    <div class="wrap pt-hero-in">
-      <div class="pt-hero-copy reveal">
-        <p class="pt-kicker">Potensi Daerah</p>
-        <h1 id="potensi-title">Komoditas <em>Unggulan</em> Lampung</h1>
-        <div class="pt-lede">
-          <p>Mengenal berbagai hasil perkebunan, pertanian, dan perikanan yang menjadi bagian dari kekayaan alam serta penggerak perekonomian masyarakat Lampung.</p>
-        </div>
-      </div>
-
-      <nav class="pt-hero-nav reveal" aria-label="Navigasi Kategori Komoditas">
-        <a href="#perkebunan"><span>01</span> Hasil Perkebunan</a>
-        <a href="#pertanian"><span>02</span> Hasil Pertanian</a>
-        <a href="#perikanan"><span>03</span> Hasil Laut &amp; Pesisir</a>
-      </nav>
+<section class="potensi-hero" aria-labelledby="potensi-title">
+  <img class="potensi-hero-image" src="asset/visual budaya.jpg" alt="Visual kekayaan alam dan kehidupan masyarakat Lampung">
+  <div class="potensi-hero-shade"></div>
+  <div class="wrap potensi-hero-inner">
+    <div class="potensi-hero-copy reveal">
+      <p class="kicker">Potensi Daerah · Swarnabhumi Lampung</p>
+      <h1 id="potensi-title">Komoditas <em>Unggulan</em> Lampung</h1>
+      <p>Mengenal berbagai hasil perkebunan, pertanian, dan perikanan yang menjadi bagian dari kekayaan alam serta penggerak perekonomian masyarakat Lampung.</p>
     </div>
-  </section>
+    <span class="potensi-hero-index" aria-hidden="true">SAI BUMI RUWA JURAI <i>—</i> 03</span>
+  </div>
+</section>
+<section class="sec" id="potensi">
+  <div class="wrap">
+    
 
-  <!-- EDITORIAL SECTOR HIGHLIGHTS STRIP -->
-  <section class="pt-strip-wrap" aria-label="Sorotan Sektor Unggulan">
-    <div class="wrap">
-      <dl class="pt-highlights reveal">
-        <div>
-          <dt>Perkebunan</dt>
-          <dd>Salah satu sentra kopi robusta terbesar di Indonesia</dd>
-        </div>
-        <div>
-          <dt>Pertanian</dt>
-          <dd>Dikenal sebagai sentra singkong nasional</dd>
-        </div>
-        <div>
-          <dt>Pesisir</dt>
-          <dd>Tambak udang di pesisir timur, terutama Tulang Bawang</dd>
-        </div>
-      </dl>
+    <dl class="highlights reveal">
+      <div><dt>Perkebunan</dt><dd>Salah satu sentra kopi robusta terbesar di Indonesia</dd></div>
+      <div><dt>Pertanian</dt><dd>Dikenal sebagai sentra singkong nasional</dd></div>
+      <div><dt>Pesisir</dt><dd>Tambak udang di pesisir timur, terutama Tulang Bawang</dd></div>
+    </dl>
+
+    <div class="cat" id="perkebunan">
+      <div class="cat-head reveal"><h2>Hasil Perkebunan</h2><span>4 komoditas</span></div>
+      <div class="pcards four">
+        <a class="pcard reveal" href="potensi/kopi-robusta.html" aria-label="Baca selengkapnya: Kopi Robusta Lampung">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/kopi.jpg" alt="Ilustrasi biji kopi robusta" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Perkebunan</span><h3>Kopi Robusta</h3><p>Lampung termasuk sentra robusta terbesar di Indonesia. Dari lereng Bukit Barisan, biji kopinya dikenal berbadan penuh dan beraroma kuat.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/lada-hitam.html" aria-label="Baca selengkapnya: Lada Hitam">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/lada.jpg" alt="Ilustrasi tandan buah lada hitam" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Perkebunan</span><h3>Lada Hitam</h3><p>Rempah yang sejak lama menjadi identitas Lampung, dikenal lewat aroma tajam dan rasa pedasnya yang khas serta banyak diekspor.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/kakao.html" aria-label="Baca selengkapnya: Kakao">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/kakao.jpg" alt="Ilustrasi buah kakao" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Perkebunan</span><h3>Kakao</h3><p>Biji kakao dari kebun rakyat diolah menjadi bubuk dan cokelat oleh pelaku usaha lokal, menambah nilai dari kebun hingga produk jadi.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/tebu.html" aria-label="Baca selengkapnya: Tebu">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/tebu.jpg" alt="Ilustrasi batang tebu" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Perkebunan</span><h3>Tebu</h3><p>Hamparan kebun tebu di Lampung menopang industri gula nasional, dari pabrik gula besar hingga kebun rakyat di berbagai kabupaten.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
     </div>
-  </section>
 
-  <!-- EDITORIAL COMMODITY SHOWCASE -->
-  <section class="sec pt-catalog" id="potensi">
-    <div class="wrap">
-
-      <!-- 01. HASIL PERKEBUNAN -->
-      <div class="cat pt-cat" id="perkebunan">
-        <div class="cat-head reveal">
-          <div class="cat-title-group">
-            <span class="cat-num">Bagian 01</span>
-            <h2>Hasil Perkebunan</h2>
-          </div>
-          <span class="cat-count">4 komoditas</span>
-        </div>
-
-        <div class="pt-grid pt-grid--asymmetric">
-          <a class="pcard pt-card pt-card--lead reveal" href="potensi/kopi-robusta.html" aria-label="Baca selengkapnya: Kopi Robusta Lampung">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/kopi.jpg" alt="Ilustrasi biji kopi robusta" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Perkebunan</span>
-              <h3>Kopi Robusta</h3>
-              <p>Lampung termasuk sentra robusta terbesar di Indonesia. Dari lereng Bukit Barisan, biji kopinya dikenal berbadan penuh dan beraroma kuat.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--companion reveal" href="potensi/lada-hitam.html" aria-label="Baca selengkapnya: Lada Hitam">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/lada.jpg" alt="Ilustrasi tandan buah lada hitam" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Perkebunan</span>
-              <h3>Lada Hitam</h3>
-              <p>Rempah yang sejak lama menjadi identitas Lampung, dikenal lewat aroma tajam dan rasa pedasnya yang khas serta banyak diekspor.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--companion reveal" href="potensi/kakao.html" aria-label="Baca selengkapnya: Kakao">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/kakao.jpg" alt="Ilustrasi buah kakao" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Perkebunan</span>
-              <h3>Kakao</h3>
-              <p>Biji kakao dari kebun rakyat diolah menjadi bubuk dan cokelat oleh pelaku usaha lokal, menambah nilai dari kebun hingga produk jadi.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--lead reveal" href="potensi/tebu.html" aria-label="Baca selengkapnya: Tebu">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/tebu.jpg" alt="Ilustrasi batang tebu" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Perkebunan</span>
-              <h3>Tebu</h3>
-              <p>Hamparan kebun tebu di Lampung menopang industri gula nasional, dari pabrik gula besar hingga kebun rakyat di berbagai kabupaten.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </div>
+    <div class="cat" id="pertanian">
+      <div class="cat-head reveal"><h2>Hasil Pertanian</h2><span>4 komoditas</span></div>
+      <div class="pcards four">
+        <a class="pcard reveal" href="potensi/singkong.html" aria-label="Baca selengkapnya: Singkong">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/buah singkong.jpg" alt="Ilustrasi umbi singkong" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Pertanian</span><h3>Singkong</h3><p>Lampung dikenal sebagai sentra singkong nasional. Umbinya diolah menjadi tapioka, tepung, hingga keripik yang menopang industri pangan.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/nanas.html" aria-label="Baca selengkapnya: Nanas">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/buah nanas.jpg" alt="Ilustrasi buah nanas" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Pertanian</span><h3>Nanas</h3><p>Ditanam luas di Lampung Tengah dan sekitarnya. Selain dinikmati segar, nanas diolah menjadi buah kaleng, jus, dan camilan.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/pisang.html" aria-label="Baca selengkapnya: Pisang">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/buah pisang.png" alt="Ilustrasi sesisir pisang" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Pertanian</span><h3>Pisang</h3><p>Dinikmati segar, digoreng, atau diolah menjadi keripik pisang yang menjadi salah satu oleh-oleh paling dikenal dari Lampung.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/padi.html" aria-label="Baca selengkapnya: Padi">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/padi 1.jpg" alt="Ilustrasi bulir padi" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Pertanian</span><h3>Padi</h3><p>Sawah-sawah di Lampung menghasilkan beras sebagai pangan pokok dan menjadi sumber penghidupan banyak keluarga petani.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
       </div>
-
-      <!-- 02. HASIL PERTANIAN -->
-      <div class="cat pt-cat" id="pertanian">
-        <div class="cat-head reveal">
-          <div class="cat-title-group">
-            <span class="cat-num">Bagian 02</span>
-            <h2>Hasil Pertanian</h2>
-          </div>
-          <span class="cat-count">4 komoditas</span>
-        </div>
-
-        <div class="pt-grid pt-grid--asymmetric">
-          <a class="pcard pt-card pt-card--lead reveal" href="potensi/singkong.html" aria-label="Baca selengkapnya: Singkong">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/buah singkong.jpg" alt="Ilustrasi umbi singkong" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Pertanian</span>
-              <h3>Singkong</h3>
-              <p>Lampung dikenal sebagai sentra singkong nasional. Umbinya diolah menjadi tapioka, tepung, hingga keripik yang menopang industri pangan.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--companion reveal" href="potensi/nanas.html" aria-label="Baca selengkapnya: Nanas">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/buah nanas.jpg" alt="Ilustrasi buah nanas" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Pertanian</span>
-              <h3>Nanas</h3>
-              <p>Ditanam luas di Lampung Tengah dan sekitarnya. Selain dinikmati segar, nanas diolah menjadi buah kaleng, jus, dan camilan.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--companion reveal" href="potensi/pisang.html" aria-label="Baca selengkapnya: Pisang">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/buah pisang.png" alt="Ilustrasi sesisir pisang" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Pertanian</span>
-              <h3>Pisang</h3>
-              <p>Dinikmati segar, digoreng, atau diolah menjadi keripik pisang yang menjadi salah satu oleh-oleh paling dikenal dari Lampung.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--lead reveal" href="potensi/padi.html" aria-label="Baca selengkapnya: Padi">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/padi 1.jpg" alt="Ilustrasi bulir padi" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Pertanian</span>
-              <h3>Padi</h3>
-              <p>Sawah-sawah di Lampung menghasilkan beras sebagai pangan pokok dan menjadi sumber penghidupan banyak keluarga petani.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </div>
-      </div>
-
-      <!-- 03. HASIL LAUT & PESISIR -->
-      <div class="cat pt-cat" id="perikanan">
-        <div class="cat-head reveal">
-          <div class="cat-title-group">
-            <span class="cat-num">Bagian 03</span>
-            <h2>Hasil Laut &amp; Pesisir</h2>
-          </div>
-          <span class="cat-count">2 komoditas</span>
-        </div>
-
-        <div class="pt-grid pt-grid--split">
-          <a class="pcard pt-card pt-card--feature reveal" href="potensi/ikan.html" aria-label="Baca selengkapnya: Ikan">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/ikan.jpg" alt="Ilustrasi ikan laut" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Perikanan</span>
-              <h3>Ikan</h3>
-              <p>Dari laut dan tambak, ikan menjadi sumber pangan dan mata pencaharian warga pesisir, juga bahan olahan seperti ikan asin dan kerupuk.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-
-          <a class="pcard pt-card pt-card--feature reveal" href="potensi/udang.html" aria-label="Baca selengkapnya: Udang">
-            <div class="pcard-img">
-              <img src="asset/komoditas unggulan/udang.jpg" alt="Ilustrasi udang" loading="lazy">
-            </div>
-            <div class="pcard-body">
-              <span class="pcard-tag">Perikanan</span>
-              <h3>Udang</h3>
-              <p>Tambak udang di pesisir timur, terutama Tulang Bawang, menjadikan udang komoditas budidaya yang dikenal hingga pasar ekspor.</p>
-              <span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </div>
-      </div>
-
     </div>
-  </section>
+
+    <div class="cat" id="perikanan">
+      <div class="cat-head reveal"><h2>Hasil Laut &amp; Pesisir</h2><span>2 komoditas</span></div>
+      <div class="pcards two">
+        <a class="pcard reveal" href="potensi/ikan.html" aria-label="Baca selengkapnya: Ikan">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/ikan.jpg" alt="Ilustrasi ikan laut" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Perikanan</span><h3>Ikan</h3><p>Dari laut dan tambak, ikan menjadi sumber pangan dan mata pencaharian warga pesisir, juga bahan olahan seperti ikan asin dan kerupuk.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+        <a class="pcard reveal" href="potensi/udang.html" aria-label="Baca selengkapnya: Udang">
+          <div class="pcard-img"><img src="asset/komoditas unggulan/udang.jpg" alt="Ilustrasi udang" loading="lazy"></div>
+          <div class="pcard-body"><span class="pcard-tag">Perikanan</span><h3>Udang</h3><p>Tambak udang di pesisir timur, terutama Tulang Bawang, menjadikan udang komoditas budidaya yang dikenal hingga pasar ekspor.</p><span class="link-arrow">Baca selengkapnya <span aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer class="foot">
