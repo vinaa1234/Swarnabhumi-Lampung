@@ -5224,7 +5224,8 @@ body.dk[data-page="potensi.html"] .potensi-hero-index i { color: #e5c990; font-s
 /* kartu sorotan: duduk di bawah hero dengan batas tegas */
 body.dk[data-page="potensi.html"] .highlights {
   position: relative; z-index: 3;
-  margin-top: clamp(1.75rem, 3.5vw, 3rem); /* jarak dari hero */
+  margin-top: clamp(2.5rem, 5vw, 4.5rem); /* jarak dari hero */
+  margin-bottom: clamp(4rem, 8vw, 6.5rem); /* jarak ke kategori di bawahnya */
   width: min(1040px, 100%); margin-inline: auto; /* selebar isi hero */
   border-top: 2px solid var(--d-gold, #C9B084);
 }
