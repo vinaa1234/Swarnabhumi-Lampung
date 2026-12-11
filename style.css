@@ -5249,180 +5249,201 @@ body.dk[data-page="potensi.html"] .highlights {
   body.dk[data-page="potensi.html"] .potensi-hero-index { display: none; }
 }
 
-/* =====================================================================
-   HERO DETAIL — Luxury Editorial (Potensi Daerah)
-   Tempel di AKHIR style.css. Semua selector berawalan .dh- / .dh,
-   sehingga tidak memengaruhi Beranda maupun halaman lain.
-   ===================================================================== */
-.dh{
-  --dh-ink:#1c1916;
-  --dh-ink-2:#2a2119;
-  --dh-gold:#c9a66b;
-  --dh-gold-d:#b68a4a;
-  --dh-ivory:#f5f0e6;
-  --dh-sand:#e8dcc9;
-  --dh-overlap:clamp(40px,6vw,104px);
-  position:relative;
-  display:grid;
-  grid-template-columns:45fr 55fr;
-  min-height:clamp(560px,calc(100svh - var(--nav-h,88px)),820px);
-  background:var(--dh-ivory);
-  color:var(--dh-ivory);
-  overflow:hidden;
-  isolation:isolate;
+
+/* ==========================================================================
+   Hero detail (.dh) — rapi & editorial
+   Tempel di PALING BAWAH style.css (setelah semua aturan lain).
+   Hanya menyentuh .dh dan navbar pada halaman yang memiliki .dh.
+   ========================================================================== */
+
+/* Navbar: solid gelap agar tidak "tembus" ke panel terang di sisi kanan hero */
+body.dk:has(.dh) .nav {
+  background: rgba(41, 37, 34, .97);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
 }
 
-/* ---------- Kolom kiri (gelap) ---------- */
-.dh-text{
-  position:relative;
-  z-index:1;
-  display:flex;
-  align-items:center;
-  background:
-    radial-gradient(120% 80% at 0% 0%, rgba(182,138,74,.10), transparent 55%),
-    linear-gradient(160deg,var(--dh-ink-2) 0%,var(--dh-ink) 70%);
-  padding:clamp(56px,9vh,104px) calc(var(--dh-overlap) + clamp(20px,3vw,48px)) clamp(56px,8vh,96px) clamp(28px,7vw,120px);
-}
-.dh-text::after{ /* garis emas tipis di tepi bawah kolom */
-  content:"";position:absolute;left:clamp(28px,7vw,120px);bottom:clamp(32px,5vh,56px);
-  width:56px;height:1px;background:var(--dh-gold-d);
-}
-.dh-side{
-  position:absolute;left:clamp(10px,1.6vw,26px);top:50%;
-  transform:translateY(-50%) rotate(180deg);
-  writing-mode:vertical-rl;
-  font:500 10.5px/1 var(--sans);
-  letter-spacing:.32em;text-transform:uppercase;
-  color:rgba(245,240,230,.38);white-space:nowrap;
-}
-.dh-text-in{position:relative;max-width:34rem}
+.dh {
+  --dh-dark: #292522;
+  --dh-light: #EDE4D5;
+  --dh-gold: #C9B084;
+  --dh-champ: #EFE6D2;
+  --dh-ivory: #ECE5DB;
+  --dh-ivory-70: #CBC2B8;
+  --dh-overlap: clamp(2rem, 7vw, 6.5rem);   /* seberapa jauh foto menjorok ke panel gelap */
+  --dh-frame: clamp(.75rem, 1.4vw, 1.25rem); /* offset bingkai emas */
 
-/* Breadcrumb minimalis */
-.dh-crumb{
-  display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;
-  margin:0 0 clamp(36px,6vh,64px);
-  font:500 11.5px/1.4 var(--sans);
-  letter-spacing:.16em;text-transform:uppercase;
-}
-.dh-crumb a,.dh-crumb span{color:rgba(245,240,230,.58);text-decoration:none}
-.dh-crumb a{transition:color .25s ease}
-.dh-crumb a:hover,.dh-crumb a:focus-visible{color:var(--dh-gold)}
-.dh-crumb span[aria-hidden]{color:var(--dh-gold-d);opacity:.8}
-.dh-crumb span[aria-current]{color:var(--dh-ivory)}
-
-/* Label kategori */
-.dh-kicker{
-  display:flex;align-items:center;gap:.9rem;
-  margin:0 0 1.1rem;
-  font:600 12px/1 var(--sans);
-  letter-spacing:.3em;text-transform:uppercase;color:var(--dh-gold);
-}
-.dh-kicker::before{content:"";width:44px;height:1px;background:var(--dh-gold-d)}
-
-/* Judul serif */
-.dh-title{
-  margin:0 0 clamp(22px,3.4vh,34px);
-  font-family:var(--serif);
-  font-weight:500;
-  font-size:clamp(2.9rem,5.4vw,5.6rem);
-  line-height:1;letter-spacing:-.012em;
-  color:var(--dh-ivory);
-}
-.dh-title em{
-  display:block;font-style:italic;font-weight:500;
-  color:var(--dh-gold);
-  margin-bottom:.04em;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  min-height: clamp(540px, calc(100svh - var(--nav-h, 88px)), 740px);
+  background: var(--dh-light);
+  overflow: hidden;
 }
 
-/* Deskripsi */
-.dh-lede{
-  margin:0 0 clamp(28px,4.5vh,44px);
-  max-width:30rem;
-  font:400 clamp(.98rem,1.1vw,1.08rem)/1.85 var(--sans);
-  color:rgba(245,240,230,.76);
+/* ---------------------------------------------------------- PANEL TEKS */
+.dh-text {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: var(--dh-dark);
+  padding: clamp(2.5rem, 5vw, 4.5rem) clamp(1.25rem, 3vw, 2.5rem) clamp(3.5rem, 6vw, 5rem) clamp(4.25rem, 8vw, 8.5rem);
+}
+.dh-text::after {               /* garis emas kecil penutup panel */
+  content: "";
+  position: absolute;
+  left: clamp(4.25rem, 8vw, 8.5rem);
+  bottom: clamp(1.75rem, 3vw, 2.5rem);
+  width: 70px; height: 1px;
+  background: var(--dh-gold);
+  opacity: .85;
+}
+.dh-side {                      /* teks vertikal di tepi kiri */
+  position: absolute;
+  left: clamp(1rem, 2.4vw, 2rem);
+  top: 50%;
+  translate: 0 -50%;
+  rotate: 180deg;
+  writing-mode: vertical-rl;
+  font: 500 .66rem/1 var(--sans, "DM Sans", sans-serif);
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: rgba(236, 229, 219, .42);
+}
+.dh-text-in {
+  width: 100%;
+  max-width: 31rem;
+  padding-right: clamp(0rem, 4vw, 3.5rem); /* sisakan ruang untuk foto yang menjorok */
 }
 
-/* Link kembali */
-.dh-back{
-  display:inline-flex;align-items:center;gap:.65rem;
-  padding-bottom:.35rem;border-bottom:1px solid rgba(201,166,107,.45);
-  font:500 12px/1 var(--sans);
-  letter-spacing:.14em;text-transform:uppercase;
-  color:var(--dh-gold);text-decoration:none;
-  transition:color .25s ease,border-color .25s ease,gap .25s ease;
+/* breadcrumb */
+.dh-crumb {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .7rem;
+  margin-bottom: clamp(2rem, 4.5vw, 3.25rem);
+  font: 500 .7rem/1.4 var(--sans, "DM Sans", sans-serif);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--dh-ivory-70);
 }
-.dh-back:hover,.dh-back:focus-visible{color:var(--dh-ivory);border-color:var(--dh-ivory);gap:.9rem}
+.dh-crumb a { color: var(--dh-ivory-70); transition: color .2s; }
+.dh-crumb a:hover { color: var(--dh-gold); }
+.dh-crumb [aria-hidden] { color: rgba(201, 176, 132, .6); }
+.dh-crumb [aria-current] { color: var(--dh-ivory); font-weight: 700; }
 
-/* ---------- Kolom kanan (terang + foto) ---------- */
-.dh-media{
-  position:relative;z-index:2;
-  display:flex;align-items:center;justify-content:center;
-  padding:clamp(48px,7vh,88px) clamp(28px,5vw,84px) clamp(52px,7vh,84px) 0;
-  background:
-    linear-gradient(to bottom,transparent 62%,rgba(232,220,201,.75) 62%) ;
+/* kicker */
+.dh-kicker {
+  display: flex; align-items: center; gap: 1rem;
+  margin: 0 0 1.1rem;
+  font: 600 .74rem/1 var(--sans, "DM Sans", sans-serif);
+  letter-spacing: .34em;
+  text-transform: uppercase;
+  color: var(--dh-gold);
 }
-.dh-fig{
-  position:relative;margin:0;
-  width:calc(100% + var(--dh-overlap));
-  margin-left:calc(-1 * var(--dh-overlap));
-  isolation:isolate;
-}
-.dh-fig::before{ /* bingkai emas bergeser */
-  content:"";position:absolute;z-index:-1;
-  inset:clamp(14px,1.6vw,24px) calc(-1 * clamp(14px,1.6vw,24px)) calc(-1 * clamp(14px,1.6vw,24px)) clamp(14px,1.6vw,24px);
-  border:1px solid var(--dh-gold-d);
-}
-.dh-fig img{
-  display:block;width:100%;
-  height:clamp(420px,68vh,700px);
-  object-fit:cover;object-position:center;
-  box-shadow:0 30px 60px -28px rgba(28,25,22,.55);
-}
-.dh-fig figcaption{
-  position:absolute;right:0;bottom:calc(-1 * clamp(34px,3.6vw,46px));
-  font:500 10.5px/1 var(--sans);
-  letter-spacing:.24em;text-transform:uppercase;
-  color:var(--dh-ink-2);opacity:.7;
-}
+.dh-kicker::before { content: ""; width: 54px; height: 1px; background: var(--dh-gold); flex: none; }
 
-/* Aturan global body.dk main > :first-child menambah padding-top; hero ini sudah di bawah navbar sticky */
-body.dk main.detail > .dh:first-child{padding-top:0}
-/* Warna judul/aksen tetap mengikuti hero (menimpa body.dk h1 / h1 em) */
-body.dk .dh .dh-title{color:var(--dh-ivory)}
-body.dk .dh .dh-title em{color:var(--dh-gold);font-size:1em}
-
-/* Jarak ke artikel di bawah hero (konten artikel tidak diubah) */
-.dh-after{padding-top:clamp(56px,7vw,104px)}
-
-/* ---------- Tablet ---------- */
-@media (max-width:1100px){
-  .dh{grid-template-columns:44fr 56fr}
-  .dh-side{display:none}
-  .dh-title{font-size:clamp(2.6rem,5.6vw,4rem)}
+/* judul */
+.dh-title {
+  margin: 0 0 1.5rem;
+  font-family: var(--serif, "Cormorant Garamond", Georgia, serif);
+  font-weight: 500;
+  font-size: clamp(2.7rem, 5vw, 4.6rem);
+  line-height: 1.02;
+  letter-spacing: -.02em;
+  color: var(--dh-ivory);
+  text-wrap: balance;
+}
+.dh-title em {
+  display: block;
+  font-style: italic;
+  font-weight: 500;
+  color: var(--dh-gold);
+  margin-bottom: .04em;
 }
 
-/* ---------- Mobile: tumpuk vertikal ---------- */
-@media (max-width:860px){
-  .dh{grid-template-columns:1fr;min-height:0}
-  .dh-text{
-    padding:44px 24px 76px;
+/* lede */
+.dh-lede {
+  max-width: 28rem;
+  margin: 0 0 2.25rem;
+  font-size: clamp(.98rem, 1.1vw, 1.08rem);
+  line-height: 1.75;
+  color: var(--dh-ivory-70);
+  text-wrap: pretty;
+}
+
+/* tautan kembali */
+.dh-back {
+  display: inline-flex; align-items: center; gap: .7rem;
+  padding: .3rem 0 .55rem;
+  font: 600 .74rem/1 var(--sans, "DM Sans", sans-serif);
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--dh-gold);
+  border-bottom: 1px solid rgba(201, 176, 132, .55);
+  transition: color .25s, border-color .25s, gap .25s;
+}
+.dh-back:hover { color: var(--dh-champ); border-color: var(--dh-champ); gap: 1rem; }
+
+/* ---------------------------------------------------------- PANEL FOTO */
+.dh-media {
+  display: flex; flex-direction: column; justify-content: center;
+  background: var(--dh-light);
+  padding: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 4vw, 3.5rem) clamp(2rem, 4vw, 3.25rem) 0;
+}
+.dh-fig {
+  position: relative;
+  z-index: 2;                    /* di atas panel gelap, tetap di bawah navbar (z-index 50) */
+  margin: 0 0 0 calc(-1 * var(--dh-overlap));
+}
+.dh-fig::before {                /* bingkai emas offset, tampak di kanan & bawah foto */
+  content: "";
+  position: absolute;
+  inset: var(--dh-frame) calc(-1 * var(--dh-frame)) calc(-1 * var(--dh-frame)) var(--dh-frame);
+  border: 1px solid rgba(176, 141, 79, .85);
+  z-index: -1;
+  pointer-events: none;
+}
+.dh-fig img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: #2E2A27;
+  box-shadow: 0 34px 60px -30px rgba(41, 37, 34, .65), 0 10px 24px -16px rgba(41, 37, 34, .4);
+}
+.dh-fig figcaption {
+  margin-top: calc(var(--dh-frame) + 1.1rem);
+  text-align: right;
+  font: 500 .68rem/1.4 var(--sans, "DM Sans", sans-serif);
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: #6F6254;
+}
+
+/* ---------------------------------------------------------- RESPONSIF */
+@media (max-width: 1100px) {
+  .dh { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .dh-text-in { padding-right: clamp(0rem, 2vw, 1.5rem); }
+}
+@media (max-width: 900px) {
+  .dh { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .dh-side { display: none; }
+  .dh-text {
+    padding: 2.25rem var(--gutter, 20px) 4.25rem;
   }
-  .dh-text::after{display:none}
-  .dh-text-in{max-width:none}
-  .dh-crumb{margin-bottom:34px;font-size:10.5px;letter-spacing:.13em}
-  .dh-title{font-size:clamp(2.6rem,12vw,3.6rem)}
-  .dh-lede{max-width:none;margin-bottom:28px}
-  .dh-media{
-    padding:0 24px 52px;
-    background:linear-gradient(to bottom,transparent 45%,rgba(232,220,201,.75) 45%);
-  }
-  .dh-fig{width:100%;margin-left:0;margin-top:-48px}
-  .dh-fig::before{inset:12px -12px -12px 12px}
-  .dh-fig img{height:auto;aspect-ratio:4/3.4;max-height:70vh}
-  .dh-fig figcaption{position:static;margin-top:28px;text-align:right;display:block}
-  .dh-after{padding-top:48px}
+  .dh-text::after { left: var(--gutter, 20px); bottom: 1.75rem; }
+  .dh-text-in { max-width: 36rem; padding-right: 0; }
+  .dh-media { padding: 0 calc(var(--gutter, 20px) + var(--dh-frame)) 2.25rem var(--gutter, 20px); }
+  .dh-fig { margin: -2.25rem 0 0; }  /* foto sedikit menjorok naik ke panel gelap */
+  .dh-fig img { aspect-ratio: 4 / 3; }
+  .dh-fig figcaption { text-align: left; }
 }
-
-@media (prefers-reduced-motion:reduce){
-  .dh-back,.dh-crumb a{transition:none}
+@media (max-width: 520px) {
+  .dh-crumb { letter-spacing: .1em; font-size: .66rem; margin-bottom: 1.75rem; }
+  .dh-kicker { letter-spacing: .26em; }
+  .dh-kicker::before { width: 36px; }
+  .dh-back { letter-spacing: .14em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dh-back, .dh-crumb a { transition: none; }
 }
