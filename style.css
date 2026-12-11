@@ -5248,3 +5248,181 @@ body.dk[data-page="potensi.html"] .highlights {
   body.dk[data-page="potensi.html"] .potensi-hero-copy > p:last-child { max-width: 38ch; font-size: .92rem; }
   body.dk[data-page="potensi.html"] .potensi-hero-index { display: none; }
 }
+
+/* =====================================================================
+   HERO DETAIL — Luxury Editorial (Potensi Daerah)
+   Tempel di AKHIR style.css. Semua selector berawalan .dh- / .dh,
+   sehingga tidak memengaruhi Beranda maupun halaman lain.
+   ===================================================================== */
+.dh{
+  --dh-ink:#1c1916;
+  --dh-ink-2:#2a2119;
+  --dh-gold:#c9a66b;
+  --dh-gold-d:#b68a4a;
+  --dh-ivory:#f5f0e6;
+  --dh-sand:#e8dcc9;
+  --dh-overlap:clamp(40px,6vw,104px);
+  position:relative;
+  display:grid;
+  grid-template-columns:45fr 55fr;
+  min-height:clamp(560px,calc(100svh - var(--nav-h,88px)),820px);
+  background:var(--dh-ivory);
+  color:var(--dh-ivory);
+  overflow:hidden;
+  isolation:isolate;
+}
+
+/* ---------- Kolom kiri (gelap) ---------- */
+.dh-text{
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  background:
+    radial-gradient(120% 80% at 0% 0%, rgba(182,138,74,.10), transparent 55%),
+    linear-gradient(160deg,var(--dh-ink-2) 0%,var(--dh-ink) 70%);
+  padding:clamp(56px,9vh,104px) calc(var(--dh-overlap) + clamp(20px,3vw,48px)) clamp(56px,8vh,96px) clamp(28px,7vw,120px);
+}
+.dh-text::after{ /* garis emas tipis di tepi bawah kolom */
+  content:"";position:absolute;left:clamp(28px,7vw,120px);bottom:clamp(32px,5vh,56px);
+  width:56px;height:1px;background:var(--dh-gold-d);
+}
+.dh-side{
+  position:absolute;left:clamp(10px,1.6vw,26px);top:50%;
+  transform:translateY(-50%) rotate(180deg);
+  writing-mode:vertical-rl;
+  font:500 10.5px/1 var(--sans);
+  letter-spacing:.32em;text-transform:uppercase;
+  color:rgba(245,240,230,.38);white-space:nowrap;
+}
+.dh-text-in{position:relative;max-width:34rem}
+
+/* Breadcrumb minimalis */
+.dh-crumb{
+  display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;
+  margin:0 0 clamp(36px,6vh,64px);
+  font:500 11.5px/1.4 var(--sans);
+  letter-spacing:.16em;text-transform:uppercase;
+}
+.dh-crumb a,.dh-crumb span{color:rgba(245,240,230,.58);text-decoration:none}
+.dh-crumb a{transition:color .25s ease}
+.dh-crumb a:hover,.dh-crumb a:focus-visible{color:var(--dh-gold)}
+.dh-crumb span[aria-hidden]{color:var(--dh-gold-d);opacity:.8}
+.dh-crumb span[aria-current]{color:var(--dh-ivory)}
+
+/* Label kategori */
+.dh-kicker{
+  display:flex;align-items:center;gap:.9rem;
+  margin:0 0 1.1rem;
+  font:600 12px/1 var(--sans);
+  letter-spacing:.3em;text-transform:uppercase;color:var(--dh-gold);
+}
+.dh-kicker::before{content:"";width:44px;height:1px;background:var(--dh-gold-d)}
+
+/* Judul serif */
+.dh-title{
+  margin:0 0 clamp(22px,3.4vh,34px);
+  font-family:var(--serif);
+  font-weight:500;
+  font-size:clamp(2.9rem,5.4vw,5.6rem);
+  line-height:1;letter-spacing:-.012em;
+  color:var(--dh-ivory);
+}
+.dh-title em{
+  display:block;font-style:italic;font-weight:500;
+  color:var(--dh-gold);
+  margin-bottom:.04em;
+}
+
+/* Deskripsi */
+.dh-lede{
+  margin:0 0 clamp(28px,4.5vh,44px);
+  max-width:30rem;
+  font:400 clamp(.98rem,1.1vw,1.08rem)/1.85 var(--sans);
+  color:rgba(245,240,230,.76);
+}
+
+/* Link kembali */
+.dh-back{
+  display:inline-flex;align-items:center;gap:.65rem;
+  padding-bottom:.35rem;border-bottom:1px solid rgba(201,166,107,.45);
+  font:500 12px/1 var(--sans);
+  letter-spacing:.14em;text-transform:uppercase;
+  color:var(--dh-gold);text-decoration:none;
+  transition:color .25s ease,border-color .25s ease,gap .25s ease;
+}
+.dh-back:hover,.dh-back:focus-visible{color:var(--dh-ivory);border-color:var(--dh-ivory);gap:.9rem}
+
+/* ---------- Kolom kanan (terang + foto) ---------- */
+.dh-media{
+  position:relative;z-index:2;
+  display:flex;align-items:center;justify-content:center;
+  padding:clamp(48px,7vh,88px) clamp(28px,5vw,84px) clamp(52px,7vh,84px) 0;
+  background:
+    linear-gradient(to bottom,transparent 62%,rgba(232,220,201,.75) 62%) ;
+}
+.dh-fig{
+  position:relative;margin:0;
+  width:calc(100% + var(--dh-overlap));
+  margin-left:calc(-1 * var(--dh-overlap));
+  isolation:isolate;
+}
+.dh-fig::before{ /* bingkai emas bergeser */
+  content:"";position:absolute;z-index:-1;
+  inset:clamp(14px,1.6vw,24px) calc(-1 * clamp(14px,1.6vw,24px)) calc(-1 * clamp(14px,1.6vw,24px)) clamp(14px,1.6vw,24px);
+  border:1px solid var(--dh-gold-d);
+}
+.dh-fig img{
+  display:block;width:100%;
+  height:clamp(420px,68vh,700px);
+  object-fit:cover;object-position:center;
+  box-shadow:0 30px 60px -28px rgba(28,25,22,.55);
+}
+.dh-fig figcaption{
+  position:absolute;right:0;bottom:calc(-1 * clamp(34px,3.6vw,46px));
+  font:500 10.5px/1 var(--sans);
+  letter-spacing:.24em;text-transform:uppercase;
+  color:var(--dh-ink-2);opacity:.7;
+}
+
+/* Aturan global body.dk main > :first-child menambah padding-top; hero ini sudah di bawah navbar sticky */
+body.dk main.detail > .dh:first-child{padding-top:0}
+/* Warna judul/aksen tetap mengikuti hero (menimpa body.dk h1 / h1 em) */
+body.dk .dh .dh-title{color:var(--dh-ivory)}
+body.dk .dh .dh-title em{color:var(--dh-gold);font-size:1em}
+
+/* Jarak ke artikel di bawah hero (konten artikel tidak diubah) */
+.dh-after{padding-top:clamp(56px,7vw,104px)}
+
+/* ---------- Tablet ---------- */
+@media (max-width:1100px){
+  .dh{grid-template-columns:44fr 56fr}
+  .dh-side{display:none}
+  .dh-title{font-size:clamp(2.6rem,5.6vw,4rem)}
+}
+
+/* ---------- Mobile: tumpuk vertikal ---------- */
+@media (max-width:860px){
+  .dh{grid-template-columns:1fr;min-height:0}
+  .dh-text{
+    padding:44px 24px 76px;
+  }
+  .dh-text::after{display:none}
+  .dh-text-in{max-width:none}
+  .dh-crumb{margin-bottom:34px;font-size:10.5px;letter-spacing:.13em}
+  .dh-title{font-size:clamp(2.6rem,12vw,3.6rem)}
+  .dh-lede{max-width:none;margin-bottom:28px}
+  .dh-media{
+    padding:0 24px 52px;
+    background:linear-gradient(to bottom,transparent 45%,rgba(232,220,201,.75) 45%);
+  }
+  .dh-fig{width:100%;margin-left:0;margin-top:-48px}
+  .dh-fig::before{inset:12px -12px -12px 12px}
+  .dh-fig img{height:auto;aspect-ratio:4/3.4;max-height:70vh}
+  .dh-fig figcaption{position:static;margin-top:28px;text-align:right;display:block}
+  .dh-after{padding-top:48px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .dh-back,.dh-crumb a{transition:none}
+}
