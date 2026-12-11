@@ -4549,3 +4549,58 @@ body.dk[data-page="tentang.html"] .ab-photo figcaption::before {
   body.dk[data-page="tentang.html"] .ab-photo img, body.dk[data-page="tentang.html"] .ab-photo::after { border-radius: 20px; }
   body.dk[data-page="tentang.html"] .ab-photo figcaption { font-size: 1.35rem; padding: 1.1rem 1.2rem 1rem; }
 }
+
+
+/* ==========================================================================
+   TENTANG v35 — "Gerbang selatan Sumatra": 4 kartu sama besar, kompas di tengah
+   ========================================================================== */
+body.dk[data-page="tentang.html"] .ab-compass { align-items: stretch; gap: 2.4rem clamp(1.25rem, 2.6vw, 2.5rem); }
+@media (min-width: 961px) {
+  body.dk[data-page="tentang.html"] .ab-compass {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-areas: ". n ." "w c e" ". s .";
+    max-width: 1060px; margin-inline: auto;
+  }
+}
+body.dk[data-page="tentang.html"] .ab-compass article {
+  position: relative; overflow: visible; isolation: auto;
+  max-width: none; width: 100%; min-height: 11.5rem;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  padding: 2.5rem 1.6rem 1.7rem;
+  background: linear-gradient(180deg, #F8F3EA, #EFE7DA);
+  border: 0; border-radius: 22px;
+  box-shadow: 0 0 0 1px rgba(127, 97, 40, .22), 0 24px 38px -26px rgba(41, 37, 34, .5);
+}
+body.dk[data-page="tentang.html"] .ab-compass article::after { content: none; }
+/* lencana arah di tengah atas kartu */
+body.dk[data-page="tentang.html"] .ab-compass article::before {
+  position: absolute; top: -18px; left: 50%; transform: translateX(-50%);
+  width: 36px; height: 36px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: #C9B084; color: #292522;
+  font: 700 .9rem/1 var(--sans);
+  box-shadow: 0 0 0 6px var(--we-cream), 0 8px 16px -8px rgba(41, 37, 34, .6);
+}
+body.dk[data-page="tentang.html"] .dir-n::before { content: "U"; }
+body.dk[data-page="tentang.html"] .dir-w::before { content: "B"; }
+body.dk[data-page="tentang.html"] .dir-e::before { content: "T"; }
+body.dk[data-page="tentang.html"] .dir-s::before { content: "S"; }
+body.dk[data-page="tentang.html"] .ab-compass h3 { font-size: 1.85rem; margin-bottom: .5rem; }
+body.dk[data-page="tentang.html"] .ab-compass .ab-dir { margin-bottom: .35rem; }
+
+/* kompas di dalam piringan emas */
+body.dk[data-page="tentang.html"] .ab-rose {
+  align-self: center; justify-self: center; width: min(100%, 270px); max-width: 270px; aspect-ratio: 1;
+  padding: 20px; border-radius: 50%; box-sizing: border-box;
+  background: radial-gradient(circle at 50% 38%, #FAF6EE, #E6DBC9);
+  box-shadow: 0 0 0 1px rgba(127, 97, 40, .35), 0 0 0 12px rgba(201, 176, 132, .16), 0 28px 40px -24px rgba(41, 37, 34, .55);
+  filter: none;
+}
+@media (max-width: 960px) {
+  body.dk[data-page="tentang.html"] .ab-rose { width: 180px; max-width: 180px; margin-bottom: .75rem; }
+  body.dk[data-page="tentang.html"] .ab-compass article { min-height: 0; }
+}
+@media (max-width: 520px) {
+  body.dk[data-page="tentang.html"] .ab-compass { gap: 2.2rem; }
+  body.dk[data-page="tentang.html"] .ab-compass article { text-align: center; border: 0; padding: 2.3rem 1.3rem 1.4rem; }
+}
