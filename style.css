@@ -4330,56 +4330,6 @@ body.dk[data-page="budaya.html"] .bx-hero p { text-shadow: 0 1px 14px rgba(20, 1
 
 
 /* ==========================================================================
-   BERANDA — GRAIN TEXTURE (Dark Editorial Magazine)
-   Tempel di PALING AKHIR style.css. Hanya CSS; HTML dan JS tidak diubah.
-   Hanya menyasar hero Beranda (foto Menara Siger + area narasi charcoal).
-   Kartu "Jelajahi" tidak disentuh: tanpa glassmorphism, tanpa transparansi.
-   Atur intensitas lewat --grain-opacity (naik = lebih terlihat).
-   ========================================================================== */
-
-body.home .siger-hero {
-  --grain-opacity: .32;
-  --grain-size: 200px;
-  --grain-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='2.4 0 0 0 -.7  2.4 0 0 0 -.7  2.4 0 0 0 -.7  0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
-}
-
-/* Lapisan grain: halus, merata, menyatu dengan foto + overlay charcoal.
-   Berada di bawah teks (z-index 3/4) sehingga keterbacaan tidak berkurang. */
-body.home .siger-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background-image: var(--grain-tile);
-  background-size: var(--grain-size) var(--grain-size);
-  background-repeat: repeat;
-  opacity: var(--grain-opacity);
-  mix-blend-mode: overlay;
-}
-
-/* Lapisan kedua sangat tipis dengan butir lebih besar agar karakter film terasa,
-   tidak kasar. Memakai ::after hero (belum dipakai di style.css). */
-body.home .siger-hero::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  pointer-events: none;
-  background-image: var(--grain-tile);
-  background-size: calc(var(--grain-size) * 1.7) calc(var(--grain-size) * 1.7);
-  background-position: 37px 91px;
-  opacity: calc(var(--grain-opacity) * .5);
-  mix-blend-mode: soft-light;
-}
-
-/* Mobile: ukuran butir sedikit lebih kecil agar tetap halus di layar rapat */
-@media (max-width: 860px) {
-  body.home .siger-hero { --grain-size: 160px; --grain-opacity: .34; }
-}
-
-
-/* ==========================================================================
    JELAJAHI — PREMIUM GLASSMORPHISM (3 kartu preview konten)
    Hanya kartu Beranda. Foto tetap latar penuh; panel kaca charcoal transparan
    di bawah dibuat dengan ::before kartu (tanpa mengubah HTML/JS/teks).
