@@ -4437,3 +4437,32 @@ body.home .explore-card:hover .explore-more span, body.home .explore-card:focus-
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   body.home .explore-card { --glass-top: .58; --glass-bot: .76; }
 }
+
+
+/* ==========================================================================
+   JELAJAHI — RUANG & JARAK (layar lebar / browser di-zoom out)
+   Kontainer melebar bertahap, jarak antar kartu dan antar bagian dilonggarkan,
+   sehingga halaman tidak terasa kosong di kiri-kanan. Layout 3 kolom tetap.
+   ========================================================================== */
+body.home .explore { padding-top: clamp(3.5rem, 6vw, 6.5rem); }
+body.home .explore-head { margin-bottom: clamp(2.25rem, 4.5vw, 4rem); }
+body.home .explore-grid { gap: clamp(1.25rem, 2.4vw, 2.5rem); }
+
+@media (min-width: 1600px) {
+  body.home .explore > .wrap { width: min(1480px, calc(100% - 2 * var(--gutter))); }
+  body.home .explore-card { min-height: 640px; }
+  body.home .explore-grid { gap: 2.5rem; }
+  body.home .explore-title { font-size: clamp(2.6rem, 3vw, 3.4rem); }
+}
+@media (min-width: 2200px) {
+  body.home .explore > .wrap { width: min(1760px, calc(100% - 2 * var(--gutter))); }
+  body.home .explore-card { min-height: 740px; }
+  body.home .explore-grid { gap: 3rem; }
+  body.home .explore { padding-top: 7rem; }
+}
+
+/* judul selalu menyediakan ruang 2 baris di desktop, sehingga tinggi panel kaca
+   tetap pas dan sama untuk ketiga kartu (judul 1 baris menempel ke pembatas) */
+@media (min-width: 901px) {
+  body.home .ex-title { display: flex; align-items: flex-end; min-height: calc(var(--glass-title) * 2.08); }
+}
