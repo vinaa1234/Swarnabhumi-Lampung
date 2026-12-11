@@ -5021,3 +5021,80 @@ body.dk[data-page="budaya.html"] .bx-houses > li:first-child h3 { font-size: cla
   body.dk[data-page="budaya.html"] .bx-index a { padding-inline: .8rem; font-size: 1.2rem; }
   body.dk[data-page="budaya.html"] .bx-index a small { display: none; }
 }
+
+/* =========================================================
+   FOTO SERAGAM — Tarian, Kuliner, Rumah adat (budaya.html)
+   Semua foto kartu memakai satu rasio (4:3) dan object-fit: cover,
+   sehingga ukurannya sama dan rapi. Ubah rasio lewat --bx-photo-ratio.
+   ========================================================= */
+body.dk[data-page="budaya.html"] { --bx-photo-ratio: 4 / 3; }
+
+/* Foto: satu aturan untuk semua kartu */
+body.dk[data-page="budaya.html"] .bx-dance .bx-ph,
+body.dk[data-page="budaya.html"] .bx-food .bx-ph,
+body.dk[data-page="budaya.html"] .bx-houses .bx-ph,
+body.dk[data-page="budaya.html"] .bx-food > li:first-child .bx-ph,
+body.dk[data-page="budaya.html"] .bx-food > li:not(:first-child) .bx-ph,
+body.dk[data-page="budaya.html"] .bx-houses > li .bx-ph,
+body.dk[data-page="budaya.html"] .bx-houses > li:first-child .bx-ph {
+  flex: none; width: 100%; height: auto; min-height: 0;
+  aspect-ratio: var(--bx-photo-ratio);
+}
+body.dk[data-page="budaya.html"] .bx-dance .bx-ph img,
+body.dk[data-page="budaya.html"] .bx-food .bx-ph img,
+body.dk[data-page="budaya.html"] .bx-houses .bx-ph img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: center;
+}
+
+/* Tata letak: tiga kolom sama lebar, tanpa kartu "utama" yang lebih besar */
+body.dk[data-page="budaya.html"] .bx-dance,
+body.dk[data-page="budaya.html"] .bx-food,
+body.dk[data-page="budaya.html"] .bx-houses {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: none;
+  gap: clamp(2.5rem, 4vw, 3.5rem) var(--bx-gap); align-items: start;
+}
+body.dk[data-page="budaya.html"] .bx-dance > li,
+body.dk[data-page="budaya.html"] .bx-dance > li:first-child,
+body.dk[data-page="budaya.html"] .bx-dance > li:last-child,
+body.dk[data-page="budaya.html"] .bx-food > li:first-child,
+body.dk[data-page="budaya.html"] .bx-houses > li,
+body.dk[data-page="budaya.html"] .bx-houses > li:first-child { grid-column: auto; grid-row: auto; }
+
+/* Kartu kuliner & rumah: kembali ke susunan foto di atas, teks di bawah */
+body.dk[data-page="budaya.html"] .bx-food > li:not(:first-child),
+body.dk[data-page="budaya.html"] .bx-houses > li:first-child { display: flex; flex-direction: column; gap: 0; align-items: stretch; }
+body.dk[data-page="budaya.html"] .bx-food > li:not(:first-child) .bx-card-body { padding: 1rem 0 0; }
+body.dk[data-page="budaya.html"] .bx-houses > li:first-child .bx-card-body { padding: 1rem 0 0; border: 0; }
+
+/* Judul kartu: ukuran sama di semua kartu */
+body.dk[data-page="budaya.html"] .bx-dance > li:is(:first-child, :last-child) h3,
+body.dk[data-page="budaya.html"] .bx-food > li:first-child h3,
+body.dk[data-page="budaya.html"] .bx-houses > li:first-child h3 { font-size: clamp(1.9rem, 2.4vw, 2.3rem); }
+
+/* Tablet: dua kolom */
+@media (max-width: 1080px) {
+  body.dk[data-page="budaya.html"] .bx-dance,
+  body.dk[data-page="budaya.html"] .bx-food,
+  body.dk[data-page="budaya.html"] .bx-houses { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  body.dk[data-page="budaya.html"] .bx-dance > li,
+  body.dk[data-page="budaya.html"] .bx-dance > li:first-child,
+  body.dk[data-page="budaya.html"] .bx-dance > li:last-child { grid-column: auto; }
+  body.dk[data-page="budaya.html"] .bx-dance .bx-ph { height: auto; }
+}
+
+/* HP: satu kolom, rasio tetap sama */
+@media (max-width: 640px) {
+  body.dk[data-page="budaya.html"] .bx-dance,
+  body.dk[data-page="budaya.html"] .bx-food,
+  body.dk[data-page="budaya.html"] .bx-houses { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  body.dk[data-page="budaya.html"] .bx-dance > li:first-child,
+  body.dk[data-page="budaya.html"] .bx-dance > li:last-child { grid-column: auto; }
+  body.dk[data-page="budaya.html"] .bx-dance .bx-ph,
+  body.dk[data-page="budaya.html"] .bx-dance > li:is(:first-child, :last-child) .bx-ph,
+  body.dk[data-page="budaya.html"] .bx-food > li:first-child .bx-ph,
+  body.dk[data-page="budaya.html"] .bx-houses > li:first-child .bx-ph { aspect-ratio: var(--bx-photo-ratio); height: auto; min-height: 0; }
+  body.dk[data-page="budaya.html"] .bx-food > li:not(:first-child) { display: flex; }
+  body.dk[data-page="budaya.html"] .bx-dance > li:not(:first-child, :last-child) h3 { font-size: clamp(1.9rem, 2.4vw, 2.3rem); }
+  body.dk[data-page="budaya.html"] .bx-dance > li:not(:first-child, :last-child) p { font-size: .95rem; line-height: 1.75; }
+}
