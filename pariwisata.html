@@ -78,6 +78,11 @@ body.dk .pw-split > .pw-head-photo { background: none; }
   body.dk .pw-split > .pw-filter { padding-inline: 0; }
   body.dk .pw-split > .pw-head-photo { object-position: center; }
 }
+/* laptop: teks dan foto dibuat lebih rapat, keduanya di tengah */
+@media (min-width: 901px) {
+  body.dk .pw-head.pw-split { grid-template-columns: minmax(0, 32rem) minmax(0, min(40rem, max(420px, calc((100svh - var(--nav-h, 88px) - 170px) * 1.45)))); justify-content: center; column-gap: clamp(1.5rem, 2.5vw, 2.5rem); }
+  body.dk .pw-split > .pw-head-photo { max-height: none; }
+}
 </style>
 </head>
 
