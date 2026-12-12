@@ -5447,3 +5447,20 @@ body.dk:has(.dh) .nav {
 @media (prefers-reduced-motion: reduce) {
   .dh-back, .dh-crumb a { transition: none; }
 }
+
+/* POTENSI DAERAH — HERO di HP: foto tampil utuh, teks di bawah foto */
+@media (max-width: 700px) {
+  body.dk[data-page="potensi.html"] .potensi-hero {
+    display: block;
+    min-height: 0;
+    padding-top: 76px; /* ruang untuk navbar */
+  }
+  body.dk[data-page="potensi.html"] .potensi-hero-image {
+    position: static;
+    width: 100%;
+    height: auto; /* ikut rasio asli foto, tidak dipotong */
+  }
+  body.dk[data-page="potensi.html"] .potensi-hero-shade { display: none; }
+  body.dk[data-page="potensi.html"] .potensi-hero-inner { padding-top: 2rem; padding-bottom: 2.5rem; }
+  body.dk[data-page="potensi.html"] .potensi-hero h1 { font-size: clamp(2.6rem, 12vw, 4rem); }
+}
